@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261128-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-28T11:30:00-06:00",
+    "headline": "The White House says Americans are seeing the 'largest prescription drug price drop in OVER 60 years'; BLS data match, with prescription drug prices down 4.5% in the year to September 2026, the steepest 12-month fall in a series going back to 1947",
+    "video_url": "",
+    "claim": "\"Largest prescription drug price drop in OVER 60 years, delivering real relief to American families and putting patients first. Promises Made, Promises Kept.\" — The White House (@WhiteHouse) on X, Nov. 28, 2026",
+    "source_url": "https://x.com/WhiteHouse/status/2126710374833766755",
+    "record_url": "https://data.bls.gov/timeseries/CUUR0000SEMF01?years_option=all_years",
+    "record_title": "U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, \"Prescription drugs in U.S. city average,\" series CUUR0000SEMF01 (not seasonally adjusted, 1982-84=100), all years, data through October 2026",
+    "verdict": "Matches record",
+    "why": "BLS's consumer price index for prescription drugs fell from 569.046 in September 2025 to 543.556 in September 2026, a 4.5% drop, and the index was below its year-earlier level in every month from January through September 2026. That is the largest 12-month decline anywhere in the series, which starts in 1947; the closest were drops of about 4.3% in 1961 and 1962, more than 60 years ago, when BLS published the index only for some months. The October 2026 reading of 545.290 can't be compared with October 2025 because BLS published no value for that month, and the CPI tracks prices, not what any family pays out of pocket, so the 'real relief' part of the post isn't something this record measures.",
+    "what_would_change": "A BLS revision or a November reading that shrinks the 12-month decline below the early-1960s drops would move this toward Missing context; evidence that the White House was citing a different measure that doesn't show this drop would also change the verdict.",
+    "outlet": "The White House on X, Nov. 28, 2026",
+    "outlet_url": "https://x.com/WhiteHouse/status/2126710374833766755",
+    "script": "The White House posted Saturday that Americans are seeing the largest prescription drug price drop in over 60 years. We went to the record. The Bureau of Labor Statistics' consumer price index for prescription drugs fell 4.5 percent from September 2025 to September 2026. That is the steepest 12-month drop in a series that goes back to 1947. The closest were declines of about 4.3 percent in 1961 and 1962. Prices have been lower than a year earlier every month this year. One caveat: this index measures prices, not what any family pays out of pocket, so the record can't show how much relief people are actually feeling. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "BLS: CPI-U, Prescription drugs in U.S. city average (CUUR0000SEMF01), all years",
+        "url": "https://data.bls.gov/timeseries/CUUR0000SEMF01?years_option=all_years"
+      },
+      {
+        "title": "The White House (@WhiteHouse) on X, Nov. 28, 2026",
+        "url": "https://x.com/WhiteHouse/status/2126710374833766755"
+      }
+    ],
+    "read": "BLS CPI-U, Prescription drugs, U.S. city average (1982-84=100): September 2025, 569.046; September 2026, 543.556; October 2026, 545.290. Earlier low points: September 1960, 53.8; September 1961, 51.5; September 1962, 49.3.",
+    "corrections": []
+  },
+  {
+    "id": "20261128-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-28T11:30:00-06:00",
+    "headline": "Fox News says the DEA launched a new Sinaloa tip line for reports on cartel members, corrupt officials and money launderers; Cole's post matches, but the same number and email were already in a DEA press release in February",
+    "video_url": "",
+    "claim": "\"On Wednesday, DEA Administrator Terry Cole announced the launch of the tip line, saying anonymous callers could report members and associates of designated terrorist organizations, corrupt officials who benefit from them, criminal networks and money launderers financing narco-terrorism in the Mexican state of Sinaloa ... Cole added that phone numbers for a similar tip line targeting the state of Jalisco would be released later.\" — Fox News (Louis Casiano), Nov. 27, 2026, in a story headlined \"Claudia Sheinbaum says Mexico filed complaint over DEA tip line in Sinaloa\"",
+    "source_url": "https://www.foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials",
+    "record_url": "https://x.com/DEATerryCole/status/2125767684801347825",
+    "record_title": "DEA Administrator Terry Cole (@DEATerryCole) on X, Nov. 25, 2026 (7:44 PM CT), announcing DEA tip lines for Sinaloa; checked against DEA press release, \"Sinaloa Cartel Leader Charged with Narcoterrorism, Material Support of Terrorism and Drug Trafficking,\" Feb. 26, 2026",
+    "verdict": "Missing context",
+    "why": "Cole's Wednesday-evening post matches Fox's description: it says DEA \"has established dedicated tip lines\" for information on members of designated terrorist organizations, corrupt officials giving them material support, and networks laundering money to finance narcoterrorism, offers \"confidential and anonymous reporting,\" and says Jalisco numbers \"will be posted tomorrow.\" But the Sinaloa channels it lists, WhatsApp and Signal +1-858-298-5670, Threema ID PTJ4HS3J and MFSinaloaTipLine@dea.gov, already appeared in a DEA press release on Feb. 26, 2026, seeking tips on two alleged Sinaloa Cartel bosses, so what's new is the wider request, especially for tips on officials, not the line itself. As of midday Saturday we found no post with the promised Jalisco numbers on Cole's or DEA headquarters' X accounts.",
+    "what_would_change": "A DEA statement that the November channels are a separate, newly created tip line would move this to Matches record; publication of the Jalisco/CJNG numbers wouldn't change the verdict but would update the story.",
+    "outlet": "Fox News, Nov. 27, 2026",
+    "outlet_url": "https://www.foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials",
+    "script": "Fox News reports that Mexico has filed a complaint over a new DEA tip line, which Fox says lets people anonymously report cartel members, corrupt officials and money launderers in the Mexican state of Sinaloa. We went to the record. DEA Administrator Terry Cole's post on Wednesday night says exactly that, and adds that numbers for Jalisco would be posted the next day. But the WhatsApp and Signal number, the Threema ID and the email address he listed were already in a DEA press release back in February, asking for tips on two alleged Sinaloa Cartel bosses. What's new is the broader ask, especially tips about officials. And we found no post yet with the promised Jalisco numbers. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "DEA Administrator Terry Cole (@DEATerryCole) on X, Nov. 25, 2026",
+        "url": "https://x.com/DEATerryCole/status/2125767684801347825"
+      },
+      {
+        "title": "DEA: Sinaloa Cartel Leader Charged with Narcoterrorism, Material Support of Terrorism and Drug Trafficking, Feb. 26, 2026",
+        "url": "https://www.dea.gov/press-releases/2026/02/26/sinaloa-cartel-leader-charged-narcoterrorism-material-support-terrorism"
+      },
+      {
+        "title": "Fox News: Claudia Sheinbaum says Mexico filed complaint over DEA tip line in Sinaloa, Nov. 27, 2026",
+        "url": "https://www.foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials"
+      }
+    ],
+    "read": "Cole on X, Nov. 25, 2026: \"The @DEAHQ has established dedicated tip lines to receive information regarding: Members and associates of designated Foreign Terrorist Organizations (FTOs). Corrupt government officials providing material support to designated FTOs. Criminal networks and individuals laundering money to finance narcoterrorism. ... For Sinaloa: WhatsApp and Signal: +1-858-298-5670, Threema ID: PTJ4HS3J, MFSinaloaTipLine@dea.gov ... Numbers for Jalisco/CJNG will be posted tomorrow.\" DEA press release, Feb. 26, 2026: \"DEA by phone (WhatsApp and Signal) at +1-858-298-5670, at Threema ID: PTJ4HS3J, or by email at MFSinaloaTipLine@dea.gov.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261128-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-28T11:30:00-06:00",
+    "headline": "CNN says the Law of the Sea tribunal voted 18-3 to reject Argentina's bid to halt Falklands oil drilling, quoting the 'final ruling' on law 'entirely outside the law of the sea'; the vote matches, but that line is the UK's argument, and the order isn't final",
+    "video_url": "",
+    "claim": "\"The International Tribunal for the Law of the Sea (ITLOS) ruled 18-3 against Argentina's request that oil drilling be suspended at the Sea Lion oil field project ... ITLOS said it dismissed Argentina's claim because of the ongoing dispute with the UK. The independent tribunal said upholding the claim would be out of its jurisdiction: 'This would involve the application of rules of international law lying entirely outside the law of the sea,' the final ruling read.\" — CNN (Charlotte Reck), Nov. 28, 2026",
+    "source_url": "https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl",
+    "record_url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf",
+    "record_title": "International Tribunal for the Law of the Sea, Order of 28 November 2026, Case No. 37, Case concerning Hydrocarbon Exploitation in the South-West Atlantic Ocean (Argentina v. United Kingdom), Request for the prescription of provisional measures",
+    "verdict": "Missing context",
+    "why": "The order matches CNN's main facts: by 18 votes to 3 the tribunal \"rejects the Request for the prescription of provisional measures\" Argentina filed on Oct. 13, and it puts on record the UK's assurances that drilling won't start before March 21, 2027, and extraction not before March 2028. But the sentence CNN quotes as the ruling's own words appears in paragraph 91, where the tribunal summarizes the United Kingdom's argument; the tribunal's own finding (paragraphs 79-80 and 129) is that Argentina's claims require deciding sovereignty over the islands, so they don't appear prima facie to give the separate arbitral tribunal jurisdiction. It is also not a final ruling: it only denies a temporary halt, and paragraph 133 says it \"in no way prejudges\" the arbitration that will decide jurisdiction and the merits.",
+    "what_would_change": "A CNN update attributing the quote to the UK's argument and describing the order as a provisional-measures decision would move this to Matches record; an arbitral ruling on jurisdiction or the merits would change the story's stakes.",
+    "outlet": "CNN, Nov. 28, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl",
+    "script": "CNN reports that the international Law of the Sea tribunal ruled 18 to 3 against Argentina's request to halt British-authorized oil drilling off the Falkland Islands, and quotes what it calls the final ruling saying the case would involve rules of international law lying entirely outside the law of the sea. We went to the record. The tribunal's order does reject Argentina's request by 18 votes to 3, and it records Britain's promise that drilling won't start before March 2027. But the line CNN quotes is the tribunal summarizing Britain's argument, not its own finding. The tribunal said Argentina's claims would require deciding who owns the islands, which is outside the arbitration's reach. And this isn't a final ruling: it only denies a temporary halt, and says it doesn't prejudge the arbitration still to come. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "ITLOS: Order of 28 November 2026, Case No. 37 (Argentina v. United Kingdom), provisional measures (PDF)",
+        "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
+      },
+      {
+        "title": "ITLOS: Case No. 37 provisional measures case page",
+        "url": "https://www.itlos.org/en/main/cases/case-concerning-hydrocarbon-exploitation-in-the-south-west-atlantic-ocean-argentina-v-united-kingdom-provisional-measures/"
+      },
+      {
+        "title": "GOV.UK: Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General, Nov. 28, 2026",
+        "url": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general"
+      },
+      {
+        "title": "CNN: Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands, Nov. 28, 2026",
+        "url": "https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl"
+      }
+    ],
+    "read": "ITLOS Order, para. 91 (summarizing the UK's position): the Convention \"provides no rules on identification of the coastal State in cases where sovereignty over the land territory fronting a coast is disputed. This would involve the application of rules of international law lying entirely outside the law of the sea.\" Para. 134: \"By 18 votes to 3, ... rejects the Request for the prescription of provisional measures submitted by Argentina on 13 October 2026.\" Para. 133: \"the present Order in no way prejudges the question of the jurisdiction of the Annex VII arbitral tribunal to deal with the merits of the case.\"",
+    "corrections": []
+  },
+  {
     "id": "20261128-morning",
     "slot": "Morning Check",
     "aired_at": "2026-11-28T06:30:00-06:00",
