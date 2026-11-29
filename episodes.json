@@ -1,5 +1,40 @@
 [
   {
+    "id": "20261128-reframe-france24-air-force-cloud-one-breach",
+    "slot": "ReFrame",
+    "lead": true,
+    "aired_at": "2026-11-29T05:51:19-06:00",
+    "label": "Story of the Day",
+    "claim": "Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure",
+    "outlet": "France 24",
+    "outlet_url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+    "source_url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+    "record_url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure",
+    "record_title": "France 24 (AFP), “Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure,” Nov. 28, 2026",
+    "read": "France 24, with AFP, reports that hackers reportedly breached Cloud One, the U.S. Air Force's flagship cloud platform, while the Pentagon insists its systems are secure. Reuters reported Friday, Nov. 27, citing three people familiar with the matter, that the intrusion hit the platform built on Microsoft, Amazon, Oracle and Google clouds, which hosts personnel, pay, logistics and command-and-control applications. The intrusion was found during upgrade work; one source said the attackers used a software vulnerability to reach the control plane. Sources said Cyber Command was called in, application migrations were paused, updates were blocked and some administrator rights were revoked. Three news outlets have sources saying the Air Force's main cloud platform was breached. The Pentagon says its systems are safe and secure, but won't say whether this one was hacked. Who did it, and what they took, is still unknown. The Defense Department official who spoke to AFP answers with a red herring: asked whether Cloud One was hacked, the official said the department's systems are \"safe, secure\" and run by the best experts, a general claim about security that avoids the question. You can't decline to comment and also say everything is safe, and the statement never denies the breach. Nicolas Chaillan, Cloud One's founder and former Air Force chief software officer, knows the system and his criticism may be right, but he left in 2021 after disagreements with the Air Force, and nobody has said how the intruders got in; Reuters' source points to a software vulnerability, not the access method he's complaining about. Reuters, corroborated by NBC News and Federal News Network, has independent confirmations that make the breach itself solid, and its reporting is clear about what it doesn't know: who did it, how big it was, and whether anything was taken. France 24's headline is fair, but its lede gets the timing wrong: the breach was reported Friday, not carried out Friday, and was found weeks or months earlier. The story also says the military \"denied any issues,\" then one line later says it didn't deny the breach. Graded C+ across 4 arguments (Defense Department official D; Nicolas Chaillan C; Reuters with NBC News and Federal News Network A-; France 24 B-). Scorecard: 50% valid, 50% cogent, 38% supported, 80% fallacy-free.",
+    "grade": "C+",
+    "scores": {
+      "valid": 50,
+      "cogent": 50,
+      "supported": 38,
+      "fallacy_free": 80
+    },
+    "why": "Three news outlets have sources saying the Air Force's main cloud platform was breached. The Pentagon says its systems are safe and secure, but won't say whether this one was hacked. Who did it, and what they took, is still unknown. Key question: If Cloud One is \"safe and secure,\" why were updates blocked, admin rights pulled and Cyber Command called in?",
+    "sources": [
+      {
+        "title": "France 24 (AFP), “Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure,” Nov. 28, 2026",
+        "url": "https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261128-air-force-cloud-one-breach-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261128-air-force-cloud-one-breach-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... France 24 reports: Hackers reportedly breach US Air Force cloud platform as Pentagon insists systems are secure.\nLet's grade the headline.\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261128-late",
     "slot": "Late Check",
     "aired_at": "2026-11-28T23:00:00-06:00",
