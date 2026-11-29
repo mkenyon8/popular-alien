@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261129-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-29T11:30:00-06:00",
+    "headline": "Rep. Ro Khanna says U.S. health care costs $5.3 trillion and that a Yale study by Alison Galvani shows Medicare for All would cut that to $4 trillion; CMS puts 2024 spending at $5.3 trillion, but the Yale estimate is an unreviewed preprint that lands nearer $4.24 trillion",
+    "video_url": "",
+    "claim": "\"The current health care system costs $5.3 trillion. Medicare for All would reduce costs to $4 trillion. Alison Galvani at Yale has a study that shows it.\" — Rep. Ro Khanna (D-Calif.) on NBC's Meet the Press, Nov. 29, 2026",
+    "source_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+    "record_url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical",
+    "record_title": "Centers for Medicare & Medicaid Services, National Health Expenditure Accounts (Historical), 2024 data, read with Galvani et al., \"Projected economic gains and lives saved under universal healthcare in the United States,\" medRxiv preprint posted July 24, 2026",
+    "verdict": "Missing context",
+    "why": "Khanna's first number matches the government's own count: CMS says U.S. health spending grew 7.2 percent in 2024 to $5.3 trillion, or 18.0 percent of GDP. The study he cites is real too, a July 2026 Yale preprint led by Alison Galvani that projects Medicare for All would cut national health spending by about $1.04 trillion a year, which leaves roughly $4.24 trillion, not $4 trillion. But Khanna presents the savings as settled, and Yale's own release says the study has not been peer reviewed and leaves out transition costs, administrative job losses and how providers would react to Medicare payment rates; under the authors' more cautious assumptions the savings fall to at least $663 billion.",
+    "what_would_change": "A peer-reviewed version of the Yale study, or a CBO score of the Medicare for All Act, that projects total spending of about $4 trillion including transition costs would move this to Matches record; an official estimate showing higher total spending would move it toward Contradicted.",
+    "outlet": "NBC News, Meet the Press transcript, Nov. 29, 2026",
+    "outlet_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+    "script": "On Meet the Press, Congressman Ro Khanna, who is weighing a 2028 run, said America's health care system costs 5.3 trillion dollars and that Medicare for All would bring that down to 4 trillion, citing a study by Yale's Alison Galvani. We went to the record. The government's own health spending accounts put 2024 spending at 5.3 trillion dollars, so that part checks out. The Yale study exists too. It projects Medicare for All would save about 1.04 trillion dollars a year, which works out closer to 4.24 trillion. But it's a preprint that hasn't been peer reviewed, and Yale says it leaves out transition costs and how doctors and hospitals would respond to lower payments. Under its more cautious assumptions, the savings drop to about 663 billion. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "NBC News: Meet the Press transcript, Nov. 29, 2026 (Rep. Ro Khanna interview)",
+        "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775"
+      },
+      {
+        "title": "CMS: National Health Expenditure Data, Historical (2024 spending $5.3 trillion)",
+        "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical"
+      },
+      {
+        "title": "medRxiv: Projected economic gains and lives saved under universal healthcare in the United States (Galvani et al.), posted July 24, 2026",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1"
+      },
+      {
+        "title": "Yale School of Public Health: Universal Health Coverage Could Save $1 Trillion and 114,000 Lives Every Year, Yale Study Projects, Aug. 13, 2026",
+        "url": "https://ysph.yale.edu/news-article/universal-health-coverage-could-save-one-trillion-dollars-and-114000-lives-every-year/"
+      },
+      {
+        "title": "The Lancet: Improving the prognosis of health care in the USA (Galvani et al.), Feb. 15, 2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32061298/"
+      }
+    ],
+    "read": "CMS, National Health Expenditure Accounts: \"U.S. health care spending grew 7.2 percent in 2024, reaching $5.3 trillion or $15,474 per person. As a share of the nation's Gross Domestic Product, health spending accounted for 18.0 percent.\" Galvani et al., medRxiv, July 24, 2026: \"We estimate that such a system would reduce national health expenditure by $1,041 billion annually.\" Yale School of Public Health, Aug. 13, 2026: the study \"has not yet been peer reviewed\" and its spending analysis \"does not account for transition costs, administrative job losses, or how providers might respond to Medicare payment rates.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261129-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-29T11:30:00-06:00",
+    "headline": "Fox News says Citi updated its Online User Agreement in November to warn against third-party AI agents and to treat an agent's actions, and any use of leaked credentials given to one, as authorized by the customer; Citi's new Section H matches",
+    "video_url": "",
+    "claim": "\"Citi updated its Online User Agreement in November 2026 with a new section addressing third-party AI agents. The agreement cautions customers against allowing these tools to access their accounts. It also says Citi will consider actions taken by an authorized outside AI agent to be actions authorized by the customer. ... Citi says that if banking credentials shared with an AI agent are leaked or passed along, the bank will treat subsequent activity using those credentials as authorized.\" — Fox News (Tessa Hoyos and Kurt Knutsson, CyberGuy Report), Nov. 29, 2026",
+    "source_url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+    "record_url": "https://www.citi.com/tandc/view-printable-version",
+    "record_title": "Citi Online User Agreement (printable version), last updated November 2026, Section H, \"Use of Third-party Artificial Intelligence ('AI') Agents\"",
+    "verdict": "Matches record",
+    "why": "Citi's agreement opens with a notice that it \"was last updated November 2026 to add a new Section H\" on third-party AI agents, and Section H says customers \"are cautioned against\" using them and that if they hand over their credentials, \"Citi will consider any access and actions taken by the agent as authorized by You.\" It also says the same applies if those credentials are \"further shared, leaked, or otherwise distributed,\" and it carves out AI tools Citi itself provides, which Fox also notes. Fox's summary is accurate. One nuance: the agreement's \"except as otherwise permitted under applicable law\" wording is attached only to the customer's responsibility for agent errors, and Fox rightly adds that a bank contract can't override federal protections against unauthorized transfers under Regulation E.",
+    "what_would_change": "A later version of Citi's agreement that drops or rewrites Section H, or a Citi statement that the terms don't apply as Fox describes, would move this to Missing context or Contradicted.",
+    "outlet": "Fox News, Nov. 29, 2026",
+    "outlet_url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes",
+    "script": "Fox News reports that Citi has rewritten its online banking agreement to warn customers away from outside AI assistants, saying that if you let one into your account, the bank will treat what it does as authorized by you, even if the login details you gave it later leak. We went to the record. Citi's own Online User Agreement says it was updated this November to add a new Section H on third-party AI agents. It cautions customers against using them, says Citi will consider any access and actions by the agent as authorized by you, and says the same goes if those credentials are shared or leaked. It exempts AI tools Citi provides itself. Fox also notes that federal rules on unauthorized transfers can still protect customers. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Citi: Citi Online User Agreement, printable version, updated November 2026 (Section H)",
+        "url": "https://www.citi.com/tandc/view-printable-version"
+      },
+      {
+        "title": "Fox News: Banks warn AI agents could leave you paying for mistakes, Nov. 29, 2026",
+        "url": "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes"
+      }
+    ],
+    "read": "Citi Online User Agreement, Section H: \"You are cautioned against using any third-party AI Agent to access your accounts or use any digital services ... If you disregard this caution and provide your Online Credentials to any third-party AI Agent or otherwise permit such agent access to your accounts ... Citi will consider any access and actions taken by the agent as authorized by You. If the Online Credentials that you provided to the third-party AI Agent are further shared, leaked, or otherwise distributed to other persons or AI agents, Citi will consider any access and actions taken with the Online Credentials as authorized by You.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261129-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-29T11:30:00-06:00",
+    "headline": "CNN says Jensen Huang faces House and Senate committees this week, starting with lawmakers Tuesday; the House committees' notice sets a closed-door transcribed interview for Dec. 1, and Senate Banking lists him as the sole witness at a public hearing Dec. 3",
+    "video_url": "",
+    "claim": "\"His assertion comes as Jensen Huang prepares to testify before House and Senate committees this week ... Rep. Rick Crawford, the current House Intelligence Committee chairman, said he expects Jensen Huang to face 'very pointed questions' when he faces lawmakers Tuesday.\" — CNN, Nov. 29, 2026",
+    "source_url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang",
+    "record_url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
+    "record_title": "House Foreign Affairs Committee, \"Jensen Huang and Nvidia Agree to Appear Before Congress,\" press release, Nov. 17, 2026, read with the Senate Banking Committee hearing notice \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" Dec. 3, 2026",
+    "verdict": "Matches record",
+    "why": "The joint statement from House Foreign Affairs Chairman Brian Mast, China Select Committee Chairman John Moolenaar and Intelligence Chairman Rick Crawford says Huang \"will appear before the committees on December 1st,\" which is Tuesday, and Nvidia's general counsel on Dec. 2. The Senate Banking Committee's notice lists Huang as the only witness at an open hearing on export controls at 10 a.m. Thursday, Dec. 3, so CNN's \"House and Senate committees this week\" is right. One thing to know: the House session is a closed-door transcribed interview, not a public hearing, so only the Senate appearance will be on camera.",
+    "what_would_change": "A committee notice postponing or canceling either appearance, or changing who appears, would move this to Contradicted or Missing context.",
+    "outlet": "CNN, Nov. 29, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang",
+    "script": "CNN reports that Nvidia's Jensen Huang is set to testify before House and Senate committees this week, facing lawmakers first on Tuesday, as the incoming House Intelligence chairman, Jim Himes, says the probe should focus on Alice Huang. We went to the record. The House Foreign Affairs, China Select and Intelligence committees say Huang will appear before them on December 1st, which is Tuesday, with Nvidia's general counsel the next day. And the Senate Banking Committee lists Huang as its only witness at a public hearing on export controls Thursday morning. One thing to know: the House session is a closed-door transcribed interview, so only the Senate hearing will be on camera. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "House Foreign Affairs Committee: Jensen Huang and Nvidia Agree to Appear Before Congress, Nov. 17, 2026",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress"
+      },
+      {
+        "title": "Senate Banking Committee: Protecting America's AI Advantage: Oversight of U.S. Export Controls, hearing Dec. 3, 2026",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      },
+      {
+        "title": "CNN: Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang, Nov. 29, 2026",
+        "url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang"
+      }
+    ],
+    "read": "House Foreign Affairs Committee, Nov. 17, 2026: Huang and Nvidia General Counsel Tim Teter \"voluntarily agreed to appear before the House Foreign Affairs Committee, the Select Committee on the Chinese Communist Party, and the House Intelligence Committee for transcribed interviews. ... Jensen Huang will appear before the committees on December 1st, and NVIDIA General Counsel will appear on December 2nd, both for transcribed interviews.\" Senate Banking Committee: \"Date: Thursday, December 3, 2026 ... Time: 10:00 AM ... will meet in OPEN SESSION ... The witness will be: Mr. Jensen Huang, President and Chief Executive Officer, NVIDIA.\"",
+    "corrections": []
+  },
+  {
     "id": "20261129-reframe-cnbc-centcom-iran-no-navy",
     "slot": "ReFrame",
     "lead": true,
