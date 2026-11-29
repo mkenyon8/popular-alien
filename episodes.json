@@ -234,6 +234,61 @@
     "corrections": []
   },
   {
+    "id": "20261128-field-amazon-global-strike",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-11-28T16:30:00-06:00",
+    "headline": "Amazon Workers Strike and Rally in 20+ Countries; Coverage Calls It a Global Strike, Organizers List Mostly Rallies",
+    "claim": "“Workers from countries around the world, including France, Poland, the UK, the US, Japan, Brazil and South Africa, are staging a global strike in their Amazon workplaces demanding better wages and labour rights.” — Euronews, Nov. 28, 2026",
+    "outlet": "Euronews, “Amazon workers rally for global labour strike across 20 countries,” Nov. 28, 2026",
+    "outlet_url": "https://www.euronews.com/2026/11/28/amazon-workers-rally-for-global-labour-strike-across-20-countries-on-black-friday",
+    "source_url": "https://www.euronews.com/2026/11/28/amazon-workers-rally-for-global-labour-strike-across-20-countries-on-black-friday",
+    "record_url": "https://uniglobalunion.org/news/map26/",
+    "record_title": "UNI Global Union, “Make Amazon Pay Day 2026: Amazon workers and supporters to strike and protest in over 20 countries” (Nov. 2026)",
+    "verdict": "Missing context",
+    "read": "From Black Friday, Nov. 27, to Cyber Monday, Nov. 30, 2026, UNI Global Union and Progressive International are running the seventh annual Make Amazon Pay days of action, which the organizers describe as walkouts, pickets and rallies at warehouses, delivery stations and offices in more than 20 countries. Germany's ver.di called strikes at 11 Amazon sites on Friday (Leipzig, Bad Hersfeld, Dortmund, Werne, Rheinberg, Mönchengladbach, Frankenthal, Gera, Graben, Koblenz and Achim), which UNI says is the most ever called at once; Euronews, citing EUobserver, reported 150 employees stopped work for 24 hours in Frankenthal. India's Amazon workers union and allies planned rallies in at least 23 locations, Poland's unions planned actions at four warehouses, and the Teamsters planned protests on Monday in Los Angeles and Chicago. The campaign comes two weeks after an arbitrator imposed a three-year contract on about 800 workers at Amazon's YVR2 center in Delta, British Columbia; Amazon has called that process improper and unfair. Amazon says it provides “great pay, great benefits and great opportunities — all from day one” and directly employs more than 1.5 million people. In Germany, an Amazon spokesperson denied ver.di's claim that digital trackers monitor workers, saying the company uses an inventory management system and that average starting pay is above the German minimum wage.",
+    "why": "Euronews's lead says workers in countries around the world “are staging a global strike in their Amazon workplaces,” and its headline says “global labour strike across 20 countries.” The organizers' own description lists “walkouts, pickets and rallies,” and the specific strikes cited by Euronews, Sky News and UNI are in Germany; the plans in India, the United States, Poland and elsewhere are described as rallies, protests and solidarity actions, and in Bangladesh UNI describes garment workers rather than Amazon employees. Euronews also says that “in 2026, the firm already earned €678 billion,” then ranks Amazon “in terms of sales, profits and market value”; it does not say whether €678 billion is revenue or profit or where the figure comes from.",
+    "what_would_change": "Counts from unions or Amazon of how many employees actually stopped work in each country, or a source and definition for the €678 billion figure, would change this report.",
+    "sources": [
+      {
+        "title": "Euronews, “Amazon workers rally for global labour strike across 20 countries,” Nov. 28, 2026",
+        "url": "https://www.euronews.com/2026/11/28/amazon-workers-rally-for-global-labour-strike-across-20-countries-on-black-friday"
+      },
+      {
+        "title": "Euronews (@euronews) on X, Nov. 28, 2026",
+        "url": "https://x.com/euronews/status/2126704296083251253"
+      },
+      {
+        "title": "UNI Global Union, “Make Amazon Pay Day 2026: Amazon workers and supporters to strike and protest in over 20 countries,” Nov. 2026",
+        "url": "https://uniglobalunion.org/news/map26/"
+      },
+      {
+        "title": "Sky News, “Amazon staff to strike and rally on busiest weekend of the year,” Nov. 27, 2026",
+        "url": "https://news.sky.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year-13617042"
+      },
+      {
+        "title": "Engadget, “Amazon workers around the world plan strikes and protests on Black Friday and Cyber Monday,” Nov. 26, 2026",
+        "url": "https://www.engadget.com/2329231/amazon-workers-plan-protests-on-black-friday-and-cyber-monday/"
+      },
+      {
+        "title": "Anadolu Agency, “Amazon workers strike, protest in over 20 countries on Black Friday,” Nov. 2026",
+        "url": "https://aa.com.tr/en/americas/amazon-workers-strike-protest-in-over-20-countries-on-black-friday/4140118"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261128-amazon-global-strike.mp4",
+    "script": "Coming to you virtually from Leipzig, Germany. I'm Marcus Okafor. Amazon workers say they are taking action in more than twenty countries this holiday weekend. Here's the record.\nUnions call it Make Amazon Pay, running from Black Friday to Cyber Monday. Germany's ver.di called strikes at eleven Amazon sites on Friday, the most it has ever called at once.\nLeipzig is one of those eleven sites. Elsewhere, the plans are mostly rallies: at least twenty-three locations in India, and Teamsters protests Monday in Los Angeles and Chicago.\nAmazon says it offers great pay and benefits from day one. In Germany, it denied ver.di's claim of digital trackers, saying it uses a standard inventory system.\nHow it was told.\nOne. Euronews said workers in countries around the world are staging a global strike. The organizers' own plan lists strikes in Germany, while most other actions are rallies, pickets and protests.\nTwo. Euronews said Amazon earned six hundred seventy-eight billion euros this year, then ranked it by sales, profits and market value together. Earned could mean sales or profit, and the article doesn't say which.\nFull report at popularalien.com. From Leipzig, I'm Marcus Okafor.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Marcus Okafor",
+      "dateline": "Leipzig, Germany",
+      "video_url": "https://show.popularalien.com/talk/fr-20261128-amazon-global-strike.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261128-amazon-global-strike.jpg",
+      "note": "Field reports state facts and show receipts; they never grade.",
+      "duration_s": 85.6,
+      "published_at": "2026-11-29T04:30:00-06:00"
+    }
+  },
+  {
     "id": "20261128-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-28T11:30:00-06:00",
