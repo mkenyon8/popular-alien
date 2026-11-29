@@ -642,6 +642,73 @@
     "corrections": []
   },
   {
+    "id": "20261127-field-thanksgiving-storm",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-11-27T16:30:00-06:00",
+    "headline": "Thanksgiving Storm Floods East Coast, Cuts Power to Hundreds of Thousands; Outage Counts Differ by Outlet",
+    "claim": "“A Thanksgiving storm brought foul weather to the East Coast and Midwest on Thursday, causing major power outages, disrupting holiday travel and prompting the historic postponement of New York City's Macy's Thanksgiving Day Parade.” — CBS News/AP, Nov. 27, 2026",
+    "outlet": "CBS News/AP, “Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest,” Nov. 27, 2026",
+    "outlet_url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
+    "source_url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
+    "record_url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=8534720&units=standard&bdate=20261126&edate=20261127&timezone=LST/LDT&datum=MLLW",
+    "record_title": "NOAA Tides and Currents, Atlantic City, N.J. (station 8534720) water levels, Nov. 26-27, 2026 (preliminary)",
+    "verdict": "Missing context",
+    "read": "A powerful storm hit the eastern U.S. on Thanksgiving, Thursday, Nov. 26, 2026, bringing heavy rain, high winds and tidal flooding from North Carolina to New England, plus snow in Missouri and Illinois. New Jersey Gov. Mikie Sherrill declared a statewide state of emergency Wednesday night, and New York Gov. Kathy Hochul declared one for New York City and Nassau, Suffolk and Westchester counties. Macy's postponed its Thanksgiving Day Parade to Saturday, Nov. 28, which USA Today reported was the first time in the event's century-long history it was rescheduled. NOAA's preliminary data for the Atlantic City tide gauge show a peak water level of 8.28 feet above mean lower low water at 8:30 a.m. ET on Nov. 26; ABC reported that was the city's highest tide since Superstorm Sandy in 2012. CBS/AP reported 9.16 inches of rain at Emerald Isle, N.C., and 7.3 inches of snow in St. Louis. By Friday afternoon, CBS/AP, citing PowerOutage.us, reported more than 440,000 customers still without power, led by Pennsylvania (109,000+), New Jersey (68,000+) and Maryland (54,000+). FlightAware counted about 2,500 U.S. flight delays and more than 460 cancellations Thursday, and 2,286 delays and 137 cancellations by Friday afternoon. In Maryland, the Washington Suburban Sanitary Commission asked its 1.9 million customers to conserve water during the storm and lifted the request Friday.",
+    "why": "Outage trackers such as PowerOutage.us count utility customers, meaning homes and businesses, not people, and AP described the same count as “more than 500,000 homes and businesses.” The Washington Post reported “more than 500,000 people” without power. ABC's lead said the storm “left tens of thousands of homes without power,” while the same story said “nearly half a million households” still lacked power. Peak figures also varied by outlet: the Washington Post's morning briefing said more than 700,000, USA Today more than 750,000 (its own tracker), CBS News more than 800,000 and AP more than 900,000 — and CBS and AP both cited PowerOutage.us.",
+    "what_would_change": "A time-stamped peak from PowerOutage.us or the utilities, or final restoration figures from the affected utilities, would change this report.",
+    "sources": [
+      {
+        "title": "CBS News/AP, “Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest,” Nov. 27, 2026",
+        "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/"
+      },
+      {
+        "title": "CBS News (@CBSNews) on X, Nov. 27, 2026",
+        "url": "https://x.com/CBSNews/status/2126279705154179299"
+      },
+      {
+        "title": "AP via Los Angeles Times, “Heavy rain subsides, outages remain for hundreds of thousands on East Coast,” Nov. 27, 2026",
+        "url": "https://www.latimes.com/world-nation/story/2026-11-27/heavy-rain-subsides-outages-remain-for-thousands-on-east-coast"
+      },
+      {
+        "title": "NOAA Tides and Currents, Atlantic City, N.J., station 8534720 (preliminary water levels)",
+        "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=8534720&units=standard&bdate=20261126&edate=20261127&timezone=LST/LDT&datum=MLLW"
+      },
+      {
+        "title": "PowerOutage.us",
+        "url": "https://poweroutage.us/"
+      },
+      {
+        "title": "The Washington Post, “Hundreds of thousands on East Coast remain without power after Thanksgiving storm,” Nov. 27, 2026",
+        "url": "https://www.washingtonpost.com/nation/2026/11/27/power-outages-heavy-rain-continue-east-coast-after-thanksgiving-day-storm/"
+      },
+      {
+        "title": "The Washington Post, “The 7 things to know for Friday, November 27,” Nov. 27, 2026",
+        "url": "https://www.washingtonpost.com/the-seven/2026/11/27/7-things-know-friday-november-27/"
+      },
+      {
+        "title": "USA Today, “Massive storm leaves a path of power outages, flight delays,” Nov. 27, 2026",
+        "url": "https://www.usatoday.com/story/news/weather/2026/11/27/thanksgiving-day-storm-flooding-rain-snow/92977383007/"
+      },
+      {
+        "title": "ABC News, “Millions clean up after massive Thanksgiving storms flood streets, knock out power,” Nov. 27, 2026",
+        "url": "https://abcnews.com/US/millions-clean-after-massive-thanksgiving-storms-flood-streets/story?id=138484179"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261127-thanksgiving-storm.mp4",
+    "script": "Coming to you virtually from Atlantic City, New Jersey. I'm Diego Ramirez. A Thanksgiving storm flooded the East Coast and cut power to hundreds of thousands. Here's the record.\nOn Thursday, rain, wind and tidal flooding hit from North Carolina to New England. New Jersey declared a statewide emergency, and Macy's postponed its parade to Saturday.\nHere in Atlantic City, NOAA's tide gauge peaked at about 8.3 feet, which ABC reported was the highest since Superstorm Sandy. Emerald Isle, North Carolina, got more than nine inches of rain.\nBy Friday afternoon, PowerOutage.us still showed more than 440,000 customers without power, led by Pennsylvania. FlightAware counted more than 460 flight cancellations Thursday.\nHow it was told.\nOne. The Washington Post said 500,000 people lost power. Trackers count customers, meaning homes and businesses, not people. ABC's opening said tens of thousands of homes; its own story said nearly half a million.\nTwo. The peak depended on the outlet: 700,000, 800,000, or 900,000. CBS and the AP cited the same tracker and still reported different peaks.\nFull report at popularalien.com. From Atlantic City, I'm Diego Ramirez.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Diego Ramirez",
+      "dateline": "Atlantic City, New Jersey",
+      "video_url": "https://show.popularalien.com/talk/fr-20261127-thanksgiving-storm.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261127-thanksgiving-storm.jpg",
+      "note": "Field reports state facts and show receipts; they never grade.",
+      "duration_s": 86.5,
+      "published_at": "2026-11-29T03:28:00-06:00"
+    }
+  },
+  {
     "id": "20261127-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-27T11:30:00-06:00",
@@ -789,7 +856,7 @@
     "aired_at": "2026-11-27T06:30:00-06:00",
     "headline": "The Daily Beast says Magistrate Judge Zia Faruqui found the case against two ex-FBI officials was rushed under pressure from Trump; his 48-page opinion says the charges came 'at the behest of the President,' in a ruling that prosecutors hadn't shown probable cause",
     "video_url": "",
-    "claim": "\"U.S. Magistrate Judge Zia Faruqui, who dismissed a criminal case against two former FBI agents accused of lying to Congress about past investigations of Hunter Biden, has determined that the charges were intentionally rushed under pressure from the president.\" \u2014 Annabella Rosciglione, The Daily Beast, \"Judge Exposes Trump's Botched Midterms Plot in Blistering 48-Page Opinion,\" Nov. 24, 2026",
+    "claim": "\"U.S. Magistrate Judge Zia Faruqui, who dismissed a criminal case against two former FBI agents accused of lying to Congress about past investigations of Hunter Biden, has determined that the charges were intentionally rushed under pressure from the president.\" — Annabella Rosciglione, The Daily Beast, \"Judge Exposes Trump's Botched Midterms Plot in Blistering 48-Page Opinion,\" Nov. 24, 2026",
     "source_url": "https://www.thedailybeast.com/judge-zia-faruqui-issues-scathing-48-page-opinion-on-trumps-midterms-plot",
     "record_url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-mj-00185/pdf/USCOURTS-dcd-1_26-mj-00185-0.pdf",
     "record_title": "U.S. District Court for the District of Columbia, United States v. Floris and Benavides, No. 26-mj-00185, Memorandum Opinion (ECF No. 30), signed by Magistrate Judge Zia M. Faruqui, filed Nov. 24, 2026 (GovInfo copy)",
@@ -809,7 +876,7 @@
         "url": "https://www.thedailybeast.com/judge-zia-faruqui-issues-scathing-48-page-opinion-on-trumps-midterms-plot"
       },
       {
-        "title": "CNN: The case that illustrates how Trump\u2019s retribution campaign is falling short, Nov. 27, 2026",
+        "title": "CNN: The case that illustrates how Trump’s retribution campaign is falling short, Nov. 27, 2026",
         "url": "https://www.cnn.com/2026/11/27/politics/trump-retribution-campaign-prosecution"
       }
     ],
@@ -822,7 +889,7 @@
     "aired_at": "2026-11-27T06:30:00-06:00",
     "headline": "Fox News says Visa expects holiday sales to rise 4.5% from last year, but only 1.1% after higher prices; Visa's forecast matches and puts holiday-goods inflation at about 3.4%",
     "video_url": "",
-    "claim": "\"Visa Business and Economics Insights expects holiday sales to increase 4.5% from last year \u2014 but after accounting for higher prices, the actual increase in what shoppers buy is projected to be just 1.1%.\" \u2014 Amanda Macias, Fox News Digital, \"Black Friday deals may not be bargains, marketing professor warns,\" Nov. 27, 2026",
+    "claim": "\"Visa Business and Economics Insights expects holiday sales to increase 4.5% from last year — but after accounting for higher prices, the actual increase in what shoppers buy is projected to be just 1.1%.\" — Amanda Macias, Fox News Digital, \"Black Friday deals may not be bargains, marketing professor warns,\" Nov. 27, 2026",
     "source_url": "https://www.foxnews.com/politics/how-spot-real-black-friday-savings-holiday-season-amid-affordability-squeeze",
     "record_url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-forecasts-us-holiday-spending-2026.html",
     "record_title": "Visa press release, \"Visa Forecasts U.S. Holiday Spending to Rise 4.5% as Consumers Keep the Holidays a Priority\" (Visa Business and Economic Insights 2026 U.S. Holiday Spending Outlook), Nov. 5, 2026",
@@ -851,12 +918,12 @@
     "aired_at": "2026-11-27T06:30:00-06:00",
     "headline": "CNN says the Supreme Court hears its AR-15 ban case Wednesday and that last year a unanimous Court called the AR-15 'the most popular rifle in the country'; the Court's calendar and its 2025 Smith & Wesson opinion match",
     "video_url": "",
-    "claim": "\"The Supreme Court acknowledged as much last year, noting in a unanimous opinion that the weapons are 'widely legal,' purchased by 'many ordinary consumers' and that the AR\u201315 'is the most popular rifle in the country.'\" Also: \"the justices will hear arguments Wednesday over state and local bans on 'assault-style' weapons, such as the AR-15.\" \u2014 John Fritze, CNN, \"Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case,\" Nov. 27, 2026",
+    "claim": "\"The Supreme Court acknowledged as much last year, noting in a unanimous opinion that the weapons are 'widely legal,' purchased by 'many ordinary consumers' and that the AR–15 'is the most popular rifle in the country.'\" Also: \"the justices will hear arguments Wednesday over state and local bans on 'assault-style' weapons, such as the AR-15.\" — John Fritze, CNN, \"Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case,\" Nov. 27, 2026",
     "source_url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
     "record_url": "https://www.supremecourt.gov/opinions/24pdf/23-1141_lkgn.pdf",
     "record_title": "Supreme Court of the United States, Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos, No. 23-1141, slip opinion (decided June 5, 2025)",
     "verdict": "Matches record",
-    "why": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR\u201315 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Viramontes v. Cook County and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+    "why": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Viramontes v. Cook County and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
     "what_would_change": "An amended argument calendar moving or dropping the Dec. 2 argument would make the timing out of date; a corrected version of the 2025 opinion without the quoted language, or a showing that it wasn't unanimous, would move this toward Contradicted.",
     "outlet": "CNN, Nov. 27, 2026",
     "outlet_url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
@@ -875,7 +942,7 @@
         "url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment"
       }
     ],
-    "read": "Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos, No. 23-1141, argued March 4, 2025, decided June 5, 2025. \"KAGAN, J., delivered the opinion for a unanimous Court. THOMAS, J., and JACKSON, J., filed concurring opinions.\" Slip op. at 14: Mexico focuses on \"military style\" assault weapons, \"among which it includes AR\u201315 rifles, AK\u201347 rifles, and .50 caliber sniper rifles... But those products are both widely legal and bought by many ordinary consumers. (The AR\u201315 is the most popular rifle in the country...)\" Supreme Court October Term 2026 calendar for the session beginning Nov. 30, 2026 (amended Oct. 1, 2026): Wednesday, Dec. 2: Nos. 25-238 Viramontes v. Cook County and 25-566 Grant v. Higgins (consolidated, 1 hr. for argument). Court convenes at 10 a.m.",
+    "read": "Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos, No. 23-1141, argued March 4, 2025, decided June 5, 2025. \"KAGAN, J., delivered the opinion for a unanimous Court. THOMAS, J., and JACKSON, J., filed concurring opinions.\" Slip op. at 14: Mexico focuses on \"military style\" assault weapons, \"among which it includes AR–15 rifles, AK–47 rifles, and .50 caliber sniper rifles... But those products are both widely legal and bought by many ordinary consumers. (The AR–15 is the most popular rifle in the country...)\" Supreme Court October Term 2026 calendar for the session beginning Nov. 30, 2026 (amended Oct. 1, 2026): Wednesday, Dec. 2: Nos. 25-238 Viramontes v. Cook County and 25-566 Grant v. Higgins (consolidated, 1 hr. for argument). Court convenes at 10 a.m.",
     "corrections": []
   },
   {
