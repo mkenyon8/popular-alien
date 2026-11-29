@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261129-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-29T06:30:00-06:00",
+    "headline": "Michael Dell says over 90% of the 25 million Trump Accounts he and his wife funded remain unclaimed and that at 10,000 activations a day it would take 'nearly 7 years' to activate them all; Treasury has published no claim count for those accounts, and his own numbers work out to about six years",
+    "video_url": "",
+    "claim": "\"Over 90% of the 25 million investment accounts Susan and I funded remain unclaimed. At 10,000 activations a day it would take nearly 7 years to get them all active.\" — Michael Dell (@MichaelDell) on X, Nov. 28, 2026",
+    "source_url": "https://x.com/MichaelDell/status/2126800841780638024",
+    "record_url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf",
+    "record_title": "U.S. Treasury, FY 2026 Agency Financial Report (issued Nov. 16, 2026), Trump Accounts sections and performance table, read with Treasury's Oct. 1, 2026 press release on completing automatic enrollment",
+    "verdict": "Unverifiable",
+    "why": "Treasury's records confirm the setup Dell describes: its Oct. 1 release says every eligible child under 18 now has an account that a parent must claim, and its FY 2026 financial report counts 68.5 million accounts created, about 7 million of them opened by parents through tax filing before July 4. But neither Treasury nor Invest America, the nonprofit handling the Dell gift, has published how many accounts have been claimed, let alone how many of the 25 million Dell-funded ones, and Dell's post gives no source for the 90% share or the 10,000-a-day pace. The only official figure on the record is a Treasury lawyer's remark, reported by Bloomberg Law, that about 164,000 of the 60 million auto-enrolled accounts were claimed in the first week, which points to low uptake but doesn't measure Dell's group. Dell's own figures also don't add up to his timeline: 22.5 million unclaimed accounts at 10,000 a day is about 2,250 days, roughly six years and two months, and nearly seven years would need almost all 25 million to be unclaimed.",
+    "what_would_change": "A Treasury, IRS or Invest America count of claimed accounts among the 25 million Dell-funded children, plus the current daily activation rate, would let us move this to Matches record or Contradicted.",
+    "outlet": "X post by Michael Dell (@MichaelDell), Nov. 28, 2026",
+    "outlet_url": "https://x.com/MichaelDell/status/2126800841780638024",
+    "script": "Billionaire Michael Dell says more than 90 percent of the 25 million Trump Accounts that he and his wife funded with 250 dollars each are still unclaimed, and that at 10,000 activations a day it would take nearly seven years to get them all active. We went to the record. Treasury confirms every eligible child now has an account that a parent has to claim, and its latest financial report counts 68 and a half million accounts. But Treasury has not published how many have been claimed, and nobody has published a count for Dell's 25 million. The only official number out there, a Treasury lawyer's remark about 164,000 claims in the first week, suggests uptake is low but doesn't measure Dell's group. And Dell's own math is a little off: 22 and a half million accounts at 10,000 a day is about six years, not nearly seven. Our verdict: unverifiable.",
+    "sources": [
+      {
+        "title": "Michael Dell on X: \"Over 90% of the 25 million investment accounts Susan and I funded remain unclaimed,\" Nov. 28, 2026",
+        "url": "https://x.com/MichaelDell/status/2126800841780638024"
+      },
+      {
+        "title": "U.S. Treasury: FY 2026 Agency Financial Report, Nov. 16, 2026",
+        "url": "https://home.treasury.gov/system/files/266/Treasury-FY-2026-AFR.pdf"
+      },
+      {
+        "title": "U.S. Treasury: Treasury Announces the Completion of Automatic Enrollment Today for Trump Accounts, Oct. 1, 2026",
+        "url": "https://home.treasury.gov/news/press-releases/sb0642"
+      },
+      {
+        "title": "Bloomberg Law: Trump Accounts Claimed by Under 1% of 60 Million Auto Enrolled, Oct. 8, 2026",
+        "url": "https://news.bloomberglaw.com/employee-benefits/trump-accounts-claimed-by-under-1-of-60-million-auto-enrolled"
+      },
+      {
+        "title": "Fortune: 60 million children got Trump Accounts. Fewer than 1% were claimed in the first week, Nov. 10, 2026",
+        "url": "https://fortune.com/2026/11/10/trump-accounts-unclaimed-children-investment-accounts-claim-rate-ashok-paudel/"
+      }
+    ],
+    "read": "U.S. Treasury, Oct. 1, 2026: \"With automatic enrollment complete, every eligible child under the age of eighteen with a valid Social Security number now has a Trump Account. A parent or guardian must claim the child's automatically enrolled Trump Account to manage it and allow for family members, friends, and employers to contribute.\" FY 2026 Agency Financial Report: \"Number of Trump Accounts Created (in millions) ... 68.5.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261129-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-29T06:30:00-06:00",
+    "headline": "Fox News says Britain's Department for Work and Pensions confirmed a cyberattack that led it to pull some systems offline, with no evidence personal data was taken and benefit payments continuing as normal; DWP's GOV.UK notice and the minister's remarks match, though Fox's quote from the release is reworded",
+    "video_url": "",
+    "claim": "\"The British government on Saturday confirmed that its Department for Work and Pensions was hit by a cyberattack this week, which prompted it to pull some of its systems offline as a safety precaution. The department said there’s no evidence any personal information had been compromised and payments for pensions and benefits continued to be paid out as normal.\" — Fox News (Brie Stimson), Nov. 28, 2026",
+    "source_url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
+    "record_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "record_title": "Department for Work and Pensions, \"Temporary disruption to some DWP online services,\" GOV.UK news story first published Nov. 27, 2026, updated Nov. 28, 2026 (with its change history)",
+    "verdict": "Matches record",
+    "why": "DWP's GOV.UK notice, updated at 18:18 GMT Saturday, says specialist cyber experts \"continue to investigate a cyber-attack on DWP's systems\" and that regular benefit and pension payments \"will continue to be paid as normal,\" which supports Fox's main points; Work and Pensions Secretary Pat McFadden told broadcasters the same day that systems were taken offline to protect the public and that there was no evidence personal details had been compromised. One detail is off: the line Fox puts in quotation marks as DWP's release (\"We are working with the National Cyber Security Centre...\") is a reworded version of the actual text, which reads \"Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause,\" though the meaning is the same. Fox's \"Thursday evening\" timing comes from wire reports, not the notice, which was first posted at 8:11 a.m. GMT Friday; McFadden said he was alerted overnight from Thursday into Friday.",
+    "what_would_change": "A DWP or National Cyber Security Centre update showing that personal data was accessed, or that payments were in fact disrupted by the attack, would move this toward Missing context or Contradicted.",
+    "outlet": "Fox News, Nov. 28, 2026",
+    "outlet_url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution",
+    "script": "Fox News reports that the British government has confirmed a cyberattack on its Department for Work and Pensions, the agency that pays pensions and welfare, and that some systems were pulled offline as a precaution, with no evidence personal information was compromised and payments going out as normal. We went to the record. The department's own notice on GOV.UK, updated Saturday evening, confirms experts are investigating a cyber-attack on its systems and says regular benefit and pension payments will keep being paid as normal. Work and Pensions Secretary Pat McFadden told reporters the systems were taken down to protect the public and that there's no evidence personal details were compromised. One small catch: the sentence Fox quotes from the department's release is reworded from the actual text, though it says the same thing. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "GOV.UK (DWP): Temporary disruption to some DWP online services, updated Nov. 28, 2026",
+        "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+      },
+      {
+        "title": "BBC News: DWP confirms cyber attack forced it to take pension and benefits systems offline, Nov. 28, 2026",
+        "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo"
+      },
+      {
+        "title": "Fox News: British government confirms cyberattack on welfare department, systems pulled offline as precaution, Nov. 28, 2026",
+        "url": "https://www.foxnews.com/world/british-government-confirms-cyberattack-welfare-department-systems-pulled-offline-precaution"
+      }
+    ],
+    "read": "DWP on GOV.UK, Nov. 28, 2026: \"Our team and specialist cyber experts continue to investigate a cyber-attack on DWP's systems. Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems. ... We want to reassure customers that regular benefit and pension payments will continue to be paid as normal, while our teams work at pace to safely restore online services for the public.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261129-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-29T06:30:00-06:00",
+    "headline": "CNN says Netanyahu offered to let Gadi Eisenkot serve first as prime minister in a unity government, with himself as alternate, after asserting Likud is the largest party; his Hebrew statement on X matches, and official results show Likud ahead of Eisenkot's Yashar by about 254,000 votes",
+    "video_url": "",
+    "claim": "\"In his offer on Saturday, Netanyahu claimed he would let Eisenkot serve first in a rotating premiership, with him then serving as an 'alternate' leader. ... After asserting that he should lead a unity government or go first in the rotation because his Likud party was the largest in the parliament, he said he would 'set everything aside' to let Eisenkot be the first prime minister. Netanyahu would serve as alternate prime minister, though he did not say how long Eisenkot's initial term would be.\" — CNN (Tal Shalev and Oren Liebermann), Nov. 28-29, 2026",
+    "source_url": "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+    "record_url": "https://x.com/netanyahu/status/2126710228506779999",
+    "record_title": "Benjamin Netanyahu's statement on X (in Hebrew), Nov. 28, 2026, read with the Central Elections Committee's official final results for the 26th Knesset",
+    "verdict": "Matches record",
+    "why": "Netanyahu's Hebrew statement says \"unity is the need of the hour,\" that he should naturally lead a unity government \"or at least be first in the rotation,\" and that his responsibility requires him \"to set everything aside\" and agree that Eisenkot serve first as prime minister while he serves \"at the start of the term as alternate prime minister,\" with no length given for Eisenkot's turn, all as CNN reports. He actually based his claim on votes, saying Likud is the largest party \"by a quarter million more voters\" than Eisenkot's, and the Central Elections Committee's final results support that: Likud won 1,167,591 votes and 27 seats to Yashar's 913,629 votes and 21 seats, a gap of 253,962. CNN's \"with him then serving as an alternate\" is slightly loose, since under the statement Netanyahu would be alternate prime minister from the start of Eisenkot's term, a point CNN gets right a few lines later.",
+    "what_would_change": "A fuller or later statement from Netanyahu attaching conditions or a time limit to the offer that CNN left out, or a correction to the committee's final vote totals, would move this toward Missing context.",
+    "outlet": "CNN, Nov. 28, 2026 (updated Nov. 29)",
+    "outlet_url": "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl",
+    "script": "CNN reports that Israel's caretaker prime minister, Benjamin Netanyahu, offered to let his rival Gadi Eisenkot serve first as prime minister in a unity government, with Netanyahu as alternate prime minister, after arguing he should go first because Likud is the biggest party. We went to the record. Netanyahu's statement on X, in Hebrew, says unity is the need of the hour, that he would set everything aside, and that Eisenkot would serve first while he serves as alternate prime minister at the start of the term. He gives no length for Eisenkot's turn, just as CNN says. Netanyahu also claimed Likud beat Eisenkot's party by a quarter million votes. The official election results back that up: about 1.17 million votes for Likud to about 914,000 for Eisenkot's Yashar, a gap of roughly 254,000. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Benjamin Netanyahu on X (Hebrew statement offering Eisenkot the first rotation), Nov. 28, 2026",
+        "url": "https://x.com/netanyahu/status/2126710228506779999"
+      },
+      {
+        "title": "Central Elections Committee for the 26th Knesset: Official final national results",
+        "url": "https://votes26.bechirot.gov.il/?lang=en"
+      },
+      {
+        "title": "JTA: Israel Election Results 2026, final results and who will form the government",
+        "url": "https://www.jta.org/israel-votes-2026"
+      },
+      {
+        "title": "CNN: Israel's Netanyahu and rival Eisenkot hold talks to try and break election deadlock, Nov. 28, 2026",
+        "url": "https://www.cnn.com/2026/11/28/world/israel-netanyahu-power-sharing-intl"
+      }
+    ],
+    "read": "Netanyahu on X, Nov. 28, 2026 (PopArticles translation from Hebrew): \"Likud under my leadership is the largest party in the country, by a wide margin of a quarter million more voters than Eisenkot's party. Naturally, I should lead the unity government, or at least be first in the rotation. But ... my responsibility as a leader requires me to set everything aside, including the principle of the largest party, and to agree that Gadi Eisenkot will serve first as prime minister, and I will serve at the start of the term as alternate prime minister.\" Central Elections Committee final results: Likud 1,167,591 votes (27 seats); Yashar 913,629 votes (21 seats).",
+    "corrections": []
+  },
+  {
     "id": "20261128-reframe-france24-air-force-cloud-one-breach",
     "slot": "ReFrame",
     "lead": true,
