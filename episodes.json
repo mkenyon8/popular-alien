@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261129-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-29T17:30:00-06:00",
+    "headline": "Sen. Bernie Sanders says over 42% of recent college graduates are underemployed; the New York Fed's latest figure is 42.5% for graduates aged 22 to 27, though the data don't measure his claim that AI is making it worse",
+    "video_url": "",
+    "claim": "\"Today, over 42% of recent college graduates are underemployed. Many are deeply in debt and cannot find jobs commensurate with their degrees. AI is making a bad situation worse.\" — Sen. Bernie Sanders (@SenSanders) on X, Nov. 29, 2026",
+    "source_url": "https://x.com/SenSanders/status/2127127013995557331",
+    "record_url": "https://www.newyorkfed.org/research/college-labor-market",
+    "record_title": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, 2026:Q3 quarterly update",
+    "verdict": "Matches record",
+    "why": "The New York Fed's 2026:Q3 update says the underemployment rate for recent college graduates \"ticked up to 42.5 percent,\" so Sanders' \"over 42%\" is accurate. The Fed defines recent graduates as those aged 22 to 27 with at least a bachelor's degree, and counts someone as underemployed when they work in a job that typically doesn't require a degree; it also notes that many such jobs are \"fairly skilled and well paid.\" The same update shows unemployment for this group fell to 5.2 percent, its lowest in more than a year, and the Fed's figures don't measure AI's role, so that part of the post is his argument, not something the data show.",
+    "what_would_change": "A later New York Fed release that revises the Q3 underemployment rate below 42 percent would make the claim outdated. Separate research that ties the rise in graduate underemployment to AI would back up the rest of the post.",
+    "outlet": "X post by Sen. Bernie Sanders (@SenSanders), Nov. 29, 2026",
+    "outlet_url": "https://x.com/SenSanders/status/2127127013995557331",
+    "script": "Senator Bernie Sanders posted that today, over forty-two percent of recent college graduates are underemployed, and that AI is making a bad situation worse. We went to the record. The New York Fed tracks this number every quarter. Its latest update, for the third quarter of 2026, puts the underemployment rate for recent graduates at forty-two point five percent. That's college grads aged twenty-two to twenty-seven working in jobs that typically don't require a degree. The Fed also notes that many of those jobs are fairly skilled and well paid, and that unemployment for this group fell to five point two percent, its lowest in more than a year. The data don't measure AI's role, so that part is his argument. On the number: our verdict, matches the record.",
+    "sources": [
+      {
+        "title": "Sen. Bernie Sanders on X: \"Today, over 42% of recent college graduates are underemployed,\" Nov. 29, 2026",
+        "url": "https://x.com/SenSanders/status/2127127013995557331"
+      },
+      {
+        "title": "Federal Reserve Bank of New York: The Labor Market for Recent College Graduates, 2026:Q3",
+        "url": "https://www.newyorkfed.org/research/college-labor-market"
+      }
+    ],
+    "read": "Federal Reserve Bank of New York, 2026:Q3 Quarterly Highlights: \"Labor market conditions improved for recent college graduates in the third quarter of 2026 but remained challenging. The unemployment rate fell to 5.2 percent, its lowest level in more than a year, though the underemployment rate ticked up to 42.5 percent.\" FAQ: \"Early career graduates are those aged 22 to 27 ... A college graduate working in a job that typically does not require a college degree is considered underemployed.\" Also: \"Many underemployed college graduates actually work in 'non-college' jobs that are fairly skilled and well paid.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261129-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-29T17:30:00-06:00",
+    "headline": "Fox News says Pennsylvania's House passed a reproductive-rights constitutional amendment, HB 1957, 102-101 in December 2025, with language allowing regulation after fetal viability; the Legislature's record matches, and shows the bill never got past a Senate committee",
+    "video_url": "",
+    "claim": "\"The Pennsylvania House passed a separate reproductive rights amendment, House Bill 1957, in December 2025 by a 102-101 vote. The proposal would allow the state to regulate abortions after fetal viability but prohibit restrictions on abortions deemed medically necessary to protect the pregnant patient's life or physical or mental health. ... An amendment would need majority approval in both chambers in two consecutive legislative sessions before going to Pennsylvania voters for final approval.\" — Fox News (Stepheny Price), Nov. 29, 2026",
+    "source_url": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+    "record_url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+    "record_title": "Pennsylvania General Assembly, House Bill 1957 (2025-2026 Regular Session), bill history and Printer's No. 2711 text, a joint resolution proposing an amendment to the Pennsylvania Constitution on personal reproductive liberty",
+    "verdict": "Matches record",
+    "why": "The Legislature's bill page shows HB 1957 got \"Third consideration and final passage, Dec. 17, 2025 (102-101),\" and the amended text lets the Commonwealth \"regulate the provision of abortion care after fetal viability\" but never prohibit an abortion that is \"medically indicated to protect the life or physical or mental health\" of the patient, as Fox says. The same record shows the bill was sent to the Senate State Government Committee on Dec. 22, 2025 and has not moved since, which fits Ballotpedia's finding that no amendment passed both chambers in 2025-2026, so Shapiro's push has to start the two-session process over. Fox's description of that process is right, though Pennsylvania also allows a rarely used one-session emergency route that needs a two-thirds vote in each chamber.",
+    "what_would_change": "A Senate vote on HB 1957 before the session ends, or a correction to the House roll call, would change this. So would an official reading of Article XI that differs from the two-session process described here.",
+    "outlet": "Fox News, Nov. 29, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+    "script": "Fox News, covering Governor Josh Shapiro's pledge to put abortion rights in Pennsylvania's Constitution, reports that the state House already passed a reproductive rights amendment, House Bill 1957, by a 102 to 101 vote in December 2025, and that it would let the state regulate abortion after fetal viability. We went to the record. The General Assembly's own bill page shows final House passage on December 17, 2025, 102 to 101, and the amended text says exactly that, with an exception for care to protect the patient's life or physical or mental health. That record also shows the bill went to a Senate committee and stopped there, so any new amendment must pass both chambers in two consecutive sessions before voters decide. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Pennsylvania General Assembly: House Bill 1957, 2025-2026 Regular Session, bill information and history",
+        "url": "https://www.palegis.us/legislation/bills/2025/hb1957"
+      },
+      {
+        "title": "Pennsylvania General Assembly: HB 1957, Printer's No. 2711 (as amended Dec. 16, 2025), bill text PDF",
+        "url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1957/PN2711"
+      },
+      {
+        "title": "Ballotpedia News: How legislative control changes could affect constitutional amendments in Wisconsin, Pennsylvania, and other states, Nov. 10, 2026",
+        "url": "https://news.ballotpedia.org/2026/11/10/how-legislative-control-changes-could-affect-constitutional-amendments-in-wisconsin-pennsylvania-and-other-states/"
+      },
+      {
+        "title": "Fox News: Josh Shapiro doubles down on abortion rights pledge for state Constitution, Nov. 29, 2026",
+        "url": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back"
+      }
+    ],
+    "read": "Pennsylvania General Assembly, HB 1957 history: \"Third consideration and final passage, Dec. 17, 2025 (102-101) ... In the Senate: Referred to State Government, Dec. 22, 2025.\" PN 2711 text, proposed Article I, § 30(B): \"Notwithstanding subsection (A), the Commonwealth may regulate the provision of abortion care after fetal viability, except that in no circumstance shall the Commonwealth prohibit an abortion that, in the professional judgment of an attending health care professional, is medically indicated to protect the life or physical or mental health of the pregnant individual.\" Ballotpedia: \"No amendments passed both chambers during the most recent session (2025-2026), either, so lawmakers will need to start the two-session process for any new proposals.\" Note: Fox also cites Rep. Otten's Nov. 5, 2026 proposal as House Bill 2857; when we checked, the Legislature's live bill page for HB 2857 listed a different bill, so this check does not rely on that bill number.",
+    "corrections": []
+  },
+  {
+    "id": "20261129-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-29T17:30:00-06:00",
+    "headline": "CNN says Black Friday retail spending rose nearly 6% from last year, led by electronics and software up 7.9%, with in-store spending up 3.8%, per Mastercard SpendingPulse; Mastercard's release matches, and the figures are not adjusted for inflation",
+    "video_url": "",
+    "claim": "\"Consumers purchased more on Black Friday this year despite inflationary pressures, with US retail spending up nearly 6% year-over-year, according to a Mastercard SpendingPulse analysis. ... Spending on that tech category was up 7.9% year-over-year on Black Friday. ... Apparel spending rose 4.4% year-over-year, according to Mastercard, while jewelry spending rose 4.6%. ... in-store spending rose 3.8% on Black Friday, the strongest since 2022, according to Mastercard.\" — CNN (Auzinea Bacon), Nov. 29, 2026",
+    "source_url": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase",
+    "record_url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html",
+    "record_title": "Mastercard press release, \"Mastercard SpendingPulse: Tech takes center stage this Black Friday as U.S. retail sales rise 5.8% YOY,\" Nov. 28, 2026",
+    "verdict": "Matches record",
+    "why": "Mastercard's release says U.S. retail sales excluding gas and autos were \"up 5.8% on Black Friday 2026,\" with electronics and software up 7.9%, apparel up 4.4%, jewelry up 4.6% and in-store spending up 3.8%, \"the strongest Black Friday for in-store since 2022,\" which is what CNN reports. Mastercard calls the figures preliminary, and both it and CNN note they are \"not adjusted for inflation,\" so part of the gain reflects higher prices rather than more goods bought. Mastercard also put e-commerce growth at 13.4%; the separate $13.1 billion online figure in CNN's story comes from Adobe Analytics, which we did not check here.",
+    "what_would_change": "A revised Mastercard SpendingPulse release with a different Black Friday growth rate, or inflation-adjusted figures showing a smaller real gain, would change this.",
+    "outlet": "CNN, Nov. 29, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase",
+    "script": "CNN reports that Black Friday retail spending climbed nearly six percent from last year, according to Mastercard SpendingPulse, with electronics and software up seven point nine percent and in-store spending up three point eight percent, the strongest since 2022. We went to the record. Mastercard's own release says U.S. retail sales excluding gas and autos rose five point eight percent on Black Friday, with tech up seven point nine, apparel up four point four, jewelry up four point six, and in-store spending up three point eight, its best Black Friday since 2022. One thing to keep in mind: these are preliminary numbers and they are not adjusted for inflation, so some of that growth is just higher prices. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Mastercard: Mastercard SpendingPulse: Tech takes center stage this Black Friday as U.S. retail sales rise 5.8% YOY, Nov. 28, 2026",
+        "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html"
+      },
+      {
+        "title": "CNN: Black Friday spending climbs nearly 6% with a focus on tech products, Nov. 29, 2026",
+        "url": "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase"
+      }
+    ],
+    "read": "Mastercard, Nov. 28, 2026: \"According to preliminary insights from Mastercard SpendingPulse, U.S. retail sales excluding gas and autos were up 5.8% on Black Friday 2026, compared to Black Friday 2025. Mastercard SpendingPulse measures in-store and online retail sales, representing all payment types, and is not adjusted for inflation. Shoppers put money toward tech this Black Friday, with electronics and software spending up 7.9% YOY. ... In-store spending rose 3.8%, the strongest Black Friday for in-store since 2022. ... Apparel spending grew 4.4%, while jewelry rose 4.6% on Black Friday.\"",
+    "corrections": []
+  },
+  {
     "id": "20261129-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-29T11:30:00-06:00",
