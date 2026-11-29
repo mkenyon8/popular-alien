@@ -1,5 +1,40 @@
 [
   {
+    "id": "20261129-reframe-cnbc-centcom-iran-no-navy",
+    "slot": "ReFrame",
+    "lead": true,
+    "aired_at": "2026-11-29T08:46:59-06:00",
+    "label": "Story of the Day",
+    "claim": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    "outlet": "CNBC",
+    "outlet_url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+    "source_url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+    "record_url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+    "record_title": "CNBC, “U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls,” Nov. 28, 2026",
+    "read": "CNBC reports that U.S. Central Command denied claims by Iran's Navy commander, Amir Shahram Irani, that Iranian forces struck the USS Abraham Lincoln on the first day of the war and that the U.S. charges ships millions of dollars to pass through the Strait of Hormuz. Speaking to Tasnim, Irani also said Iranian commandos took back two seized tankers and captured the sleeping team guarding one of them. CENTCOM answered on X: \"Iran no longer has a navy,\" the Abraham Lincoln Carrier Strike Group \"was well defended and never struck by Iran\" and \"safely returned to the United States last month,\" and there is no toll for passing ships. It called the commander's account \"another fabricated lie.\" Iran's Navy chief made three big claims with no evidence. CENTCOM's rebuttal on the carrier is backed by the record, but its line that Iran \"no longer has a navy\" goes further than the facts, and the same day Iran's Guards Navy was claiming mine strikes in the strait. Irani's argument gets a D-: three dramatic claims and not one piece of evidence, with no ship names, no captured Americans shown and no damage to a carrier that sailed home last month. CENTCOM gets a C-. On the carrier, the record is on its side. But \"Iran no longer has a navy\" is a hasty generalization: heavy losses to Iran's regular fleet don't mean it has no naval forces at all, and its Revolutionary Guards Navy is still claiming operations in the strait. \"Restored freedom of navigation\" also sits awkwardly next to a U.S. blockade and tanker attacks that pushed oil prices up this week. CNBC's report earns a B+: the headline is accurate, both sides are quoted in full, and its context on the blockade of Iranian ports, a third carrier sent last week and Brent's weekly gain quietly undercuts CENTCOM's claim. But it repeats \"Iran no longer has a navy\" without testing it. Graded C across 3 arguments (Iran Navy Commander Amir Shahram Irani D-; U.S. Central Command C-; CNBC B+). Scorecard: 33% valid, 33% cogent, 50% supported, 80% fallacy-free.",
+    "grade": "C",
+    "scores": {
+      "valid": 33,
+      "cogent": 33,
+      "supported": 50,
+      "fallacy_free": 80
+    },
+    "why": "Iran's Navy chief made three big claims with no evidence. CENTCOM's rebuttal on the carrier is backed by the record, but its line that Iran \"no longer has a navy\" goes further than the facts, and the same day Iran's Guards Navy was claiming mine strikes in the strait. Key question: If Iran has no navy, why does the U.S. still need a blockade and a third carrier in Hormuz?",
+    "sources": [
+      {
+        "title": "CNBC, “U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls,” Nov. 28, 2026",
+        "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261129-centcom-iran-no-navy-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261129-centcom-iran-no-navy-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... CNBC reports: U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls.\nLet's grade the headline.\nHere's the question worth asking. If Iran has no navy, why does the U.S. still need a blockade and a third carrier in Hormuz?\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261129-morning",
     "slot": "Morning Check",
     "aired_at": "2026-11-29T06:30:00-06:00",
