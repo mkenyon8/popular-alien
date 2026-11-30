@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261130-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-30T11:30:00-06:00",
+    "headline": "The White House's Rapid Response account says gas prices hit their lowest level since March; AAA and EIA data match, but the national average is still about 50 cents a gallon higher than a year ago",
+    "video_url": "",
+    "claim": "\"Gas prices hit lowest level since March as national average falls\" — Rapid Response 47 (@RapidResponse47), the White House's rapid-response account, on X, Nov. 30, 2026, sharing a CNY Central story that cites AAA's $3.50 national average",
+    "source_url": "https://x.com/RapidResponse47/status/2127400882656719223",
+    "record_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W",
+    "record_title": "U.S. Energy Information Administration, Weekly U.S. Regular All Formulations Retail Gasoline Prices (release of Nov. 24, 2026), read with AAA's national average gas prices page for Nov. 30, 2026",
+    "verdict": "Missing context",
+    "why": "The headline matches the record: AAA put the national average for regular at $3.5065 on Nov. 30, down from $3.6366 a week earlier and $4.2046 a month earlier, and EIA's weekly survey shows $3.642 for Nov. 23, the lowest reading since the week of March 9 ($3.502). What the post leaves out is that prices are still well above last year: AAA's year-ago average was $3.0048, about 50 cents (roughly 17%) lower, and EIA's weekly price was $3.061 a year earlier and stayed under $3 a gallon from December 2025 through February 2026 before jumping in March.",
+    "what_would_change": "If the national average fell back to or below its year-ago level of about $3.00, the 'lowest since March' framing would no longer leave out that comparison and this would move to Matches record. If EIA's Dec. 1 survey or AAA's daily average rose above the March 9-week level, the 'lowest since March' claim itself would no longer hold.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), Nov. 30, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2127400882656719223",
+    "script": "The White House's Rapid Response account told its followers that gas prices just hit their lowest level since March. We went to the record. AAA's national average for regular is about three dollars and fifty-one cents today, down thirteen cents from last week and about seventy cents from a month ago. The Energy Information Administration's weekly survey agrees: its latest reading is the lowest since the second week of March. But the post leaves out the comparison drivers feel most. A year ago, AAA's average was about three dollars even, so gas still costs roughly fifty cents a gallon more than it did last Thanksgiving. Prices are falling, but they haven't fallen back to where they were before the spring spike. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Rapid Response 47 on X: \"Gas prices hit lowest level since March as national average falls\" Nov. 30, 2026",
+        "url": "https://x.com/RapidResponse47/status/2127400882656719223"
+      },
+      {
+        "title": "CNY Central: Gas prices hit lowest level since March as national average falls, Nov. 30, 2026",
+        "url": "https://cnycentral.com/news/local/gas-prices-hit-lowest-level-since-march-as-national-average-falls"
+      },
+      {
+        "title": "EIA: Weekly U.S. Regular All Formulations Retail Gasoline Prices (Dollars per Gallon)",
+        "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=EMM_EPMR_PTE_NUS_DPG&f=W"
+      },
+      {
+        "title": "AAA: Gas Prices, national average (price as of 11/30/26)",
+        "url": "https://gasprices.aaa.com/"
+      }
+    ],
+    "read": "AAA national average, regular, price as of 11/30/26: \"Current Avg. $3.5065 ... Yesterday Avg. $3.5174 ... Week Ago Avg. $3.6366 ... Month Ago Avg. $4.2046 ... Year Ago Avg. $3.0048.\" EIA weekly U.S. regular retail price (dollars per gallon): 2025-Nov 11/24 3.061 ... 2026-Feb 02/23 2.937; 2026-Mar 03/02 3.015, 03/09 3.502, 03/16 3.720 ... 2026-Nov 11/02 4.153, 11/09 3.995, 11/16 3.805, 11/23 3.642. Release Date: 11/24/2026.",
+    "corrections": []
+  },
+  {
+    "id": "20261130-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-30T11:30:00-06:00",
+    "headline": "Fox News says Washington spent nearly $7.4 trillion in fiscal 2026 while collecting about $5.4 trillion, or $1.37 for every dollar, with Social Security, Medicare, Medicaid and interest making up about 61%; Treasury's year-end statement matches, though Social Security ran a bit higher than Fox's $1.65 trillion",
+    "video_url": "",
+    "claim": "\"The federal government spent nearly $7.4 trillion in fiscal 2026 while collecting about $5.4 trillion, leaving a deficit of nearly $2 trillion. Put simply, Washington spent about $1.37 for every dollar it collected. ... Social Security, Medicare, Medicaid and interest on the national debt together accounted for about $4.5 trillion, or roughly 61% of federal spending.\" — Fox News (Amanda Macias), Nov. 29, 2026",
+    "source_url": "https://www.foxnews.com/politics/washington-spent-1-37-every-dollar-brought-money-went",
+    "record_url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/",
+    "record_title": "U.S. Treasury, Bureau of the Fiscal Service, Monthly Treasury Statement for September 2026 (fiscal year 2026 to date), Table 9 (receipts and outlays by function) and Table 5 (outlays by agency), via Fiscal Data",
+    "verdict": "Matches record",
+    "why": "Treasury's year-end statement shows fiscal 2026 outlays of $7,395.8 billion and receipts of $5,403.3 billion, a $1,992.5 billion deficit and $1.37 spent per dollar collected, as Fox says. Medicare ($1,072.6 billion), Medicaid grants to states ($723.0 billion), net interest ($1,051.8 billion), defense ($965.2 billion), income security ($694.2 billion) and veterans ($416.2 billion) all match Fox's figures. Social Security outlays were $1,667.1 billion, slightly more than Fox's 'about $1.65 trillion,' but the big-four total of about $4.51 trillion, 61.0% of spending, matches. Fiscal 2026 ran from October 2025 through September 2026.",
+    "what_would_change": "A revised Treasury or OMB final-year report showing materially different fiscal 2026 totals, for example outlays or receipts off by tens of billions, or a different big-four share, would move this toward Missing context or Contradicted.",
+    "outlet": "Fox News, Nov. 29, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/washington-spent-1-37-every-dollar-brought-money-went",
+    "script": "Fox News reports that Washington spent about one dollar and thirty-seven cents for every dollar it took in during fiscal 2026, and that Social Security, Medicare, Medicaid and interest on the debt ate up about 61 percent of the budget. We checked the Treasury Department's year-end Monthly Treasury Statement. Spending was about 7.4 trillion dollars, revenue about 5.4 trillion, and the deficit just under 2 trillion. Divide them and you get one thirty-seven. Medicare, Medicaid, interest, defense and veterans' spending all line up with Fox's numbers. The one small miss: Social Security came to about 1.67 trillion, a little more than the 1.65 trillion Fox cites. Add the big four together and it's about 4.5 trillion dollars, 61 percent of all spending. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Washington spent $1.37 for every dollar it brought in. Here's where the money went, Nov. 29, 2026",
+        "url": "https://www.foxnews.com/politics/washington-spent-1-37-every-dollar-brought-money-went"
+      },
+      {
+        "title": "Treasury Fiscal Data: Monthly Treasury Statement (MTS)",
+        "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/"
+      },
+      {
+        "title": "Treasury Fiscal Data API: MTS Table 9, receipts and outlays by function, record date Sept. 30, 2026",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-09-30"
+      },
+      {
+        "title": "Treasury Fiscal Data API: MTS Table 5, outlays by agency, record date Sept. 30, 2026",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_5?filter=record_date:eq:2026-09-30"
+      }
+    ],
+    "read": "MTS, September 2026, current fiscal year to date: Total receipts 5,403,326,758,960.81; Total outlays 7,395,799,983,313.23. Outlays by function: Social Security 1,667,097,265,194.46; Medicare 1,072,626,018,868.53; Net Interest 1,051,753,969,311.11; National Defense 965,160,356,821.48; Income Security 694,224,470,394.36; Veterans Benefits and Services 416,204,104,589.87. Table 5: Grants to States for Medicaid 722,976,709,337.78.",
+    "corrections": []
+  },
+  {
+    "id": "20261130-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-11-30T11:30:00-06:00",
+    "headline": "CNN says the Supreme Court hears ex-Georgia Tech coach MaChelle Joseph's bid to sue under Title IX on Monday, after an 11th Circuit panel ruled against her in 2024 and the full court declined review last year, with the Trump administration backing the university system; the docket matches",
+    "video_url": "",
+    "claim": "\"A three-judge panel of the Atlanta-based 11th US Circuit Court of Appeals ruled in 2024 that Joseph could not rely on Title IX. The full appeals court declined to review that decision last year. ... The case is consolidated with a similar suit filed by Thomas Crowther ... The Trump administration is supporting the university system.\" — CNN, Nov. 30, 2026",
+    "source_url": "https://www.cnn.com/2026/11/30/politics/supreme-court-georgia-tech",
+    "record_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html",
+    "record_title": "Supreme Court of the United States, docket No. 25-183, Thomas Crowther, et al. v. Board of Regents of the University System of Georgia, et al.",
+    "verdict": "Matches record",
+    "why": "The Supreme Court docket lists the 11th Circuit decision date as Nov. 7, 2024 and rehearing denied April 8, 2025, matching CNN's 'in 2024' and 'last year.' It shows Joseph's appeal (No. 23-11037) consolidated with Crowther's (No. 23-12475), the case set for argument Monday, Nov. 30, 2026, and argued that day. The United States filed an amicus brief 'in support of respondents' on Aug. 24, 2026 and argued for the respondents' side as amicus, so the Trump administration is backing the university system as CNN says.",
+    "what_would_change": "A docket entry showing the United States had switched sides or withdrawn its brief, or a corrected docket with different lower-court dates, would move this toward Missing context or Contradicted. The court's eventual decision, expected by the end of the term, won't change whether CNN described the case accurately.",
+    "outlet": "CNN, Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/politics/supreme-court-georgia-tech",
+    "script": "CNN reports that the Supreme Court is hearing a case Monday over whether school employees can sue for sex discrimination under Title IX, brought by former Georgia Tech head coach MaChelle Joseph and an Augusta University art professor, Thomas Crowther. CNN says an appeals court panel ruled against Joseph in 2024, the full court declined to rehear it last year, and the Trump administration is backing the university system. We checked the Supreme Court's own docket. The 11th Circuit's decision is dated November 7, 2024. Rehearing was denied April 8, 2025. The two cases are consolidated, argument was set for November 30, and the docket now shows the case argued today. The United States filed a brief in support of the university system and argued on its side. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Georgia Tech says former coach was fired for ‘toxic team environment.’ Her case heads to the Supreme Court, Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/politics/supreme-court-georgia-tech"
+      },
+      {
+        "title": "Supreme Court docket No. 25-183, Crowther v. Board of Regents of the University System of Georgia",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html"
+      },
+      {
+        "title": "SCOTUSblog: Court to hear argument on whether school employees may bring suit under Title IX, Nov. 25, 2026",
+        "url": "https://www.scotusblog.com/2026/11/court-to-hear-argument-on-whether-school-employees-may-bring-suit-under-title-ix/"
+      },
+      {
+        "title": "Oyez: Crowther v. Board of Regents of the University System of Georgia, No. 25-183",
+        "url": "https://www.oyez.org/cases/2026/25-183"
+      }
+    ],
+    "read": "Docket 25-183: \"Case Numbers: (23-12475, 23-11037) Decision Date: November 7, 2024 Rehearing Denied: April 8, 2025\" ... \"Aug 24 2026 Brief amicus curiae of United States in support of respondents filed.\" ... \"Sep 04 2026 SET FOR ARGUMENT on Monday, November 30, 2026.\" ... \"Nov 30 2026 Argued. For petitioners: Gregory J. Dubinsky, New York, N. Y. For respondents: John Henry Thompson, Solicitor General, Atlanta, Ga.; and Max E. Schulman, Assistant to the Solicitor General, Department of Justice, Washington, D. C. (for United States, as amicus curiae.)\"",
+    "corrections": []
+  },
+  {
     "id": "20261130-reframe-cnbc-spacex-denies-iran-starlink",
     "slot": "ReFrame",
     "lead": true,
