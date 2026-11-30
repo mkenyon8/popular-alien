@@ -1,5 +1,120 @@
 [
   {
+    "id": "20261130-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-30T06:30:00-06:00",
+    "headline": "Elon Musk says 'USAID funded the coronavirus research that killed millions of people'; GAO records show USAID money did reach the Wuhan Institute of Virology, for virus detection and surveillance work, but no official finding ties that work, or any lab, to the pandemic's origin",
+    "video_url": "",
+    "claim": "\"USAID funded the coronavirus research that killed millions of people and shut down the world!\" — Elon Musk (@elonmusk) on X, Nov. 29, 2026, quoting a post that said USAID funneled $53 million to EcoHealth Alliance, which funded research at the Wuhan Institute of Virology",
+    "source_url": "https://x.com/elonmusk/status/2127098674518040653",
+    "record_url": "https://www.gao.gov/assets/gao-23-106119.pdf",
+    "record_title": "U.S. Government Accountability Office, GAO-23-106119, \"Federal Research: NIH Could Take Additional Actions to Manage Risks Involving Foreign Subrecipients\" (June 2023), read with the CIA's Jan. 25, 2025 statement on COVID-19's origin",
+    "verdict": "Unverifiable",
+    "why": "Part of the claim matches the record: GAO found the Wuhan Institute of Virology received three subawards totaling $1,413,720 from 2014 to 2021, one of them USAID money passed from UC Davis's PREDICT-2 award through EcoHealth Alliance. But GAO says USAID's funding to the institute \"supported pathogen detection and disease surveillance activities\"; the experiments combining bat coronaviruses with SARS and MERS were paid for under an NIH grant. The record also doesn't show that any of this research caused the pandemic. The CIA's January 2025 assessment favors a research-related origin only with \"low confidence\" and says both lab and natural origins \"remain plausible,\" and no U.S. agency has publicly found that SARS-CoV-2 came from USAID-funded work, so the \"killed millions\" link is beyond what the record shows.",
+    "what_would_change": "A high-confidence U.S. intelligence or scientific finding that SARS-CoV-2 or a close progenitor came out of the Wuhan Institute of Virology's USAID-funded PREDICT work would move this toward Matches record. Strong evidence of a natural spillover, such as an infected intermediate animal traced to the Wuhan market, would move it toward Contradicted.",
+    "outlet": "X post by Elon Musk (@elonmusk), Nov. 29, 2026",
+    "outlet_url": "https://x.com/elonmusk/status/2127098674518040653",
+    "script": "Elon Musk told his followers on X that USAID funded the coronavirus research that killed millions of people and shut down the world. The post has nearly 100,000 likes. We went to the record. A 2023 Government Accountability Office report confirms that U.S. money reached the Wuhan Institute of Virology: three subawards worth about 1.4 million dollars, one of them USAID money routed through UC Davis and EcoHealth Alliance. But GAO says the USAID money paid for virus detection and disease surveillance. The experiments that combined bat coronaviruses with SARS and MERS were funded by an NIH grant. And no U.S. agency has found that this research started the pandemic. The CIA leans toward a lab origin, but only with low confidence, and it says a natural origin is still plausible. Our verdict: unverifiable.",
+    "sources": [
+      {
+        "title": "Elon Musk on X: \"USAID funded the coronavirus research that killed millions of people and shut down the world!\" Nov. 29, 2026",
+        "url": "https://x.com/elonmusk/status/2127098674518040653"
+      },
+      {
+        "title": "GAO-23-106119: Federal Research: NIH Could Take Additional Actions to Manage Risks Involving Foreign Subrecipients, June 2023",
+        "url": "https://www.gao.gov/assets/gao-23-106119.pdf"
+      },
+      {
+        "title": "NBC News: CIA shifts assessment on Covid origins, saying lab leak likely caused outbreak, Jan. 25, 2025",
+        "url": "https://www.nbcnews.com/politics/politics-news/cia-shifts-assessment-covid-origins-saying-lab-leak-likely-caused-outb-rcna189284"
+      },
+      {
+        "title": "Fox News: US taxpayer funds flowed to Chinese entities that conducted coronavirus research before COVID pandemic: GAO, June 2023",
+        "url": "https://www.foxnews.com/politics/us-taxpayer-funds-flowed-chinese-entities-conducting-coronavirus-research-covid-pandemic-gao"
+      },
+      {
+        "title": "KanekoaTheGreat on X: the post Musk quoted, Nov. 29, 2026",
+        "url": "https://x.com/KanekoaTheGreat/status/2127097583487369489"
+      }
+    ],
+    "read": "GAO-23-106119: \"WIV: Three subawards totaling $1,413,720 disbursed\" ... \"USAID’s funding to the selected entities, through second-tier subawards to Wuhan University and WIV, supported pathogen detection and disease surveillance activities.\" CIA spokesperson, Jan. 25, 2025: \"CIA assesses with low confidence that a research-related origin of the COVID-19 pandemic is more likely than a natural origin based on the available body of reporting. CIA continues to assess that both research-related and natural origin scenarios of the COVID-19 pandemic remain plausible.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261130-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-30T06:30:00-06:00",
+    "headline": "Fox News says Spain's Interior Ministry projected 135 seats for the People's Party and 115 for the Socialists; the ministry's completed provisional count gives the PP 132 and the Socialists 116, though Vox's 52 seats and the right's majority match",
+    "video_url": "",
+    "claim": "\"By the time 98% of votes were tallied, Interior Ministry projections put the PP at 135 seats and the right-wing Vox party at 52, easily clearing the 176-seat threshold required to govern. Sanchez’s Socialist Party was projected to win 115 seats. ... Voter turnout hit 79.6% — the highest Spain has seen since 1982, according to Reuters.\" — Fox News (Sophia Compton), Nov. 29, 2026, updated Nov. 30, 2026",
+    "source_url": "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose",
+    "record_url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+    "record_title": "Spain's Interior Ministry provisional results for the Nov. 29, 2026 Congress of Deputies election at 100% counted, as published by public broadcaster RTVE (source: Ministerio del Interior)",
+    "verdict": "Contradicted",
+    "why": "The Interior Ministry's provisional count, with 100% of votes tallied, gives the People's Party 132 seats, the Socialists 116 and Vox 52. That puts PP plus Vox at 184, above the 176 needed for a majority, so Fox's Vox figure and its majority point match, but its 135 and 115 don't. Live counts showed 132, 116 and 52 from at least 99.94% counted, hours before Fox updated the story Monday morning without changing the numbers, and we found no ministry figure of 135. Turnout of 79.52% is the highest since 1982's 79.97%, which supports Fox's turnout line, though RTVE notes the provisional figure leaves out votes from Spaniards abroad and usually falls once they're added.",
+    "what_would_change": "An Interior Ministry or Central Electoral Board record, such as the formal count starting Dec. 4, showing the People's Party at 135 seats and the Socialists at 115 would move this to Matches record.",
+    "outlet": "Fox News, Nov. 29, 2026 (updated Nov. 30)",
+    "outlet_url": "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose",
+    "script": "Fox News, reporting on Spain's election and President Trump's reaction to Pedro Sánchez's defeat, says Interior Ministry projections gave the conservative People's Party 135 seats, Vox 52 and Sánchez's Socialists 115. We went to the record. With every vote counted, the Interior Ministry's provisional results give the People's Party 132 seats and the Socialists 116. Vox does have 52, and the right does have its majority, 184 seats out of 350. Those final numbers were posted hours before Fox updated its story on Monday morning, but the story still has 135 and 115. Fox's line on turnout, the highest since 1982, holds up. But the seat counts don't. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "Fox News: Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose,' Nov. 29, 2026 (updated Nov. 30)",
+        "url": "https://www.foxnews.com/world/trump-celebrates-spanish-voters-boot-longtime-socialist-pm-sanchez-he-deserves-lose"
+      },
+      {
+        "title": "RTVE: Resultados Elecciones Generales 2026 al Congreso (source: Ministerio del Interior)",
+        "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/"
+      },
+      {
+        "title": "RTVE: La participación alcanza la cifra más alta desde 1982, Nov. 29, 2026",
+        "url": "https://www.rtve.es/noticias/20261129/elecciones-2026-datos-participacion/17321123.shtml"
+      },
+      {
+        "title": "El Constitucional: Spain election results 2026 live, 29N vote count",
+        "url": "https://www.elconstitucional.es/en/spain-general-election-2026-results-live-29n-vote-count-today_98_126.html"
+      }
+    ],
+    "read": "RTVE results page, source Ministerio del Interior, 100% counted: \"PP 32,5% 132 ... PSOE 28,9% 116 ... VOX 16,1% 52\"; turnout \"79,5% participación.\" RTVE, Nov. 29: \"La participación en las elecciones generales de este domingo ha llegado al 79,52% del censo ... Es la cifra más alta registrada desde los comicios de 1982, cuando votó el 79,97% de los electores.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261130-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-11-30T06:30:00-06:00",
+    "headline": "CNN says Rodrigo Duterte pleaded not guilty as his ICC trial opened, facing three counts of crimes against humanity for murder and attempted murder from 2011 to 2019, with more than 500 victims taking part and about 100 prosecution witnesses; the ICC's case records match",
+    "video_url": "",
+    "claim": "\"Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court to charges of crimes against humanity ... Now 81, Duterte faces three counts of crimes against humanity for murder and attempted murder for attacks that took place from 2011 to 2019, when he was Davao City mayor and Philippine president. ... More than 500 victims have been allowed to take part in the case and around 100 prosecution witnesses are expected to testify.\" — CNN (Kathleen Magramo), Nov. 30, 2026",
+    "source_url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+    "record_url": "https://www.icc-cpi.int/philippines/duterte",
+    "record_title": "International Criminal Court, The Prosecutor v. Rodrigo Roa Duterte (ICC-01/21-01/25) case page and trial-opening information sheet, read with the ICC's Nov. 27, 2026 notice that the trial would open Nov. 30",
+    "verdict": "Matches record",
+    "why": "The ICC's case page says Pre-Trial Chamber I confirmed all three counts of crimes against humanity on April 23, 2026, for murder and attempted murder allegedly committed between Nov. 1, 2011 and March 16, 2019, covering his time as Davao City mayor and as president. It also says judges have authorized more than 500 victims to take part and that prosecutors expect to call about 100 witnesses, and his listed birth date of March 28, 1945 makes him 81. The ICC's Nov. 27 notice set the opening for Nov. 30 and said judges would first ask him to plead; the not-guilty plea itself comes from CNN's courtroom reporting. One detail: 2011 to 2019 is the span of the whole alleged attack, while the three counts cover narrower windows, from 2013 to around June 2016 in Davao and from July 2016 to September 2018 nationwide.",
+    "what_would_change": "An ICC transcript or press release showing Duterte entered a different plea or none, or a court record putting the number of participating victims or planned witnesses well away from CNN's figures, would move this to Missing context or Contradicted.",
+    "outlet": "CNN, Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+    "script": "CNN reports that former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court, where he faces three counts of crimes against humanity for murder and attempted murder in his drug war, from 2011 to 2019, with more than 500 victims taking part and about 100 prosecution witnesses expected. We went to the record. The court's own case page confirms all three counts were approved for trial in April, for killings allegedly committed between November 2011 and March 2019, when he was Davao mayor and then president. It says more than 500 victims are authorized to take part and prosecutors plan to call about 100 witnesses. The court had set Monday's opening, with Duterte asked to plead first. One small catch: that 2011-to-2019 span is the whole alleged campaign, and the three counts themselves cover 2013 to 2018. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Duterte pleads not guilty at ICC drugs war trial, Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk"
+      },
+      {
+        "title": "International Criminal Court: Duterte case page, The Prosecutor v. Rodrigo Roa Duterte, ICC-01/21-01/25",
+        "url": "https://www.icc-cpi.int/philippines/duterte"
+      },
+      {
+        "title": "International Criminal Court: Trial in the case of The Prosecutor v. Rodrigo Roa Duterte to open on 30 November, Nov. 27, 2026",
+        "url": "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november"
+      },
+      {
+        "title": "International Criminal Court: ICC Pre-Trial Chamber I confirms all charges against Rodrigo Roa Duterte and commits him to trial, April 23, 2026",
+        "url": "https://www.icc-cpi.int/news/icc-pre-trial-chamber-i-confirms-all-charges-against-rodrigo-roa-duterte-and-commits-him-trial"
+      }
+    ],
+    "read": "ICC case page: \"On 23 April 2026, Pre-Trial Chamber I unanimously confirmed all the charges comprised of three counts of crimes against humanity brought by the Prosecutor against Rodrigo Roa Duterte and committed him to trial\" ... \"allegedly committed ... between 1 November 2011 and 16 March 2019\" ... \"To date, the Judges have authorized more than 500 victims to participate in the proceedings\" ... \"The Prosecution currently anticipates calling approximately 100 witnesses.\"",
+    "corrections": []
+  },
+  {
     "id": "20261129-late",
     "slot": "Late Check",
     "aired_at": "2026-11-29T23:00:00-06:00",
