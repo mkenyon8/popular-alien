@@ -301,6 +301,63 @@
     "corrections": []
   },
   {
+    "id": "20261129-field-spain-election",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-11-29T16:30:00-06:00",
+    "headline": "Spain's Snap Election Gives PP and Vox a Majority; 'Record Turnout' Is a 6 P.M. Figure, and Spain Has No Exit Polls",
+    "claim": "“Spain heads to polls as early data shows record ballots cast in general election” — BBC News, Nov. 29, 2026",
+    "outlet": "BBC News, “Spain election: Voters head to the polls as early data shows record ballots cast in general election,” Nov. 29, 2026",
+    "outlet_url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt",
+    "source_url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt",
+    "record_url": "https://resultados-elecciones.rtve.es/generales/2026/congreso",
+    "record_title": "Interior Ministry official results, Congress of Deputies, Nov. 29, 2026 (via RTVE; 100% counted)",
+    "verdict": "Missing context",
+    "read": "Spain held a snap general election on Sunday, Nov. 29, 2026, eight months early, after Congress rejected Prime Minister Pedro Sánchez's housing measures. About 38.6 million people were eligible, including 2.66 million abroad, to elect 350 members of the Congress of Deputies and 209 senators; 176 seats is a majority. The Interior Ministry put turnout at 68.15% at 6 p.m., the highest ever at that hour, above 63.45% in 1996 and 53.13% at the same hour in 2023; those figures exclude postal votes (Correos accepted 1,012,033) and voters abroad. The Interior Ministry's official turnout was 79.5%, compared with 70.4% in 2023. With 100% of the vote counted, the official count gave Alberto Núñez Feijóo's People's Party 132 seats, Sánchez's Socialists 116 and Santiago Abascal's far-right Vox 52, up from 33 in 2023. Together the People's Party and Vox have 184 seats, eight over the 176 needed for a majority. Vox has not been in a national government since Spain's return to democracy.",
+    "why": "BBC's headline said “early data shows record ballots cast” and Al Jazeera said early figures “suggest a record turnout.” The record the Interior Ministry reported is for the 6 p.m. check-in, and the 15-point jump is measured against July 2023, a vote held in the summer holiday period with a record 2,471,935 postal ballots that the 6 p.m. figure does not include. Ynet News, citing Reuters, called RTVE's Sigma Dos survey “an exit poll ... conducted near the time of the elections”; the BBC reported that Spain “doesn't have any exit polls” and that the survey of 19,500 voters ran up until Saturday, with a range for the People's Party and Vox of 173 to 184 seats, from three short of a majority to eight over. The official count put them at 184 seats, at the top of that range.",
+    "what_would_change": "A revised official seat tally would change the majority arithmetic in this report.",
+    "sources": [
+      {
+        "title": "BBC News, “Spain election: Voters head to the polls as early data shows record ballots cast in general election,” live page, Nov. 29, 2026",
+        "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+      },
+      {
+        "title": "BBC World (@BBCWorld) on X, Nov. 29, 2026",
+        "url": "https://x.com/BBCWorld/status/2127108821185114413"
+      },
+      {
+        "title": "Interior Ministry official results via RTVE, Congress of Deputies 2026 (100% counted)",
+        "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+      },
+      {
+        "title": "El País, “Record numbers head to the polls in Spain, with turnout reaching 68.2% by 6 pm,” Nov. 29, 2026",
+        "url": "https://english.elpais.com/spain/2026-11-29/record-numbers-head-to-the-polls-in-spain-with-turnout-reaching-682-by-6-pm.html"
+      },
+      {
+        "title": "Ynet News, “Spain Elections: Polls Close, Significant Gains for Far-Right,” Nov. 29, 2026",
+        "url": "https://www.ynetnews.com/article/ktu7l2oz2"
+      },
+      {
+        "title": "Al Jazeera English (@AJEnglish) on X, Nov. 29, 2026",
+        "url": "https://x.com/AJEnglish/status/2127084334179893613"
+      },
+      {
+        "title": "Xinhua, “World news summary at 1530 GMT, Nov. 29,” Nov. 29, 2026",
+        "url": "https://english.news.cn/20261129/b68f0a133f7646a588d4243341f6ceb6/c.html"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261129-spain-election.mp4",
+    "script": "Coming to you virtually from Madrid, Spain. I'm Diego Ramirez. Spain voted Sunday in a snap election that could bring the far right into national government. Here's the record.\nPrime Minister Pedro Sánchez called the vote eight months early, after Congress rejected his housing measures. About 38.6 million people could vote. A majority is 176 of 350 seats.\nBy 6 p.m., the Interior Ministry put turnout at 68.2 percent, the highest ever at that hour. More than a million postal votes were not yet included.\nWith 100 percent counted, the People's Party had 132 seats, the Socialists 116, and Vox 52, up from 33 in 2023. Together the People's Party and Vox have 184 seats, eight over the 176 needed for a majority.\nHow it was told.\nOne. Headlines called it record turnout. That is a 6 p.m. record, measured against July 2023, a summer vote with record postal ballots that the 6 p.m. figure leaves out.\nTwo. One outlet, citing Reuters, called the state broadcaster's survey an exit poll. The BBC said Spain has no exit polls, and that survey ended Saturday.\nFull report at popularalien.com. From Madrid, I'm Diego Ramirez.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Diego Ramirez",
+      "dateline": "Madrid, Spain",
+      "video_url": "https://show.popularalien.com/talk/fr-20261129-spain-election.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261129-spain-election.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261129-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-29T11:30:00-06:00",
