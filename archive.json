@@ -1,5 +1,40 @@
 [
   {
+    "id": "20261130-reframe-cnbc-spacex-denies-iran-starlink",
+    "slot": "ReFrame",
+    "lead": true,
+    "aired_at": "2026-11-30T09:02:52-06:00",
+    "label": "Story of the Day",
+    "claim": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "outlet": "CNBC",
+    "outlet_url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "source_url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "record_url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "record_title": "CNBC, “Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction,” Nov. 29, 2026",
+    "read": "CNBC reports that Elon Musk's SpaceX denied a Washington Post report that Iran used Starlink against U.S. forces, and demanded a retraction. The Post's report, as relayed by CNBC, rests on four anonymous sources; the Pentagon says it has no record of the classified CENTCOM report the Post cites. SpaceX said on X it has no evidence, internally or from the Pentagon, that Starlink was used by Iranian forces, \"Because it never happened.\" The Post's claim rests on four anonymous sources. SpaceX's denial goes further than its evidence: no proof isn't proof it never happened. And the Pentagon denied a document, not the event. The Post's argument gets a B-: four sources is more than one, and the claim is specific, but every source is anonymous, and the one document readers could check is the one the Pentagon says it has no record of. SpaceX gets a D+: its own words only support \"we haven't seen it,\" not \"it never happened,\" and the Pentagon it leans on denied a document, not the event. CNBC's report earns an A-: the headline is accurate, and the body shows the Pentagon's denial covers a document, not the event, and that the president called it possible, but the headline itself leads with the denial alone, so skimmers miss that nobody on the record has actually ruled it out. Graded C+ across 3 arguments (The Washington Post B-; SpaceX D+; CNBC A-). Scorecard: 67% valid, 67% cogent, 50% supported, 80% fallacy-free.",
+    "grade": "C+",
+    "scores": {
+      "valid": 67,
+      "cogent": 67,
+      "supported": 50,
+      "fallacy_free": 80
+    },
+    "why": "The Post's claim rests on four anonymous sources. SpaceX's denial goes further than its evidence: no proof isn't proof it never happened. And the Pentagon denied a document, not the event. Key question: If it never happened, why won't the Pentagon say so?",
+    "sources": [
+      {
+        "title": "CNBC, “Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction,” Nov. 29, 2026",
+        "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261130-spacex-denies-iran-starlink-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261130-spacex-denies-iran-starlink-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... CNBC reports: Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction.\nLet's grade the headline.\nHere's the question worth asking. If it never happened, why won't the Pentagon say so?\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261130-morning",
     "slot": "Morning Check",
     "aired_at": "2026-11-30T06:30:00-06:00",
