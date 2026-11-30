@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261130-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-30T17:30:00-06:00",
+    "headline": "The White House says household incomes are at historic highs and poverty rates 'have never been lower'; Census confirms record median income, but calls the 10.2% poverty rate 'one of the lowest on record,' statistically tied with 2019",
+    "video_url": "",
+    "claim": "\"Incomes up and poverty down, major wins for the American people. As a result of President Trump's effective economic policies, household incomes are at historic highs and poverty rates have never been lower.\" — The White House (@WhiteHouse) on X, Nov. 30, 2026, with a graphic reading \"Real household incomes at all time high, poverty rates at all time low\"",
+    "source_url": "https://x.com/WhiteHouse/status/2127465305836269862",
+    "record_url": "https://www2.census.gov/library/publications/2026/demo/p60-290.pdf",
+    "record_title": "U.S. Census Bureau, \"Poverty in the United States: 2025\" (P60-290, Sept. 2026), read with the Census Bureau's Sept. 15, 2026 release \"Income, Poverty and Health Insurance Coverage in the United States: 2025\"",
+    "verdict": "Missing context",
+    "why": "The income half matches: Census says real median household income was $87,460 in 2025, up 2.6% from 2024 and \"the highest on record dating back to 1967.\" The poverty half goes further than the record. Census says the official rate fell to 10.2%, \"one of the lowest rates on record,\" but adds that it \"was not statistically different from the 2019 poverty rate of 10.5 percent,\" and the broader Supplemental Poverty Measure stayed flat at 13.1%. Only the child (13.4%) and Hispanic (13.9%) official rates are called historic lows. These are 2025 survey figures, and the reports don't attribute the changes to any administration's policies.",
+    "what_would_change": "If Census reported an official poverty rate that was statistically lower than every previous year, and the Supplemental Poverty Measure also fell to a record low, 'never been lower' would match the record. A Census revision that dropped 2025 median income below an earlier year would undercut the income claim. An independent analysis tying the 2025 changes to specific policies would test the 'as a result of' part.",
+    "outlet": "X post by the White House (@WhiteHouse), Nov. 30, 2026",
+    "outlet_url": "https://x.com/WhiteHouse/status/2127465305836269862",
+    "script": "The White House posted today that, thanks to President Trump's economic policies, household incomes are at historic highs and poverty rates have never been lower. We went to the record. The Census Bureau's September report does show real median household income at eighty-seven thousand, four hundred sixty dollars in 2025, the highest since its records begin in 1967. So that part checks out. The poverty part goes a step too far. The official poverty rate fell to ten point two percent, and Census calls that one of the lowest rates on record. But it also says that number is not statistically different from 2019's ten point five percent. And the broader Supplemental Poverty Measure, which counts taxes and benefits, didn't budge at thirteen point one percent. Child poverty and Hispanic poverty did hit historic lows. And nothing in the Census reports credits any administration's policies for the change. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "The White House on X: \"Incomes up and poverty down, major wins for the American people...\" Nov. 30, 2026",
+        "url": "https://x.com/WhiteHouse/status/2127465305836269862"
+      },
+      {
+        "title": "U.S. Census Bureau: Income, Poverty and Health Insurance Coverage in the United States: 2025 (press release), Sept. 15, 2026",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html"
+      },
+      {
+        "title": "U.S. Census Bureau: Poverty in the United States: 2025 (P60-290)",
+        "url": "https://www2.census.gov/library/publications/2026/demo/p60-290.pdf"
+      },
+      {
+        "title": "U.S. Census Bureau: Income in the United States: 2025 (P60-289)",
+        "url": "https://www.census.gov/library/publications/2026/demo/p60-289.html"
+      }
+    ],
+    "read": "Census press release, Sept. 15, 2026: \"real median household income was $87,460 in 2025, the highest on record dating back to 1967. The official poverty rate fell 0.5 percentage points to 10.2% in 2025. The following 2025 findings were not statistically different from 2024: the Supplemental Poverty Measure (SPM) rate in 2025 was 13.1%...\" P60-290: \"In 2025, the official poverty rate fell 0.5 percentage points to 10.2 percent, the third consecutive annual decline and one of the lowest rates on record\"; footnote 16: \"The 2025 poverty rate of 10.2 percent was not statistically different from the 2019 poverty rate of 10.5 percent.\" \"Poverty rates for Hispanic individuals and children under age 18 both fell to historic lows in 2025.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261130-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-30T17:30:00-06:00",
+    "headline": "Fox News says a House task force report accuses the CIA of covering up what it knew about Lee Harvey Oswald, with three senior officers giving false or misleading accounts; the report matches, and says it does not show CIA involvement in the assassination itself",
+    "video_url": "",
+    "claim": "\"The report found that the CIA had four years of surveillance intelligence related to Lee Harvey Oswald leading up to the assassination, but senior officials at the agency instead misled the public by saying he was not on their radar. ... 'Three senior CIA officers gave false or misleading accounts to official investigators about what the agency knew of accused assassin Lee Harvey Oswald before President Kennedy's assassination and concealed the agency's operational interest in him,' it adds.\" — Fox News (Anders Hagstrom), Nov. 30, 2026",
+    "source_url": "https://www.foxnews.com/politics/house-task-force-report-accuses-cia-decades-long-coverup-surrounding-jfk-assassination",
+    "record_url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf",
+    "record_title": "House Committee on Oversight and Government Reform, Task Force on the Declassification of Federal Secrets staff report, \"What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176,\" Nov. 30, 2026",
+    "verdict": "Matches record",
+    "why": "The report's finding No. 4 matches Fox's quote word for word: three senior CIA officers, named as Richard Helms, James Angleton and George Joannides, \"gave false or misleading accounts to official investigators\" about Oswald. It also says the CIA's description of Oswald as an \"unknown quantity\" (from a 1967 CIA dispatch) \"served as a cover story,\" and that senior officers collected at least 180 pages on him in the four years before the assassination, with Angleton's staff reading his mail for much of that time. Fox's \"four years of surveillance intelligence\" is a loose summary of that. Fox's story also leaves out two limits the report sets on itself: it says it \"is not an investigation,\" and that the records don't show CIA \"operational involvement in the assassination itself.\"",
+    "what_would_change": "If newly released CIA files or testimony showed that Helms, Angleton or Joannides had told investigators what the agency knew about Oswald, the report's finding, and Fox's account of it, would be in doubt. If the task force revised or withdrew its finding on the officers' accounts, the verdict would change.",
+    "outlet": "Fox News, Nov. 30, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/house-task-force-report-accuses-cia-decades-long-coverup-surrounding-jfk-assassination",
+    "script": "Fox News reports that a new House task force report accuses the CIA of a decades-long cover-up about what it knew of Lee Harvey Oswald before President Kennedy was killed. We read the report. Released today by the House Oversight Committee's task force on declassification, chaired by Representative Anna Paulina Luna, it says three senior CIA officers, Richard Helms, James Angleton and George Joannides, gave false or misleading accounts to investigators about Oswald. Fox quotes that finding word for word. The report also says the CIA's old line that Oswald was an unknown quantity was a cover story, since senior officers collected at least a hundred and eighty pages on him in the four years before the assassination, and read his mail for much of that time. Two things the report stresses that Fox doesn't mention: it calls itself a review of records, not an investigation, and it says the files don't show the CIA was involved in the assassination itself. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: House report accuses CIA of decades-long cover-up in JFK assassination, Nov. 30, 2026",
+        "url": "https://www.foxnews.com/politics/house-task-force-report-accuses-cia-decades-long-coverup-surrounding-jfk-assassination"
+      },
+      {
+        "title": "House Oversight Committee Task Force staff report: What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176 (PDF), Nov. 30, 2026",
+        "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf"
+      },
+      {
+        "title": "House Oversight Committee: Task Force on the Declassification of Federal Secrets Releases Report on Status of JFK Assassination Files",
+        "url": "https://oversight.house.gov/release/task-force-on-the-declassification-of-federal-secrets-releases-report-on-status-of-jfk-assassination-files/"
+      }
+    ],
+    "read": "Task force report, finding 3: \"Oswald was a person known to senior CIA operations officers who collected at least one hundred eighty pages of information about him in the four years before President Kennedy was killed... For much of the time, counterintelligence chief James Angleton had Oswald under mail surveillance.\" \"WHAT'S NEW: The CIA's portrayal of Oswald as unknown quantity served as a cover story, a narrative that concealed the details of its longstanding interest in Oswald.\" Finding 4: \"Three senior CIA officers gave false or misleading accounts to official investigators about what the Agency knew of accused assassin Lee Harvey Oswald before President Kennedy's assassination and concealed the Agency's operational interest in him. They were deputy director Richard Helms, counterintelligence chief James Angleton, and covert action branch chief George Joannides.\" Scope: \"This report is not an investigation. It is a review of records.\" \"The newly declassified record shows operational involvement with Oswald — surveillance, contact through intermediaries, propaganda exploitation — but it does not show operational involvement in the assassination itself.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261130-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-11-30T17:30:00-06:00",
+    "headline": "CNN says a magnitude 7.4 earthquake struck about 180 miles east-southeast of Attu Station in Alaska's Aleutian Islands around 6:07 p.m. Sunday, followed minutes later by a magnitude 6 aftershock; USGS records match, though one aftershock time is an hour off in Alaska time",
+    "video_url": "",
+    "claim": "\"A powerful 7.4-magnitude earthquake struck near Alaska's remote Aleutian Islands on Sunday night, according to the US Geological Survey... The initial quake was reported around 6:07 p.m. Alaska time, around 180 miles east-southeast of Attu Station, Alaska, and a strong aftershock of magnitude 6 struck minutes later, according to USGS.\" — CNN, Nov. 30, 2026",
+    "source_url": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+    "record_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+    "record_title": "U.S. Geological Survey event page, M 7.4 - 295 km ESE of Attu Station, Alaska (event us6000uee5), read with the USGS earthquake catalog for the aftershock sequence",
+    "verdict": "Matches record",
+    "why": "USGS lists a reviewed magnitude 7.4 quake at 03:07:41 UTC Nov. 30, which is 6:07 p.m. Sunday Alaska time, 295 km (about 183 miles) east-southeast of Attu Station at a depth of 10 km. A magnitude 6.0 followed at 6:12 p.m. CNN's Monday aftershocks also match USGS: a 5.2 at 3:53 a.m., about 162 miles away, and a 5.0 at 4 a.m., about 171 miles away. The one slip is the magnitude 4.7 CNN puts at 9:17 a.m. Alaska time: USGS logs it at 19:17 UTC, which is 10:17 a.m. Alaska time (9:17 a.m. in the Hawaii-Aleutian time zone).",
+    "what_would_change": "A USGS revision of the main shock's magnitude away from 7.4, or of its location or timing, would change the verdict. So would USGS reclassifying the magnitude 6.0 as a separate event rather than part of the sequence.",
+    "outlet": "CNN, Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk",
+    "script": "CNN reports that a magnitude seven point four earthquake struck near Alaska's Aleutian Islands Sunday evening, around six-oh-seven Alaska time, about a hundred and eighty miles east-southeast of Attu Station, with a magnitude six aftershock minutes later. We checked the U.S. Geological Survey's records. The main shock is listed as a reviewed seven point four, at six-oh-seven p.m. Alaska time, two hundred ninety-five kilometers, or about a hundred and eighty-three miles, east-southeast of Attu Station. A magnitude six point oh followed five minutes later. CNN's Monday morning aftershocks, a five point two and a five point oh, match too. One small slip: CNN puts a four point seven aftershock at nine-seventeen a.m. Alaska time, but USGS logs it at ten-seventeen Alaska time. Nine-seventeen is the time in the western Aleutians' own Hawaii-Aleutian time zone. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning, Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/us/alaska-earthquake-california-aftershocks-cnn-hnk"
+      },
+      {
+        "title": "USGS: M 7.4 - 295 km ESE of Attu Station, Alaska (us6000uee5)",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+      },
+      {
+        "title": "USGS: M 6.0 - 287 km ESE of Attu Station, Alaska (us6000uee7)",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+      },
+      {
+        "title": "USGS earthquake catalog query: M4.5+ within 400 km of the epicenter since 03:00 UTC Nov. 30, 2026",
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-30T03:00&minmagnitude=4.5&latitude=51.8&longitude=177.1&maxradiuskm=400"
+      }
+    ],
+    "read": "USGS catalog (times UTC): us6000uee5 M7.4 mww, 295 km ESE of Attu Station, Alaska, 2026-11-30 03:07:41 (18:07 AKST Nov. 29), depth 10 km, review status reviewed; us6000uee7 M6.0, 287 km ESE of Attu Station, 03:12:50 (18:12 AKST); us6000uehy M5.2, 261 km ESE, 12:53:16 (03:53 AKST); us6000uei0 M5.0, 275 km ESE, 13:00:00 (04:00 AKST); us6000ueky M4.7, 273 km ESE, 19:17:38 (10:17 AKST / 09:17 HST).",
+    "corrections": []
+  },
+  {
     "id": "20261130-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-30T11:30:00-06:00",
