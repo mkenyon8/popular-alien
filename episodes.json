@@ -1,5 +1,128 @@
 [
   {
+    "id": "20261201-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-01T06:30:00-06:00",
+    "headline": "White House Chief of Staff Stephen Miller says 'we're winning on manufacturing, we're winning on wages, we're winning on hiring'; BLS data show factory jobs about where they were in January 2025, payrolls up about 1 million, and inflation-adjusted pay down 1.1% so far in 2026",
+    "video_url": "",
+    "claim": "\"We're winning on manufacturing, we're winning on wages, we're winning on hiring.\" — White House Chief of Staff Stephen Miller on Fox News' \"Hannity,\" Nov. 30, 2026, in a clip posted by the White House's Rapid Response 47 account (@RapidResponse47)",
+    "source_url": "https://x.com/RapidResponse47/status/2127605627836940710",
+    "record_url": "https://data.bls.gov/timeseries/CES0500000013",
+    "record_title": "U.S. Bureau of Labor Statistics, Current Employment Statistics: real average hourly earnings of all private employees (CES0500000013), manufacturing employment (CES3000000001), total nonfarm payrolls (CES0000000001) and average hourly earnings (CES0500000003), seasonally adjusted, January 2025 through October 2026 (September and October 2026 preliminary)",
+    "verdict": "Missing context",
+    "why": "BLS figures show manufacturing employment at 12.681 million in October 2026, almost the same as the 12.673 million of January 2025. Factories lost about 93,000 jobs in 2025 and regained about 101,000 this year. Total payrolls grew by about 1.03 million over those 21 months, roughly 49,000 a month, and unemployment is 4.1%, compared with 4.0% in January 2025. Average hourly pay is up 6.0% since January 2025, but prices rose 5.8%. After inflation, the bureau's real hourly earnings figure is $11.26, compared with $11.24 then, and it has dropped 1.1% since January 2026 because 2026 prices (up 3.3%) have grown faster than pay (up 2.3%). Hiring has grown and manufacturing is recovering in 2026, but 'winning on wages' doesn't hold up after inflation this year.",
+    "what_would_change": "Revisions to the preliminary September and October figures, or a November jobs report (due Dec. 4) and CPI showing real hourly earnings climbing back above their January 2026 level, would strengthen the wages claim. If the 2026 manufacturing gains were revised away, that part of the claim would be weaker.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), quoting Stephen Miller on Fox News' \"Hannity,\" Nov. 30, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2127605627836940710",
+    "script": "White House Chief of Staff Stephen Miller told Fox's Sean Hannity that the administration is winning on manufacturing, winning on wages and winning on hiring, and that Republicans need to learn to sell those wins. We checked Labor Department data through October. Manufacturing employment is twelve point six eight million, almost exactly where it was in January of last year. Factories lost about ninety-three thousand jobs in twenty twenty-five and gained about a hundred and one thousand back this year. Payrolls overall are up about one million since January twenty twenty-five, around forty-nine thousand a month, and unemployment is four point one percent. Wages are the weak spot. Average hourly pay is up six percent since January twenty twenty-five, but prices are up almost as much, and after inflation, hourly pay has fallen about one percent since January of this year, because prices have risen faster than paychecks in twenty twenty-six. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Rapid Response 47 on X: Stephen Miller on Hannity, 'We're winning on manufacturing... wages... hiring,' Nov. 30, 2026",
+        "url": "https://x.com/RapidResponse47/status/2127605627836940710"
+      },
+      {
+        "title": "Fox News: Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year, Dec. 1, 2026",
+        "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
+      },
+      {
+        "title": "BLS: Real average hourly earnings, all private employees, 1982-84 dollars (CES0500000013)",
+        "url": "https://data.bls.gov/timeseries/CES0500000013"
+      },
+      {
+        "title": "BLS: All employees, manufacturing (CES3000000001)",
+        "url": "https://data.bls.gov/timeseries/CES3000000001"
+      },
+      {
+        "title": "BLS: All employees, total nonfarm (CES0000000001)",
+        "url": "https://data.bls.gov/timeseries/CES0000000001"
+      },
+      {
+        "title": "BLS: Average hourly earnings, all private employees (CES0500000003)",
+        "url": "https://data.bls.gov/timeseries/CES0500000003"
+      }
+    ],
+    "read": "Transcript of the 37-second clip in the Rapid Response post: 'We're winning in the war on drugs, we're winning in Venezuela, we're winning on manufacturing, we're winning on wages, we're winning on hiring, we're winning on closing down the Department of Education... We've arrested 35,000 criminals in DC and Memphis alone.' BLS API, seasonally adjusted (Sep-Oct 2026 preliminary): manufacturing employment Jan 2025 12,673K, Dec 2025 12,580K, Oct 2026 12,681K. Total nonfarm Jan 2025 158,268K, Dec 2025 158,432K, Oct 2026 159,293K. Average hourly earnings, private: Jan 2025 $35.84, Jan 2026 $37.15, Oct 2026 $38.00. Real average hourly earnings (1982-84 $): Jan 2025 $11.24, Jan 2026 $11.38, Oct 2026 $11.26. CPI-U SA: Jan 2025 318.961, Jan 2026 326.588, Oct 2026 337.476. Unemployment rate: Jan 2025 4.0%, Oct 2026 4.1%. October 2025 data missing from BLS because of the shutdown.",
+    "corrections": []
+  },
+  {
+    "id": "20261201-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-01T06:30:00-06:00",
+    "headline": "Fox News says HUD's mixed-status housing rule takes effect Dec. 14 and will let HUD redirect $218 million to citizen families on waitlists; the rule confirms the date, but $218 million is the high end of HUD's estimate, and HUD calls it a transfer between families, not a saving",
+    "video_url": "",
+    "claim": "HUD Secretary Scott Turner's rule change is \"set to take effect Dec. 14,\" \"eliminates a Clinton-era policy that granted prorated federal housing aid to families of 'mixed' immigration statuses,\" and \"Turner's office has said the agency will then be able to redirect $218 million in resources toward American citizen families languishing on waitlists.\" — Fox News Digital (Charles Creitz and Hannah Brennan), Dec. 1, 2026",
+    "source_url": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
+    "record_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status",
+    "record_title": "HUD final rule, \"Housing and Community Development Act of 1980: Verification of Eligible Status,\" 91 FR 72978 (Nov. 12, 2026), Docket No. FR-6524-F-02, read with HUD's implementation page and California Attorney General Rob Bonta's Nov. 23, 2026 lawsuit announcement",
+    "verdict": "Missing context",
+    "why": "The rule lists Dec. 14, 2026 as its effective date. It ends open-ended prorated aid by making it 'a temporary condition pending verification' of every household member, which replaces the 1995 Section 214 rules written under President Clinton. HUD's own figures, though, put the shift at '$167 million to $218 million annually,' so Fox gives only the top number. HUD also says the money is a 'transfer, not a saving' that moves from mixed-status families to eligible families on waitlists. Fox's '22 states' only works if Pennsylvania counts. The California attorney general's list shows the attorneys general of 21 states plus the District of Columbia, and Pennsylvania joined through its governor.",
+    "what_would_change": "A court order in California v. HUD (D. Mass.) or the related cities' lawsuit postponing the rule would make the Dec. 14 date outdated. If HUD published a new estimate putting the transfer at a single $218 million, or calling it net savings, the missing-context finding would no longer apply.",
+    "outlet": "Fox News, Dec. 1, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing",
+    "script": "Fox News reports that Pennsylvania Governor Josh Shapiro joined Democratic attorneys general suing to block a HUD rule that takes effect December fourteenth, ending prorated housing aid for families with mixed immigration status, and that HUD says it can redirect two hundred eighteen million dollars to citizen families on waitlists. We read the final rule in the Federal Register. The December fourteenth effective date matches. The rule makes prorated aid for mixed-status families temporary, pending verification of every household member, replacing rules from nineteen ninety-five. But HUD's own estimate is a range, from one hundred sixty-seven million to two hundred eighteen million dollars a year, and HUD calls it a transfer from one group of low-income renters to another, not a saving. Fox also says twenty-two states sued. The coalition is twenty-one state attorneys general plus Washington, D.C., with Pennsylvania joining through its governor. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Fox News: Josh Shapiro joins lawsuit blocking HUD rule on noncitizen housing aid (Dems accused of putting illegal immigrants first after suing Trump's HUD over taxpayer-funded housing), Dec. 1, 2026",
+        "url": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing"
+      },
+      {
+        "title": "Federal Register: Housing and Community Development Act of 1980: Verification of Eligible Status, final rule, Nov. 12, 2026",
+        "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status"
+      },
+      {
+        "title": "HUD: Verification of Eligible Status (implementation page and key dates)",
+        "url": "https://www.hud.gov/hud-partners/verification-of-eligible-status"
+      },
+      {
+        "title": "California Attorney General: Bonta files lawsuit against federal efforts to strip housing support for mixed-status immigrant households, Nov. 23, 2026",
+        "url": "https://oag.ca.gov/node/633275"
+      }
+    ],
+    "read": "91 FR 72978: 'Effective date: December 14, 2026.' Summary: the rule will 'make prorated assistance a temporary condition pending verification of eligible status of all family members, where permitted by statute, as opposed to under HUD's current regulations where prorated assistance could continue indefinitely.' Section 214 implementing rule (60 FR 14816) effective June 19, 1995. Regulatory analysis: 'a significant redistribution of approximately $167 million to $218 million annually in rental assistance from mixed-status families to fully eligible households... this would represent neither a cost nor saving. Since the $218 million is a transfer, not a saving...' HUD page: mixed-status families must submit evidence within 90 days after the effective date. CA AG release (Nov. 23): suit filed in D. Mass. by CA, NY and MA joined by AGs of AZ, CO, CT, DE, HI, IL, ME, MD, MI, MN, NJ, NM, OR, RI, VA, VT, WA, WI and DC, 'as well as the governor of Pennsylvania' (21 states' AGs + DC + PA governor). HUD's 200,000 unverified / ~25,000 deceased / ~6,000 ineligible tenant figures are attributed by Fox to HUD and were not independently checked here.",
+    "corrections": []
+  },
+  {
+    "id": "20261201-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-01T06:30:00-06:00",
+    "headline": "CNN says the Supreme Court hears an Alaska bush pilot's challenge Tuesday to the state's bid to take his $95,000 Cessna after troopers found about nine gallons of beer bound for a dry village, with the case resting on one visible six-pack; the docket and Alaska Supreme Court ruling match",
+    "video_url": "",
+    "claim": "\"Jouppi's case, and the state's decision to seize his $95,000 Cessna for breaking the state's alcohol importation law, is lined up for oral argument at the Supreme Court on Tuesday,\" after troopers \"found nine gallons of Budweiser and Bud Light,\" though \"the legal case against Jouppi hung on a single six-pack police said was in plain view inside a grocery bag.\" — CNN (John Fritze), Dec. 1, 2026",
+    "source_url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+    "record_url": "https://www.supremecourt.gov/DocketPDF/25/25-246/363833/20250624171129654_2.%20Jouppi%20v.%20Alaska%20-%20Extension%20Application%20-%20Lower-Court%20Opinion.pdf",
+    "record_title": "Jouppi v. State of Alaska, Alaska Supreme Court Opinion No. 7762 (April 18, 2025), reproduced in the U.S. Supreme Court docket for Jouppi v. Alaska, No. 25-246, read with the docket and the Court's Dec. 1, 2026 day call",
+    "verdict": "Matches record",
+    "why": "The Supreme Court docket for No. 25-246 shows the case was granted July 20, 2026 and set for argument Tuesday, Dec. 1. The day call lists Institute for Justice lawyer Samuel Gedge for Jouppi. The Alaska Supreme Court opinion says the trial court valued the plane at $95,000, about 'nine and a half times' the $10,000 maximum fine. That court found Jouppi 'willfully blind' to 'six beers that were clearly visible inside a plastic grocery bag,' out of about 72 beers, or 1,152 ounces, which is nine gallons. Jouppi's petition confirms the plane is a 1969 Cessna. Some context CNN covers only briefly: the trial court twice refused to order forfeiture, the Alaska Supreme Court ruled in April 2025 that full forfeiture is allowed, and the U.S. Solicitor General is arguing on Alaska's side.",
+    "what_would_change": "If the Supreme Court's argument transcript or a later ruling showed different facts (for example, a different value for the plane or a different basis for the conviction), or if the argument were postponed, CNN's account would be outdated. The ruling itself, expected by mid-2027, will decide the excessive-fines question.",
+    "outlet": "CNN, Dec. 1, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+    "script": "CNN reports that the Supreme Court hears arguments Tuesday from Ken Jouppi, an eighty-three-year-old former Alaska bush pilot, who says the state's move to take his ninety-five-thousand-dollar Cessna over beer bound for a dry village is an unconstitutionally excessive fine. CNN says troopers found nine gallons of beer, but the case hinged on one six-pack in plain view. We checked the Supreme Court docket and the Alaska Supreme Court's ruling. The case is set for argument December first. The state court's opinion says the plane was valued at ninety-five thousand dollars, nine and a half times the maximum ten-thousand-dollar fine. It also says the trial judge found Jouppi willfully blind to six beers clearly visible in a grocery bag, out of about seventy-two beers in all. That's eleven hundred fifty-two ounces, or nine gallons. The trial court twice refused to order forfeiture before Alaska's high court allowed it, and the federal government is backing Alaska. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Alaskan bush pilot whose plane was confiscated over a six-pack touches down at Supreme Court, Dec. 1, 2026",
+        "url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture"
+      },
+      {
+        "title": "Alaska Supreme Court, Jouppi v. State, Opinion No. 7762, April 18, 2025 (via supremecourt.gov)",
+        "url": "https://www.supremecourt.gov/DocketPDF/25/25-246/363833/20250624171129654_2.%20Jouppi%20v.%20Alaska%20-%20Extension%20Application%20-%20Lower-Court%20Opinion.pdf"
+      },
+      {
+        "title": "U.S. Supreme Court docket, Jouppi v. Alaska, No. 25-246",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-246.html"
+      },
+      {
+        "title": "Supreme Court Day Call, Tuesday, Dec. 1, 2026",
+        "url": "https://www.supremecourt.gov/oral_arguments/daycall/Day%20Call_12-01-26.pdf"
+      },
+      {
+        "title": "Petition for a writ of certiorari, Jouppi v. Alaska, Aug. 29, 2025",
+        "url": "https://www.supremecourt.gov/DocketPDF/25/25-246/373224/20250829124919814_Jouppi%20v.%20State%20-%20Petition.pdf"
+      }
+    ],
+    "read": "Alaska Supreme Court Op. No. 7762 (Apr. 18, 2025): 'in April 2012, Jouppi loaded the equivalent of three cases of beer into his airplane' for a charter from Fairbanks to Beaver; 'at least one six-pack of beer was packed only in a grocery bag and would have been in plain view'; trial court found the plane 'worth $95,000,' 'nine and a half times the maximum fine' of $10,000; 'approximately seventy two beers on the airplane'; Jouppi 'was willfully blind with respect to six beers that were clearly visible inside a plastic grocery bag'; 'approximately 1,152 ounces of beer'; court holds 'full forfeiture is permissible under these circumstances' and remands. Docket 25-246: petition granted Jul 20, 2026; 'SET FOR ARGUMENT on Tuesday, December 1, 2026'; SG motion for divided argument supporting respondent granted Nov 9, 2026. Day call Dec. 1: Samuel B. Gedge for petitioner; J. Michael Connolly for Alaska; Vivek Suri for United States as amicus supporting respondent. Petition: 'bush pilot Ken Jouppi's 1969 Cessna airplane.'",
+    "corrections": []
+  },
+  {
     "id": "20261130-late",
     "slot": "Late Check",
     "aired_at": "2026-11-30T23:00:00-06:00",
