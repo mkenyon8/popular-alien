@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261201-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-01T17:30:00-06:00",
+    "headline": "Gov. Gavin Newsom says American families are paying 'over $1,000 more a year' because of Trump's tariffs; he cites no source, and Yale's Budget Lab, updated Nov. 25, puts the current-law cost at about $900 a household",
+    "video_url": "",
+    "claim": "\"American families are being forced to shell out over $1,000 more a year thanks to Donald Trump's 'great' tariffs. The only one getting 'rich' in Trump's economy is Donald Trump.\" — California Gov. Gavin Newsom (@GavinNewsom) on X, Dec. 1, 2026, quoting a clip of President Trump saying tariffs are \"making our country rich\"",
+    "source_url": "https://x.com/GavinNewsom/status/2127840636934209877",
+    "record_url": "https://budgetlab.yale.edu/research/state-us-tariffs",
+    "record_title": "The Budget Lab at Yale, \"The State of U.S. Tariffs\" interactive, updated Nov. 25, 2026 (key takeaways from the tool's published data manifest)",
+    "verdict": "Missing context",
+    "why": "Newsom's post cites no source, and the Budget Lab at Yale's tariff tracker, updated Nov. 25, says \"estimated household costs due to tariffs total about $900 annually under current law,\" with an average statutory rate of 11.2% now that the Supreme Court struck down the emergency tariffs in February. Some estimates do top $1,000, such as the Tax Policy Center's $1,130-per-family 2027 tax-burden figure for removing three major groups of tariffs (as reported by Yahoo Finance), so the total depends on which tariffs are counted. But the most widely cited current estimate is under $1,000, not over it.",
+    "what_would_change": "If Newsom's office pointed to a current estimate of more than $1,000 a household under today's tariffs, or if Yale's figure rose above $1,000 (for example, if the proposed Section 301 \"excess capacity\" tariffs take effect, which Yale says would push the average rate to 13.9%), the claim would hold up better. A Yale estimate well below $900 would make it weaker.",
+    "outlet": "X post by Gov. Gavin Newsom (@GavinNewsom), Dec. 1, 2026",
+    "outlet_url": "https://x.com/GavinNewsom/status/2127840636934209877",
+    "script": "California Governor Gavin Newsom posted today that American families are being forced to shell out over a thousand dollars more a year because of President Trump's tariffs. He was responding to a clip of the president calling tariff a great word that's making the country rich. Newsom didn't cite a source for the thousand-dollar figure, so we checked the most widely cited tracker. The Budget Lab at Yale updated its tariff analysis on November twenty-fifth. It says the average tariff rate is now about eleven percent, down from earlier this year after the Supreme Court struck down the emergency tariffs in February, and it puts the cost at about nine hundred dollars a household per year under current law. Some other estimates are higher. The Tax Policy Center, for example, figures that removing three major groups of tariffs would cut an average family's federal tax burden by about eleven hundred dollars in 2027. So the number depends on what you count, but the best-known current estimate is under a thousand, not over. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Gov. Gavin Newsom on X: 'American families are being forced to shell out over $1,000 more a year thanks to Donald Trump's \"great\" tariffs,' Dec. 1, 2026",
+        "url": "https://x.com/GavinNewsom/status/2127840636934209877"
+      },
+      {
+        "title": "The Budget Lab at Yale: The State of U.S. Tariffs (interactive), updated Nov. 25, 2026",
+        "url": "https://budgetlab.yale.edu/research/state-us-tariffs"
+      },
+      {
+        "title": "The Budget Lab at Yale: State of U.S. Tariffs data manifest (key takeaways text), vintage 202611251330",
+        "url": "https://interactives.budgetlab.yale.edu/tools/state-of-tariffs/data/manifest.json"
+      },
+      {
+        "title": "Yahoo Finance: Tariffs Are Costing Households About $900 This Year (cites Yale Budget Lab and Tax Policy Center estimates), Nov. 25, 2026",
+        "url": "https://finance.yahoo.com/economy/policy/articles/tariffs-costing-households-900-protect-142611484.html"
+      }
+    ],
+    "read": "Yale Budget Lab, State of U.S. Tariffs, updated Nov. 25, 2026, key takeaways: \"The average statutory tariff rate now stands at 11.2%. Under current law, which includes scheduled Section 232 tariffs on polysilicon and drones, it will reach 11.4% in early 2027. The 'excess capacity' Section 301 tariffs proposed on November 25 would raise the rate to 13.9%, close to its pre-SCOTUS ruling level from February 2026.\" \"We estimate the ultimate consumer price impact of current-law tariff policy to be about 0.6%.\" \"Estimated household costs due to tariffs total about $900 annually under current law.\" Yahoo Finance (Nov. 25, 2026): \"The center-left Tax Policy Center ... estimat[ed] that eliminating tariffs imposed under three major authorities could reduce an average family's federal tax burden by $1,130 in 2027.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261201-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-01T17:30:00-06:00",
+    "headline": "Fox News says a Brookings study projects 340,000 to 890,000 more people will leave the U.S. than arrive in 2026, putting the population on track to shrink; the report's numbers match, but its own range runs from growth of up to about 200,000 to a drop of more than 350,000",
+    "video_url": "",
+    "claim": "\"The United States population could shrink for the first time in more than a century in 2026 amid the Trump administration's sweeping immigration crackdown, according to an analysis released Tuesday. ... The U.S. is now projected to see between 340,000 and 890,000 more immigrants leave the country than enter it in 2026, per the report.\" — Fox News (Ireland Owens), Dec. 1, 2026, under the page title \"US population to shrink for first time in 2026 amid immigration crackdown\"",
+    "source_url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
+    "record_url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+    "record_title": "Wendy Edelberg, Stan Veuger and Tara Watson, \"Macroeconomic implications of immigration flows, 2025–2028: December 2026 update,\" Brookings Institution, Dec. 1, 2026",
+    "verdict": "Missing context",
+    "why": "The report matches Fox's numbers: net migration of −890,000 to −340,000 in 2026, a midpoint that \"implies the U.S. is experiencing negative overall population growth this year,\" and a 0.1 to 0.2 point drag on GDP growth. But the report says the population only \"may shrink\": with about 500,000 more births than deaths, its high scenario still has growth of up to about 200,000, while its low scenario has a drop of more than 350,000, and Fox's page title flatly says the population will shrink. Fox also calls Brookings \"left-leaning\" without noting that co-author Stan Veuger is a senior fellow at the conservative American Enterprise Institute.",
+    "what_would_change": "If Census Bureau estimates for July 2026 or later showed the population actually fell, the headline's certainty would be borne out. If the authors revised their 2026 range to rule out growth, \"to shrink\" would be fair. Census estimates showing continued growth would undercut the projection.",
+    "outlet": "Fox News, Dec. 1, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study",
+    "script": "Fox News reports that a new Brookings study finds the U.S. population could shrink this year for the first time in more than a century because of the immigration crackdown. We read the study. Written by Wendy Edelberg and Tara Watson of Brookings and Stan Veuger of the American Enterprise Institute, it projects that between three hundred forty thousand and eight hundred ninety thousand more people will leave the country than arrive in 2026. Fox quotes that correctly, along with the report's estimate that lower immigration trims GDP growth by about a tenth to two tenths of a point a year. Here's the context. The report says the population may shrink. Births outnumber deaths by about half a million a year, so at the high end of its range the population still grows by up to about two hundred thousand, and at the low end it falls by more than three hundred fifty thousand. Only the midpoint is a decline. Fox's article says could, but its page title says the population is going to shrink. And Fox calls Brookings left-leaning without mentioning the co-author from a conservative think tank. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Fox News: Trump's immigration crackdown puts US on brink of historic population reversal: study, Dec. 1, 2026",
+        "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study"
+      },
+      {
+        "title": "Brookings: Macroeconomic implications of immigration flows, 2025–2028: December 2026 update (Edelberg, Veuger, Watson), Dec. 1, 2026",
+        "url": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+      },
+      {
+        "title": "U.S. Census Bureau: U.S. Population Growth Slows Due to Historic Decline in Net International Migration (Vintage 2025), Jan. 27, 2026",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/population-growth-slows.html"
+      }
+    ],
+    "read": "Brookings, Dec. 1, 2026: \"It will stay negative in 2026, and the population may shrink. We project net migration of −890,000 to −340,000 this year. At the midpoint of that range, the U.S. population declines in 2026.\" \"Births exceeded deaths by about 500,000 in 2025, and we estimate a similar margin in 2026 ... Adding that to our estimate of net migration results in total population growth of less than 200,000 this year in our high scenario and a decline in the size of the population of over 350,000 in our low scenario. The midpoint of our range is associated with negative U.S. population growth for 2026.\" \"We estimate that the low immigration numbers will reduce GDP growth by about 0.1 to 0.2 percentage point each year.\" Author line: \"Stan Veuger, Senior Fellow - American Enterprise Institute.\" Census Bureau, Jan. 27, 2026: \"Between July 1, 2024, and July 1, 2025, the U.S. population grew by 1.8 million (or 0.5%) to reach 341.8 million.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261201-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-01T17:30:00-06:00",
+    "headline": "CNN says the House passed a bill 419-4 letting Epstein survivors, lawmakers and state officials sue the attorney general for withheld Epstein files, with Republicans Sessions, McClintock, Higgins and Rutherford voting no; the House Clerk's roll call matches",
+    "video_url": "",
+    "claim": "\"The bill passed the House by a vote of 419 to 4. Four GOP lawmakers voted against it: Reps. Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford.\" — CNN (Annie Grayer and MJ Lee), Dec. 1, 2026",
+    "source_url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill",
+    "record_url": "https://clerk.house.gov/evs/2026/roll333.xml",
+    "record_title": "Office of the Clerk, U.S. House of Representatives, Roll Call 333, H.R. 185 (Epstein Files Transparency Act II), On Motion to Suspend the Rules and Pass, as Amended, Dec. 1, 2026",
+    "verdict": "Matches record",
+    "why": "The Clerk's roll call 333 records H.R. 185, the \"Epstein Files Transparency Act II,\" passing 419-4 under suspension of the rules at 6:00 p.m. ET (5:00 p.m. CT) on Dec. 1, with 10 members not voting. The four no votes are Republicans Higgins (La.), McClintock (Calif.), Rutherford (Fla.) and Sessions (Texas), with Republicans voting 208-4, Democrats 210-0 and the one independent yes. As CNN notes, the bill still needs Senate passage and a signature, and the Justice Department says it already complied with last year's law.",
+    "what_would_change": "If the Clerk corrected roll call 333's totals or the list of members voting no, the verdict would change. CNN's other figures, such as 2.5 million pages not yet released, come from its own reporting and the Justice Department, not from this roll call.",
+    "outlet": "CNN, Dec. 1, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill",
+    "script": "CNN reports that the House overwhelmingly passed a second Epstein files bill tonight, one that would let survivors, members of Congress and state officials sue the attorney general if the Justice Department withholds records. CNN says the vote was four hundred nineteen to four, with four Republicans voting no: Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford. We checked the House Clerk's official roll call. Roll call three thirty-three, on H.R. one eighty-five, the Epstein Files Transparency Act Two, passed under suspension of the rules at six p.m. Eastern, four hundred nineteen to four, with ten members not voting. Republicans voted two hundred eight to four, Democrats two hundred ten to nothing, and the four no votes are exactly the members CNN names. The bill still has to pass the Senate and be signed, and the Justice Department says it already complied with last year's law and calls the new bill deeply flawed. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: House passes bill aimed at forcing Justice Department to release more Epstein files, Dec. 1, 2026",
+        "url": "https://www.cnn.com/2026/12/01/politics/house-passes-epstein-files-bill"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 333, H.R. 185, Epstein Files Transparency Act II, Dec. 1, 2026 (XML)",
+        "url": "https://clerk.house.gov/evs/2026/roll333.xml"
+      }
+    ],
+    "read": "House Clerk Roll Call 333, 119th Congress, 2nd session: legis-num \"H R 185\"; vote-question \"On Motion to Suspend the Rules and Pass, as Amended\"; vote-type \"2/3 YEA-AND-NAY\"; vote-result \"Passed\"; action-date \"1-Dec-2026\"; action-time \"6:00 PM\"; vote-desc \"Epstein Files Transparency Act II.\" Totals: Yeas 419, Nays 4, Present 0, Not Voting 10. Republican 208-4 (6 not voting); Democratic 210-0 (4 not voting); Independent 1-0. Nay votes: Higgins (LA), McClintock (CA), Rutherford (FL), Sessions (TX), all R.",
+    "corrections": []
+  },
+  {
     "id": "20261201-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-01T11:30:00-06:00",
