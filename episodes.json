@@ -1,5 +1,40 @@
 [
   {
+    "id": "20261201-reframe-axios-trump-no-green-light-israel-iran",
+    "slot": "ReFrame",
+    "lead": true,
+    "aired_at": "2026-12-01T07:15:24-06:00",
+    "label": "Story of the Day",
+    "claim": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+    "outlet": "Axios",
+    "outlet_url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+    "source_url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+    "record_url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+    "record_title": "Axios, “Trump to Axios: Israel shouldn't attack Iran before new government is formed,” Nov. 30, 2026",
+    "read": "Axios reports that President Trump said Israel shouldn't attack Iran before a new government is formed. Axios notes he could change his mind, and that a day before the war began in February he said he hadn't made a decision when he had already ordered strikes. On Monday, officials from two Middle Eastern countries told the AP that Netanyahu sought U.S. permission to strike Iran this week and was discouraged by the Trump administration. Trump's line is clear and on the record. Netanyahu's case for striking now rests on a chemical weapons threat no one has shown is imminent. Axios gets the quote right and flags Trump's track record. Netanyahu's argument, as reported, gets a C-: trying to develop a weapon is not the same as an imminent threat, and the reporting shows no evidence for either. The key link, that it can't wait for a new government, is the one he never makes. Even the U.S. president doubts it. Trump's argument earns a B-: the reasoning holds that a caretaker government that may be ousted within days shouldn't start a war, but he gives no reason for doubting the threat, and Central Command has been told to be ready to resume major combat at any time. His word is clear; his track record on this exact kind of statement is mixed. Axios earns an A-: the headline matches Trump's own words, and the piece flags his February misdirection. The behind-the-scenes details rest on unnamed sources and are flatly denied, so they deserve the caution Axios gives them. Graded B- across 3 arguments (Benjamin Netanyahu C-; President Trump B-; Axios A-). Scorecard: 100% valid, 67% cogent, 50% supported, 100% fallacy-free.",
+    "grade": "B-",
+    "scores": {
+      "valid": 100,
+      "cogent": 67,
+      "supported": 50,
+      "fallacy_free": 100
+    },
+    "why": "Trump's line is clear and on the record. Netanyahu's case for striking now rests on a chemical weapons threat no one has shown is imminent. Axios gets the quote right and flags Trump's track record. Key question: What evidence makes this threat urgent now, before Israel even has a new government?",
+    "sources": [
+      {
+        "title": "Axios, “Trump to Axios: Israel shouldn't attack Iran before new government is formed,” Nov. 30, 2026",
+        "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261201-trump-no-green-light-israel-iran-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261201-trump-no-green-light-israel-iran-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... Axios reports: Trump to Axios: Israel shouldn't attack Iran before new government is formed.\nLet's grade the headline.\nHere's the question worth asking. What evidence makes this threat urgent now, before Israel even has a new government?\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261201-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-01T06:30:00-06:00",
