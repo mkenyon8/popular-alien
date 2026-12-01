@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261130-late",
+    "slot": "Late Check",
+    "aired_at": "2026-11-30T23:00:00-06:00",
+    "headline": "The White House's Rapid Response account says Gov. Katie Hobbs opted Arizona out of the $1,700 federal school choice tax credit even though it would cost the state nothing and help public and private school students; the law matches, though the $1,700 is a cap on each donor's credit, not a payment per student",
+    "video_url": "",
+    "claim": "\"@GovernorHobbs just opted Arizona out of @POTUS's $1,700 school choice tax credit, even though the program would cost the state nothing and help students at public and private schools alike.\" — Rapid Response 47 (@RapidResponse47), the White House's rapid-response account, on X, Nov. 30, 2026",
+    "source_url": "https://x.com/RapidResponse47/status/2127481883059699821",
+    "record_url": "https://www.law.cornell.edu/uscode/text/26/25F",
+    "record_title": "26 U.S.C. § 25F, \"Qualified elementary and secondary education scholarships\" (added by Pub. L. 119-21, § 70411, July 4, 2025), read with 26 U.S.C. § 530(b)(3)(A), which the law uses to define covered expenses",
+    "verdict": "Matches record",
+    "why": "Section 25F gives donors a federal tax credit of up to $1,700 for cash gifts to scholarship groups, and it only applies in states whose governor (or another designated official) chooses to take part. Hobbs's press aide confirmed Arizona won't, KJZZ reported Nov. 30. The law puts no state money into the program. The covered expenses are defined in Section 530, which includes tuition, tutoring, books and other costs at \"a public, private, or religious school,\" so scholarships can go to public school students too. Some context: the $1,700 caps each donor's credit and is not a per-student benefit, scholarships are limited to households earning up to 300% of area median income, and a participating state still has to list and certify the scholarship groups. Hobbs's office objects on oversight grounds, not cost.",
+    "what_would_change": "If Hobbs's office reversed course and submitted an Arizona list of scholarship groups before the deadline, the opt-out claim would no longer hold. If Treasury rules made participating states pay for the scholarships or administration, or barred public school students from receiving them, the 'cost the state nothing' and 'public and private schools alike' parts would be wrong.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), Nov. 30, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2127481883059699821",
+    "script": "The White House's Rapid Response account says Arizona Governor Katie Hobbs just opted her state out of President Trump's seventeen-hundred-dollar school choice tax credit, even though it would cost the state nothing and help students at public and private schools alike. We checked the law, Section 25F of the tax code, created by last year's big tax bill. It gives donors a federal tax credit of up to seventeen hundred dollars for cash gifts to scholarship groups, but only in states whose governor opts in. Hobbs's press aide confirmed to reporters that Arizona won't. No state money goes into the program, and the covered expenses include tuition, tutoring and supplies at public, private or religious schools. Some context: the seventeen hundred dollars is a cap on each donor's credit, not a check per student. Scholarships are limited to families earning up to three times their area's median income, and a participating state still has to vet and certify the scholarship groups. Hobbs's office says its objection is about oversight. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Rapid Response 47 on X: Hobbs opted Arizona out of the $1,700 school choice tax credit, Nov. 30, 2026",
+        "url": "https://x.com/RapidResponse47/status/2127481883059699821"
+      },
+      {
+        "title": "26 U.S.C. § 25F, Qualified elementary and secondary education scholarships (Cornell LII)",
+        "url": "https://www.law.cornell.edu/uscode/text/26/25F"
+      },
+      {
+        "title": "26 U.S.C. § 530(b)(3)(A), qualified elementary and secondary education expenses (Cornell LII)",
+        "url": "https://www.law.cornell.edu/uscode/text/26/530"
+      },
+      {
+        "title": "KJZZ: Arizona opts out of federal scholarship program. Hobbs says it's a potential waste of tax dollars, Nov. 30, 2026",
+        "url": "https://www.kjzz.org/education/2026-11-30/arizona-opts-out-of-federal-scholarship-program-hobbs-says-its-a-potential-waste-of-tax-dollars"
+      },
+      {
+        "title": "Jewish Insider: Arizona Gov. Katie Hobbs becomes latest Democrat to opt out of federal education tax credit, Nov. 30, 2026",
+        "url": "https://jewishinsider.com/2026/11/katie-hobbs-arizona-opt-out-federal-education-tax-credit/"
+      }
+    ],
+    "read": "26 U.S.C. § 25F: (b)(1) credit 'shall not exceed $1,700'; (c)(1) covered State 'voluntarily elects to participate'; (c)(2) eligible student = household income not over 300% of area median gross income and eligible to enroll in public school; (c)(4) expenses defined by § 530(b)(3)(A), which covers tuition, fees, tutoring, books and supplies at 'a public, private, or religious school'; (g)(1)(B) election made by the Governor or a state-designated official; applies to taxable years ending after Dec. 31, 2026. KJZZ (Capitol Media Services): Hobbs aide Christian Slater confirmed the opt-out and said it is 'irrelevant' that no state dollars are involved; Slater: 'The governor just disagrees that we should be putting taxpayer dollars towards programs that don't have any oversight.'",
+    "corrections": []
+  },
+  {
+    "id": "20261130-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-11-30T23:00:00-06:00",
+    "headline": "Fox News says RFK Jr. is bringing back Dr. Sara Brenner as acting FDA commissioner in place of Kyle Diamantas, who took over after Marty Makary's May resignation, with oncologist Jeff Vacirca as drugs deputy; Kennedy's announcement matches",
+    "video_url": "",
+    "claim": "\"Health and Human Services Secretary Robert F. Kennedy Jr. is shaking up the Food and Drug Administration's leadership for the second time in roughly six months, bringing back Dr. Sara Brenner as acting commissioner and tapping a cancer doctor to oversee the agency's drug operations. Brenner will take over from Kyle Diamantas, who stepped in after Dr. Marty Makary resigned in May and will soon leave the agency, Kennedy announced on X. Dr. Jeff Vacirca will join Brenner early next year as deputy commissioner for drugs.\" — Fox News, Nov. 30, 2026",
+    "source_url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
+    "record_url": "https://x.com/SecKennedy/status/2127551838623031703",
+    "record_title": "Health and Human Services Secretary Robert F. Kennedy Jr. (@SecKennedy), X post announcing new FDA leadership, Nov. 30, 2026, read with Politico's May 12, 2026 report on Makary's resignation",
+    "verdict": "Matches record",
+    "why": "Kennedy's post, made at 5:54 p.m. CT Nov. 30, says Brenner \"will soon take over as Acting Commissioner\" and that Vacirca will join \"early next year as Deputy Commissioner for Drugs.\" It also thanks Diamantas, \"who will soon depart the agency,\" and says Brenner has served as both acting commissioner and principal deputy commissioner during seven years at the FDA. Politico, among others, reported that Makary resigned May 12, 2026, with Diamantas named acting commissioner. As Fox notes, Kennedy gave no start date and no reason for Diamantas' exit, and Fox's headline saying he 'names' an acting chief describes a handover that hasn't happened yet.",
+    "what_would_change": "If HHS or the FDA named someone other than Brenner as acting commissioner, or if Diamantas stayed on, the verdict would change. So would a correction to Kennedy's post changing Vacirca's role or timing.",
+    "outlet": "Fox News, Nov. 30, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda",
+    "script": "Fox News reports that Health Secretary Robert F. Kennedy Junior is shaking up FDA leadership for the second time in about six months, bringing back Doctor Sara Brenner as acting commissioner to replace Kyle Diamantas, who took over after Marty Makary resigned in May, and tapping oncologist Jeff Vacirca to run the agency's drug operations early next year. We checked Kennedy's announcement on X. It says Brenner will soon take over as acting commissioner and that Vacirca, chief executive of New York Cancer and Blood Specialists, will join early next year as deputy commissioner for drugs. It thanks Diamantas, who will soon leave the agency, and says Brenner has already served as both acting commissioner and principal deputy commissioner. Makary resigned on May twelfth, and Diamantas was named acting chief that day. Kennedy gave no start date and no reason Diamantas is leaving. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: RFK Jr. names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda, Nov. 30, 2026",
+        "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda"
+      },
+      {
+        "title": "Secretary Kennedy (@SecKennedy) on X: FDA leadership announcement, Nov. 30, 2026",
+        "url": "https://x.com/SecKennedy/status/2127551838623031703"
+      },
+      {
+        "title": "Politico: Makary's time atop FDA over, Diamantas named acting commissioner, May 12, 2026",
+        "url": "https://www.politico.com/news/2026/05/12/makary-fda-resign-white-house-00916014"
+      }
+    ],
+    "read": "@SecKennedy, 2026-11-30 23:54:20 UTC (5:54 p.m. CT): 'Dr. Sara Brenner will soon take over as Acting Commissioner of @FDA and Dr. Jeff Vacirca will be joining her early next year as Deputy Commissioner for Drugs... I want to thank Kyle Diamantas, who will soon depart the agency, for his outstanding service as Acting FDA Commissioner... A preventive medicine and public health physician with seven years of experience at the agency, she has served as both Acting Commissioner and Principal Deputy Commissioner... As CEO and Chairman of New York Cancer & Blood Specialists and a co-founder of OneOncology... They join Jared Seehafer who recently started as Deputy Commissioner for Technology.' Politico, May 12, 2026: Makary resigning; Diamantas to lead FDA in an acting capacity.",
+    "corrections": []
+  },
+  {
+    "id": "20261130-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-11-30T23:00:00-06:00",
+    "headline": "CNN says the Justice Department and Alabama agreed to settle the 2020 prison-conditions lawsuit with a proposed consent decree requiring staff in each housing unit, hourly unannounced checks and camera repairs but no outside monitor; the filed decree and DOJ's release match",
+    "video_url": "",
+    "claim": "\"The US Department of Justice and state of Alabama on Monday agreed to settle a long-running lawsuit alleging that the state's prisons are unconstitutionally filthy, unsafe and violent... it wouldn't require an outside monitor to verify that the state complied with the deal... The proposed consent decree would require the state to take a number of steps, including assigning correctional staff to each housing unit, conducting hourly unannounced checks and maintaining records on inmate-on-inmate assaults. The state would also have to keep records on the use of force by staff, repair inoperable security cameras and conduct needed facility maintenance, among other things.\" — CNN, Nov. 30, 2026",
+    "source_url": "https://www.cnn.com/2026/11/30/us/alabama-prisons-settlement",
+    "record_url": "https://www.justice.gov/crt/media/1474636/dl",
+    "record_title": "Proposed Consent Decree, United States v. State of Alabama and Alabama Department of Corrections, No. 2:20-cv-01971-HDM (N.D. Ala.), presented Nov. 30, 2026, read with the Justice Department's Nov. 30, 2026 press release",
+    "verdict": "Matches record",
+    "why": "The decree, presented to the court Nov. 30, 2026 in the case DOJ filed Dec. 27, 2020, requires ADOC to \"assign a member of the Correctional Staff to each Housing Unit,\" conduct \"unannounced rounds at least every hour\" in each housing unit, keep a log of broken cameras and repair them \"as soon as practicable,\" and set facility-maintenance schedules. There's no outside monitor: DOJ's own lawyers and consultants assess compliance, with evaluation reports coming only in the third phase, and the U.S. gives up seeking a receiver or a prisoner release order. DOJ's release quotes Attorney General Todd Blanche word for word as CNN does. One point CNN leaves out: the decree says it is not an admission of liability, and Alabama denies violating inmates' rights.",
+    "what_would_change": "If Judge Mooty rejected the decree or required changes, such as adding an independent monitor, the description of the deal would be outdated. If the filed version left out the staffing, hourly-round or camera provisions, that would contradict CNN.",
+    "outlet": "CNN, Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/us/alabama-prisons-settlement",
+    "script": "CNN reports that the Justice Department and Alabama agreed Monday to settle a long-running lawsuit over the state's violent, unsanitary men's prisons, with a proposed deal requiring staff in every housing unit, hourly unannounced checks and camera repairs, but no outside monitor. We read the proposed consent decree filed in federal court in Birmingham. It requires the prison system to assign an officer to each housing unit, make unannounced rounds at least every hour, track and repair broken security cameras, and set maintenance schedules. There's no independent monitor. The Justice Department's own lawyers and consultants check compliance, with formal evaluations only in the third and final phase, and the federal government gives up seeking a receiver or a prisoner release order. The Justice Department's press release matches the attorney general's quote CNN uses. One detail CNN leaves out: the decree says it's not an admission of liability, and Alabama denies violating inmates' rights. The judge still has to approve it. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Justice Department and Alabama agree to a settlement over the state's troubled prison system, Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/us/alabama-prisons-settlement"
+      },
+      {
+        "title": "Proposed Consent Decree, United States v. Alabama Department of Corrections (justice.gov)",
+        "url": "https://www.justice.gov/crt/media/1474636/dl"
+      },
+      {
+        "title": "U.S. Department of Justice: DOJ Secures Agreement with the State of Alabama and the Alabama Department of Corrections to Resolve Violations of the Eighth Amendment, Nov. 30, 2026",
+        "url": "https://www.justice.gov/opa/pr/doj-secures-agreement-state-alabama-and-alabama-department-corrections-resolve-violations"
+      }
+    ],
+    "read": "Consent Decree: 1.1 action filed Dec. 27, 2020; 1.4 presented to the Court Nov. 30, 2026; 1.7 'does not constitute... an admission of liability or fault' and 'The State expressly denies' violations; 3.1 'ADOC shall assign a member of the Correctional Staff to each Housing Unit'; 3.6 maintain and 'repair any inoperable stationary Genetec cameras as soon as practicable,' with a per-facility log; 3.7 'unannounced rounds at least every hour inside each Housing Unit' (excluding restrictive housing); 11.1 routine and preventive maintenance schedules; 12.13 U.S. waives moving for 'the appointment of a Receiver of any kind' or 'a prisoner release order'; 13.3 Phase I policy revisions, Phase II training, Phase III compliance assistance and evaluations; 13.6-13.7 after Phases I and II end, DOJ Counsel 'will not evaluate' compliance with those phases; 13.9 DOJ Counsel prepares Final Evaluation Reports during Phase III. DOJ release (Press Release 26-1415): Blanche: 'The Department of Justice is committed to protecting the constitutional rights of all Americans, regardless of where they may be. This agreement is further proof of that commitment.'",
+    "corrections": []
+  },
+  {
     "id": "20261130-evening",
     "slot": "Evening Check",
     "aired_at": "2026-11-30T17:30:00-06:00",
