@@ -214,6 +214,63 @@
     "corrections": []
   },
   {
+    "id": "20261130-field-duterte-icc-trial",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-11-30T16:30:00-06:00",
+    "headline": "Duterte Pleads Not Guilty as ICC Trial Opens; Coverage Credits the 30,000 Toll to Different Sources and Splits on How Many Killings Are Charged",
+    "claim": "“Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court to charges of crimes against humanity ... Now 81, Duterte faces three counts of murder and attempted murder for attacks that took place from 2011 to 2019, firstly when he was Davao City mayor and later as president.” — CNN, Nov. 30, 2026",
+    "outlet": "CNN, “Philippines former leader Duterte goes on trial at ICC for crimes against humanity,” Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+    "source_url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+    "record_url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+    "record_title": "International Criminal Court, “Duterte trial opens at International Criminal Court,” press release, Nov. 30, 2026",
+    "verdict": "Missing context",
+    "read": "The trial in The Prosecutor v. Rodrigo Roa Duterte opened Monday, Nov. 30, 2026, before Trial Chamber III of the International Criminal Court in The Hague (Presiding Judge Joanna Korner, Judges Keebong Paek and Nicolas Guillou). Duterte, 81, pleaded not guilty to all charges. He is accused of crimes against humanity of murder and attempted murder: murder in Davao City while he was mayor, from 2013 to around June 2016 (Count 1); murder of “High-Value Targets” across the Philippines from around July 2016 to July 2017 (Count 2); and murder and attempted murder in barangay clearance operations from around July 2016 to September 2018 (Count 3), as part of an alleged attack between Nov. 1, 2011 and March 16, 2019. The court says more than 500 victims are authorized to participate, prosecutors expect to call about 100 witnesses, and the first five are expected to testify before the winter recess begins Dec. 18. Prosecutors told the court he created, funded and armed death squads; senior trial lawyer Julian Nicholls called it “the slaughter of civilians by death squads and police.” His defense says the campaign was “totally lawful,” the killings were “minimal,” prosecutors “cherry picked” his speeches, and there was no state-wide policy. Reuters reports a verdict is unlikely before 2028. Duterte was surrendered to the ICC on March 12, 2025, and the charges were confirmed April 23, 2026.",
+    "why": "The coverage uses one death-toll figure with two different sources. The BBC writes that “some rights groups believe as many as 30,000 people were killed in the campaign,” while Reuters calls the charged killings “a sample of as many as 30,000 people ICC prosecutors said were killed by death squads.” Reuters also reports that Philippine law enforcement agencies acknowledged 6,252 deaths, and the BBC notes that “the true toll will never be known.” The count of charged killings also differs: the BBC says the charges cover “49 alleged incidents, involving 76 murders and two attempted murders,” while Reuters says the charges cover “more than 80” killings; the ICC's Nov. 30 release lists the three counts without a total. CNN says the attacks “took place from 2011 to 2019”; the court lists the counts themselves from 2013 to September 2018, and 2011 to 2019 is the span of the wider alleged attack.",
+    "what_would_change": "An ICC filing giving the number of killings in the confirmed charges, or a stated source for the 30,000 figure, would change this report.",
+    "sources": [
+      {
+        "title": "CNN, “Philippines former leader Duterte goes on trial at ICC for crimes against humanity,” Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk"
+      },
+      {
+        "title": "CNN (@CNN) on X, Nov. 30, 2026",
+        "url": "https://x.com/CNN/status/2127338172824572314"
+      },
+      {
+        "title": "International Criminal Court, “Duterte trial opens at International Criminal Court,” press release, Nov. 30, 2026",
+        "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+      },
+      {
+        "title": "International Criminal Court, The Prosecutor v. Rodrigo Roa Duterte, case page",
+        "url": "https://www.icc-cpi.int/philippines/duterte"
+      },
+      {
+        "title": "Reuters, “Ex-Philippine leader Duterte led 'slaughter of civilians', prosecutors say at ICC trial opening,” Nov. 30, 2026",
+        "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+      },
+      {
+        "title": "BBC News, “Ex-president Duterte pleads not guilty as his crimes against humanity trial opens,” Nov. 30, 2026",
+        "url": "https://www.bbc.com/news/articles/ckjre0jn2y9zo"
+      },
+      {
+        "title": "Popular Alien Morning Check on CNN's report, Nov. 30, 2026",
+        "url": "https://popularalien.com/story/20261130-morning-cnn"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261130-duterte-icc-trial.mp4",
+    "script": "Coming to you virtually from The Hague, Netherlands. I'm Marcus Okafor. Former Philippine President Rodrigo Duterte went on trial Monday at the International Criminal Court. Here's the record.\nDuterte, who is 81, pleaded not guilty to three counts of crimes against humanity: murder and attempted murder in his war on drugs, first as mayor of Davao City, then as president.\nThe court says more than 500 victims are taking part, and prosecutors expect to call about 100 witnesses. They say he created, funded and armed death squads.\nHis lawyers say the campaign was lawful and the killings were minimal. Reuters reports a verdict is unlikely before 2028.\nHow it was told.\nOne. How many died? Reuters says Philippine law enforcement acknowledged 6,252 deaths. The BBC says some rights groups put it as high as 30,000; Reuters credits that figure to ICC prosecutors.\nTwo. How many killings are charged? The BBC says 76 murders and two attempted; Reuters says more than 80. CNN dated the attacks 2011 to 2019; the court's counts run 2013 to 2018.\nFull report at popularalien.com. From The Hague, I'm Marcus Okafor.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Marcus Okafor",
+      "dateline": "The Hague, Netherlands",
+      "video_url": "https://show.popularalien.com/talk/fr-20261130-duterte-icc-trial.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261130-duterte-icc-trial.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261130-midday",
     "slot": "Midday Check",
     "aired_at": "2026-11-30T11:30:00-06:00",
