@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261201-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-01T11:30:00-06:00",
+    "headline": "Trump says 'in Washington, D.C., crime is down 88%'; D.C. police data show total crime down 10% this year and violent crime up 10%, with homicides down 26%",
+    "video_url": "",
+    "claim": "\"Now, in Washington, D.C., crime is down 88%... but we're going to have to clean up Fairfax.\" — President Donald Trump, remarks at the White House, Dec. 1, 2026, in a clip posted by the White House's Rapid Response 47 account (@RapidResponse47)",
+    "source_url": "https://x.com/RapidResponse47/status/2127804963069857820",
+    "record_url": "https://mpdc.dc.gov/page/district-crime-data-glance",
+    "record_title": "Metropolitan Police Department (D.C.), District Crime Data at a Glance: 2026 Year-to-Date Crime Comparison, as of December 1, 2026, and 2025 year-end crime data",
+    "verdict": "Contradicted",
+    "why": "D.C. police figures as of Dec. 1 show total reported crime at 20,284 so far in 2026, compared with 22,509 at the same point in 2025, a 10% drop. Violent crime is up 10%, from 2,335 to 2,574, driven by a 36% rise in assaults with a dangerous weapon, while homicides are down 26%, from 121 to 90. No category on the police department's page is down anywhere near 88%: the biggest drops are arson (4 to 2) and motor vehicle theft (down 39%). Even the full-year drop from 2024 to 2025 was 18% for all crime and 29% for violent crime.",
+    "what_would_change": "If the White House pointed to a specific official measure, such as a particular crime category, area, or time window, that MPD or federal data show fell 88%, the claim would move toward Missing context. Revisions to MPD's preliminary 2026 figures are possible, but they would need to be enormous to approach 88%.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), quoting President Trump, Dec. 1, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2127804963069857820",
+    "script": "At the White House today, President Trump said that in Washington, D.C., crime is down eighty-eight percent. We checked the D.C. police department's own year-to-date numbers, current as of this morning. Total reported crime this year is twenty thousand two hundred eighty-four, compared with twenty-two thousand five hundred nine at this point last year. That's down ten percent, not eighty-eight. Homicides are down twenty-six percent, from a hundred twenty-one to ninety. But violent crime overall is up ten percent, because assaults with a dangerous weapon jumped thirty-six percent. No category on the department's page is down anywhere close to eighty-eight percent. Even comparing all of last year with the year before, total crime fell eighteen percent. Our verdict: contradicted by the record.",
+    "sources": [
+      {
+        "title": "Rapid Response 47 on X: President Trump, 'in Washington, D.C., crime is down 88%,' Dec. 1, 2026",
+        "url": "https://x.com/RapidResponse47/status/2127804963069857820"
+      },
+      {
+        "title": "Metropolitan Police Department: District Crime Data at a Glance (2026 year-to-date, as of Dec. 1, 2026; 2025 year-end)",
+        "url": "https://mpdc.dc.gov/page/district-crime-data-glance"
+      }
+    ],
+    "read": "Rapid Response 47 post text: '\"50% of the murders in Fairfax this year have been committed by illegal immigrants.\" .@POTUS: \"That's a hell of a number… We're going to clean it up. Now, in Washington, D.C., crime is down 88%... but we're going to have to clean up Fairfax. They should be doing it themselves, but we'll do it, and we'll do it quickly.\"' MPD 2026 Year-to-Date Crime Comparison, as of December 1, 2026 (2025 vs 2026): Homicide 121 / 90 (-26%); Sex Abuse 99 / 89 (-10%); Assault w/ a Dangerous Weapon 863 / 1,174 (+36%); Robbery 1,252 / 1,221 (-2%); Violent Crime Total 2,335 / 2,574 (+10%); Burglary 671 / 761 (+13%); Motor Vehicle Theft 3,705 / 2,256 (-39%); Theft from Auto 5,039 / 4,131 (-18%); Theft (Other) 10,755 / 10,560 (-2%); Arson 4 / 2 (-50%); Property Crime Total 20,174 / 17,710 (-12%); All Crime Total 22,509 / 20,284 (-10%). 2025 year-end vs 2024: Violent Crime 3,475 / 2,475 (-29%); All Crime 29,332 / 24,177 (-18%); Homicide 187 / 127 (-32%).",
+    "corrections": []
+  },
+  {
+    "id": "20261201-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-01T11:30:00-06:00",
+    "headline": "Fox News says Justice Clarence Thomas pressed an attorney with a disbarment hypothetical Monday as the Supreme Court heard whether immigrants whose asylum was terminated can still get green cards; the official transcript and case filings match",
+    "video_url": "",
+    "claim": "\"'You were granted admission to the Supreme Court bar almost 20 years ago. If you were disbarred last week, would you still have permission or still have authority to argue today?' Thomas asked ... The case, Wassily v. Blanche, involves two immigrants, an Egyptian national and a Guatemalan national, whose asylum protections were terminated following criminal convictions.\" — Fox News Digital, Dec. 1, 2026",
+    "source_url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
+    "record_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-842_6j37.pdf",
+    "record_title": "Supreme Court of the United States, official transcript of oral argument, Wassily v. Blanche, No. 25-842, Nov. 30, 2026 (Heritage Reporting Corporation, subject to final review)",
+    "verdict": "Matches record",
+    "why": "The official transcript (page 5) has Thomas's question to Melissa Arbus Sherry word for word and her reply, 'I probably would not... actually, maybe I should say I definitely would not,' as Fox reports. The docket confirms the case was argued Nov. 30, and the petitioners' merits brief says Tamer Wassily is an Egyptian citizen whose asylum was terminated after stalking and child-endangerment convictions, and Byron Velasquez Arreaga is a Guatemalan citizen whose asylum was terminated after two DWI convictions. Fox's subheadline says 'legal citizenship,' but the question presented is whether they can adjust to lawful permanent resident (green card) status under 8 U.S.C. § 1159(b), as the article's body correctly says.",
+    "what_would_change": "A corrected final transcript with different wording, or case records showing different nationalities or grounds for termination, would move this toward Missing context. The court's ruling, expected by the end of the term, won't change whether Fox described the argument accurately.",
+    "outlet": "Fox News Digital, Dec. 1, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
+    "script": "Fox News reports that Justice Clarence Thomas challenged a lawyer at the Supreme Court Monday with a hypothetical: if she had been disbarred last week, could she still argue today? The case asks whether immigrants whose asylum was terminated can still apply for green cards. We checked the court's official transcript. Thomas's question is there word for word on page five, and so is the answer from attorney Melissa Arbus Sherry, who said she definitely would not, then explained why she thought the comparison didn't fit. Court filings confirm the two petitioners are from Egypt and Guatemala and that their asylum was terminated after criminal convictions. One quibble: Fox's subheadline says legal citizenship, but the case is about permanent residency, which the story itself gets right. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Clarence Thomas dismantles lawyer's sweeping asylum claim with biting courtroom analogy, Dec. 1, 2026",
+        "url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Wassily v. Blanche, No. 25-842, Nov. 30, 2026",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-842_6j37.pdf"
+      },
+      {
+        "title": "Supreme Court docket No. 25-842, Wassily v. Blanche",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-842.html"
+      },
+      {
+        "title": "Supreme Court: Question presented, No. 25-842",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/qp/25-00842qp.pdf"
+      },
+      {
+        "title": "Brief for petitioners, Wassily v. Blanche, No. 25-842, Aug. 24, 2026",
+        "url": "https://www.supremecourt.gov/DocketPDF/25/25-842/419950/20260824144814634_2026-08-24%20Wassily-Velasquez%20SCT%20No.%2025-842%20-%20Merits%20Brief%20with%20addendum.pdf"
+      }
+    ],
+    "read": "Transcript, p. 5: \"JUSTICE THOMAS: Ms. Sherry, you were granted admission to the Supreme Court bar almost 20 years ago. If you were disbarred last week, would you still have permission or still have authority to argue today? MS. SHERRY: I probably would not, but there's a few -- actually, maybe I should say I definitely would not, but there's a few reasons for that...\" Docket 25-842: \"Nov 30 2026 Argued. For petitioners: Melissa Arbus Sherry, Washington, D. C. For respondent: Aimee Brown, Assistant to the Solicitor General.\" Question presented: \"Whether noncitizens who were 'granted asylum,' but whose asylum was later terminated, are eligible for adjustment to LPR status under Section 1159(b)...\" Petitioners' brief: \"Petitioner Tamer Wassily is a native and citizen of Egypt... In 2004, he was convicted of third-degree stalking and child endangerment\"; \"Petitioner Byron Velasquez Arreaga is a native and citizen of Guatemala who was granted asylum in 1996. In 2015 and 2018, Velasquez Arreaga was convicted of driving while intoxicated.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261201-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-01T11:30:00-06:00",
+    "headline": "CNN says Trump nominated former Rep. Louie Gohmert to be U.S. attorney for the Eastern District of Texas; the White House's nominations list matches, though CNN misdates his failed attorney general primary, held March 1, 2022, not May 2021",
+    "video_url": "",
+    "claim": "\"President Donald Trump has nominated former GOP Rep. Louie Gohmert ... to become the next US attorney for the Eastern District of Texas — part of the administration's scramble to confirm as many nominees as they can before the Democrats take over in January. ... In 2021, he began an unsuccessful bid for the Republican nomination for Texas state attorney general, finishing fourth in a four-way primary race in May that year.\" — CNN, Nov. 30, 2026",
+    "source_url": "https://www.cnn.com/2026/11/30/politics/trump-nominates-louie-gohmert",
+    "record_url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
+    "record_title": "The White House, \"Nominations Sent to the Senate,\" Nov. 30, 2026",
+    "verdict": "Matches record",
+    "why": "The White House's Nov. 30 list of nominations sent to the Senate includes \"Louis B. Gohmert Jr., of Texas, to be United States Attorney for the Eastern District of Texas for the term of four years,\" matching CNN's main claim. Results based on Texas Secretary of State data confirm Gohmert finished fourth of four in the Republican attorney general primary, with 17.0% of the vote. But that primary was held March 1, 2022, not in May 2021 as CNN's wording suggests. May 24, 2022 was the runoff between Ken Paxton and George P. Bush.",
+    "what_would_change": "A White House withdrawal or a corrected nominations list would change the main claim. A CNN correction fixing the primary date would remove the caveat. Senate action on the nomination (committee referral, hearing or vote) won't change whether the nomination was made.",
+    "outlet": "CNN, Nov. 30, 2026",
+    "outlet_url": "https://www.cnn.com/2026/11/30/politics/trump-nominates-louie-gohmert",
+    "script": "CNN reports that President Trump has nominated former Texas congressman Louie Gohmert to be the top federal prosecutor for the Eastern District of Texas, as the administration tries to get nominees confirmed before Democrats take over the Senate in January. We checked the White House's own list of nominations sent to the Senate on November thirtieth. It includes Louis B. Gohmert Junior, of Texas, to be U.S. attorney for the Eastern District of Texas, for a four-year term. CNN also says Gohmert finished fourth in a four-way primary for Texas attorney general in May of twenty twenty-one. He did finish fourth, with seventeen percent, but that primary was held March first, twenty twenty-two. May was the runoff, between Ken Paxton and George P. Bush. Our verdict: the nomination matches the record, with one misdated detail.",
+    "sources": [
+      {
+        "title": "CNN: Trump nominates former GOP Rep. Louie Gohmert for top prosecutor role in East Texas, Nov. 30, 2026",
+        "url": "https://www.cnn.com/2026/11/30/politics/trump-nominates-louie-gohmert"
+      },
+      {
+        "title": "The White House: Nominations Sent to the Senate, Nov. 30, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/"
+      },
+      {
+        "title": "Texas Election Results (Texas Secretary of State data): Attorney General, 2022 March 1st Republican Primary",
+        "url": "https://txelectionresults.com/2022-republican-primary/races/951"
+      },
+      {
+        "title": "Texas Tribune: Trump nominates former U.S. Rep. Louie Gohmert to be East Texas' top federal prosecutor, Nov. 30, 2026",
+        "url": "https://www.texastribune.org/2026/11/30/texas-louie-gohmert-trump-us-attorney-eastern-district-nomination/"
+      },
+      {
+        "title": "CNN: Texas Attorney General Republican primary results, 2022",
+        "url": "https://www.cnn.com/election/2022/results/texas/republican-primaries/attorney-general"
+      }
+    ],
+    "read": "White House, Nominations Sent to the Senate, Nov. 30, 2026: \"Louis B. Gohmert Jr., of Texas, to be United States Attorney for the Eastern District of Texas for the term of four years.\" Attorney General, 2022 March 1st Republican Primary (data source: Texas Secretary of State), 1,927,457 ballots: Ken Paxton 42.7% (823,199); George P. Bush 22.8% (439,240); Eva Guzman 17.5% (337,761); Louie Gohmert 17.0% (327,257); runoff. CNN's 2022 results page: \"CNN projects that the Republican race for attorney general will move to a May 24 runoff since no candidate won more than 50% of the vote in the primary.\"",
+    "corrections": []
+  },
+  {
     "id": "20261201-reframe-axios-trump-no-green-light-israel-iran",
     "slot": "ReFrame",
     "lead": true,
