@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261202-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-02T06:30:00-06:00",
+    "headline": "Vice President JD Vance says factory construction is 'at an all-time high'; Census data show spending on new factories peaked in September 2024 and has since fallen about a third, to its lowest level since December 2022",
+    "video_url": "",
+    "claim": "\"Factory construction, which is at an all-time high, it's great if you work in construction, but until those factory lights come on, those plants are invisible to most people in a community.\" — Vice President JD Vance, speech at Samford University, Birmingham, Ala., Dec. 1, 2026 (as quoted by NBC News)",
+    "source_url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
+    "record_url": "https://www.census.gov/construction/c30/pdf/release.pdf",
+    "record_title": "U.S. Census Bureau, Monthly Construction Spending, October 2026 (Release CB26-192, Dec. 1, 2026), with the Bureau's private seasonally adjusted monthly series since 1993",
+    "verdict": "Contradicted",
+    "why": "Census figures released the day Vance spoke put private spending on manufacturing construction at a seasonally adjusted annual rate of $166.3 billion in October 2026. That's down 17.5% from a year earlier and about 33% below the record $249.1 billion set in September 2024; it has slipped every month since January and is the lowest since December 2022, and because the figures aren't adjusted for inflation, the real drop is bigger. His other number holds up: BEA's second estimate has real GDP growing at a 4.3% annual rate last quarter.",
+    "what_would_change": "A Census revision putting recent months above the September 2024 peak, or another official measure showing factory construction at a current record, would change the verdict. Spending is still higher than in any month before 2023, so \"historically high\" would hold up; \"all-time high\" doesn't.",
+    "outlet": "NBC News, Dec. 1, 2026",
+    "outlet_url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
+    "script": "In a speech Tuesday at Samford University in Alabama, Vice President JD Vance said the economy grew at four point three percent last quarter, and that factory construction is at an all-time high, even if those plants are invisible to most people until the lights come on. The growth number checks out: the Bureau of Economic Analysis's second estimate shows the economy grew at a four point three percent annual rate in the third quarter. Factory construction is another story. The Census Bureau's construction spending report, released the same day, puts private spending on manufacturing construction at about one hundred sixty-six billion dollars a year in October. That's down seventeen and a half percent from a year earlier and about a third below the record of two hundred forty-nine billion dollars set in September 2024. It has slipped every month since January and is now the lowest since December 2022, and those figures aren't even adjusted for inflation. Factory building is still above where it was before 2023, but it isn't at an all-time high. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "NBC News: Vance challenges Democrats — and Republicans — in a potential 2028 preview (Henry J. Gomez), Dec. 1, 2026",
+        "url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235"
+      },
+      {
+        "title": "U.S. Census Bureau: Monthly Construction Spending, October 2026, Release CB26-192, Dec. 1, 2026 (PDF)",
+        "url": "https://www.census.gov/construction/c30/pdf/release.pdf"
+      },
+      {
+        "title": "U.S. Census Bureau: Value of Private Construction Put in Place, Seasonally Adjusted Annual Rate, monthly since 1993 (XLSX)",
+        "url": "https://www.census.gov/construction/c30/xlsx/privsatime.xlsx"
+      },
+      {
+        "title": "U.S. Bureau of Economic Analysis: GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026, Nov. 25, 2026",
+        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+      },
+      {
+        "title": "C-SPAN via Internet Archive: Vice President JD Vance Delivers Remarks in Birmingham, Alabama, Dec. 1, 2026",
+        "url": "https://archive.org/details/CSPAN_20261201_232200_Vice_President_JD_Vance_Delivers_Remarks_in_Birmingham_Alabama"
+      }
+    ],
+    "read": "Census Bureau, Construction Spending, October 2026 (released Dec. 1, 2026), Table 1, private construction, Manufacturing (millions of dollars, SAAR): Oct 2026p 166,331; Sep 2026r 166,552; Oct 2025 201,570; change from Oct 2025: -17.5%. Total (private plus public) manufacturing: 168,637 in Oct 2026 vs. 202,687 in Oct 2025, -16.8%. Private SA series (privsatime.xlsx), Manufacturing: series high 249,116 in Sep 2024; Jan 2026 183,241; each month since then lower, to 166,331 in Oct 2026; last month at or below that level: Dec 2022 (158,606). Data are \"adjusted for seasonality but not price changes.\" BEA, Nov. 25, 2026: \"Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026.\" C-SPAN captions of the speech: \"last quarter, the economy grew at 4.3%.\" NBC News quotes Vance: \"Factory construction, which is at an all-time high, it's great if you work in construction, but until those factory lights come on, those plants are invisible to most people in a community.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261202-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-02T06:30:00-06:00",
+    "headline": "Fox News says an appeals court's rejection of the BBC's bid to toss Trump's $10 billion lawsuit paves the way for a trial expected in January; the denial matches, but the judge's schedule sets a May 3, 2027 trial-ready date, with January for Trump's deposition",
+    "video_url": "",
+    "claim": "\"A three-judge panel in the U.S. 11th Circuit Court of Appeals denied the BBC's last-ditch bid to toss Trump's lawsuit, paving the way for a trial expected to begin in January.\" — Joseph Wulfsohn, Fox News Digital, Dec. 1, 2026",
+    "source_url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
+    "record_url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.223.0.pdf",
+    "record_title": "Trump v. British Broadcasting Corp., No. 1:25-cv-25894-JTK (S.D. Fla.), ECF No. 223, Order Granting Second Joint Motion to Extend and Requiring Conferral and Scheduling of Plaintiff's Deposition, Nov. 17, 2026; with In re British Broadcasting Corp., No. 26-14259 (11th Cir.), order of Dec. 1, 2026",
+    "verdict": "Contradicted",
+    "why": "The Eleventh Circuit's one-page Dec. 1 order, from Judges Jordan, Luck and Abudu, says only that \"the petition for a writ of mandamus is DENIED,\" so the ruling itself matches, though it gives no reasons. But Judge Jeffrey Kuntz's Nov. 17 order moved the trial-ready date to May 3, 2027; January is when Trump must sit for his deposition (by Jan. 22) and when discovery closes (Jan. 29), with summary judgment motions due Feb. 17. Nothing on the docket we read sets a January trial.",
+    "what_would_change": "A new order from Judge Kuntz moving the trial into January 2027 would make Fox's timing right. If the schedule slips again, the trial would move even further from January.",
+    "outlet": "Fox News, Dec. 1, 2026",
+    "outlet_url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
+    "script": "Fox News reports that a federal appeals court rejected the BBC's bid to throw out President Trump's ten-billion-dollar defamation lawsuit over its Panorama documentary, paving the way for a trial it says is expected to begin in January. We read the court records. The Eleventh Circuit's one-page order, issued Tuesday by Judges Jordan, Luck and Abudu, denies the BBC's petition for a writ of mandamus, without giving reasons. So that part matches. The trial timing doesn't. On November seventeenth, Judge Jeffrey Kuntz in Florida pushed the schedule back: Trump has to sit for his deposition by January twenty-second, discovery closes January twenty-ninth, summary judgment motions are due in February, and the case's trial-ready date is May third, 2027. January is for the deposition, not the trial. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "Fox News: BBC loses bid to end Trump's $10 billion defamation lawsuit on appeal (Joseph Wulfsohn), Dec. 1, 2026",
+        "url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial"
+      },
+      {
+        "title": "U.S. District Court, S.D. Fla.: Trump v. British Broadcasting Corp., No. 1:25-cv-25894, ECF No. 223, Order Granting Second Joint Motion to Extend, Nov. 17, 2026 (PDF via CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.223.0.pdf"
+      },
+      {
+        "title": "U.S. Court of Appeals for the Eleventh Circuit: In re British Broadcasting Corp., No. 26-14259, Document 3-2, order denying petition for writ of mandamus, Dec. 1, 2026 (PDF via CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca11.98740/gov.uscourts.ca11.98740.3.2.pdf"
+      }
+    ],
+    "read": "In re British Broadcasting Corp., No. 26-14259 (11th Cir.), Document 3-2, filed 12/01/2026: \"On Petition for Writ of Mandamus to the United States District Court for the Southern District of Florida, D.C. Docket No. 1:25-cv-25894-JTK. Before JORDAN, LUCK, and ABUDU, Circuit Judges. BY THE COURT: The petition for a writ of mandamus is DENIED. See Kerr v. U.S. Dist. Ct. for N. Dist. of Cal., 426 U.S. 394, 403 (1976); Cheney v. U.S. Dist. Ct. for D.C., 542 U.S. 367, 380–81 (2004); In re BellSouth Corp., 334 F.3d 941, 953 (11th Cir. 2003).\" ECF No. 223 (S.D. Fla., entered 11/17/2026), \"the Scheduling Order is hereby altered as follows\": Deadline for Plaintiff to Sit for Deposition, December 11, 2026 to January 22, 2027; Discovery Cutoff (Including Expert Discovery), December 18, 2026 to January 29, 2027; Mediation Deadline, January 8, 2027, unchanged; Summary Judgment Deadline, January 11, 2027 to February 17, 2027; Pre Trial Motions, February 15, 2027 to March 26, 2027; Trial Ready Date, April 6, 2027 to May 3, 2027. Signed by U.S. District Judge Jeffrey T. Kuntz, Nov. 17, 2026.",
+    "corrections": []
+  },
+  {
+    "id": "20261202-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-02T06:30:00-06:00",
+    "headline": "CNN says a new survey by the diplomats' union found nearly nine in 10 U.S. diplomats say policy changes undercut their work, 97% report lower morale and 71% worry they're being monitored; AFSA's report matches, though it's a voluntary member survey with a 17% response rate",
+    "video_url": "",
+    "claim": "\"Nearly nine in 10 diplomats said that 'policy changes had undermined their ability to advance U.S. diplomatic priorities,' according to the report.\" Also: \"Nearly all of the respondents — 97% — reported lower workplace morale\" and \"71% of respondents expressed concern that their activities or communications were being watched.\" — Jennifer Hansler, CNN, Dec. 2, 2026",
+    "source_url": "https://www.cnn.com/2026/12/02/politics/us-diplomats-lost-trust-trump-administration",
+    "record_url": "https://afsa.org/sites/default/files/trust-is-gone-2026-state-of-the-usfs-full-report.pdf",
+    "record_title": "American Foreign Service Association, \"Trust Is Gone\": The State of the U.S. Foreign Service in 2026 (full report, PDF, December 2026)",
+    "verdict": "Matches record",
+    "why": "AFSA's report says nearly nine in 10 respondents (89% on its summary page) said changes since January 2025 \"hindered\" their ability to advance U.S. diplomatic priorities; \"undermined\" is CNN's word, not the report's. It also reports 97% saw lower morale (98% last year) and 71% were concerned their activities or communications were being monitored, from 1,061 responses out of 6,400 active-duty members invited, about 17%, and it warns the results \"should not be assumed to represent the entire Foreign Service.\" One CNN detail is off: the report puts the share saying USAID's loss had a major impact at 37%, not nearly half; 58% reported a medium or major impact.",
+    "what_would_change": "If AFSA's published survey data or a revised report showed different figures for these questions, the verdict would change. To know how widely these views hold beyond the members who chose to respond, you'd need a random-sample survey of the whole Foreign Service.",
+    "outlet": "CNN, Dec. 2, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/02/politics/us-diplomats-lost-trust-trump-administration",
+    "script": "CNN reports on a new survey from the American Foreign Service Association, the union for U.S. diplomats. CNN says nearly nine in ten diplomats said policy changes undermined their ability to advance U.S. diplomatic priorities, ninety-seven percent reported lower morale, and seventy-one percent worried their activities or communications were being watched. We read the full report, titled Trust Is Gone. The numbers match: nearly nine in ten said changes since January 2025 hindered their ability to advance U.S. priorities, ninety-seven percent reported lower morale, down from ninety-eight last year, and seventy-one percent voiced concern about being monitored. Two things to know. It's a voluntary survey of the union's own members: one thousand sixty-one responded out of sixty-four hundred invited, about seventeen percent, and the report says the results shouldn't be assumed to represent the whole Foreign Service. And CNN says nearly half called USAID's loss a major impact; the report's figure is thirty-seven percent. The State Department calls the survey skewed. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: US diplomats' sense of 'betrayal' and 'lost trust' in Trump admin revealed in new report (Jennifer Hansler), Dec. 2, 2026",
+        "url": "https://www.cnn.com/2026/12/02/politics/us-diplomats-lost-trust-trump-administration"
+      },
+      {
+        "title": "American Foreign Service Association: \"Trust Is Gone\": The State of the U.S. Foreign Service in 2026, full report (PDF)",
+        "url": "https://afsa.org/sites/default/files/trust-is-gone-2026-state-of-the-usfs-full-report.pdf"
+      },
+      {
+        "title": "American Foreign Service Association: The State of the U.S. Foreign Service in 2026 (report page and major findings)",
+        "url": "https://afsa.org/trust-is-gone"
+      }
+    ],
+    "read": "AFSA, \"Trust Is Gone\" (full report), Executive Summary: \"Nearly nine in 10 respondents to AFSA's Foreign Service workforce survey say changes since January 2025 have hindered their ability to advance U.S. diplomatic priorities.\" \"AFSA surveyed its active-duty members from August 19 to September 19, 2026, receiving 1,061 responses.\" \"A new question found that more than half of respondents reported a moderate or major impact from the loss of the U.S. Agency for International Development.\" \"More than one-third of respondents (37%) said the loss of USAID had a major impact in their country of assignment. Another 21% reported a 'medium' impact and 15% a minor impact.\" \"97% of respondents reported lower workplace morale, compared with 98% last year.\" \"Asked if they were concerned that their activities or communications were being monitored, 71% of respondents expressed concern that their activities or communications were being watched.\" \"Asked whether they would join again, 64% answered yes.\" Methodology: \"AFSA distributed the survey to 6,400 active-duty members and received 1,061 responses, a response rate of approximately 17%.\" \"The findings describe the experiences and views of respondents and should not be assumed to represent the entire Foreign Service.\" AFSA report page: \"89% say policy changes hindered their ability to advance U.S. diplomatic priorities.\"",
+    "corrections": []
+  },
+  {
     "id": "20261201-late",
     "slot": "Late Check",
     "aired_at": "2026-12-01T23:00:00-06:00",
@@ -2504,7 +2611,7 @@
     "record_url": "https://www.supremecourt.gov/opinions/24pdf/23-1141_lkgn.pdf",
     "record_title": "Supreme Court of the United States, Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos, No. 23-1141, slip opinion (decided June 5, 2025)",
     "verdict": "Matches record",
-    "why": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Viramontes v. Cook County and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+    "why": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Khaya v. Cook County (captioned Viramontes v. Cook County until the Court dismissed lead petitioner Cutberto Viramontes on Nov. 23) and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
     "what_would_change": "An amended argument calendar moving or dropping the Dec. 2 argument would make the timing out of date; a corrected version of the 2025 opinion without the quoted language, or a showing that it wasn't unanimous, would move this toward Contradicted.",
     "outlet": "CNN, Nov. 27, 2026",
     "outlet_url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
@@ -2524,7 +2631,25 @@
       }
     ],
     "read": "Smith & Wesson Brands, Inc. v. Estados Unidos Mexicanos, No. 23-1141, argued March 4, 2025, decided June 5, 2025. \"KAGAN, J., delivered the opinion for a unanimous Court. THOMAS, J., and JACKSON, J., filed concurring opinions.\" Slip op. at 14: Mexico focuses on \"military style\" assault weapons, \"among which it includes AR–15 rifles, AK–47 rifles, and .50 caliber sniper rifles... But those products are both widely legal and bought by many ordinary consumers. (The AR–15 is the most popular rifle in the country...)\" Supreme Court October Term 2026 calendar for the session beginning Nov. 30, 2026 (amended Oct. 1, 2026): Wednesday, Dec. 2: Nos. 25-238 Viramontes v. Cook County and 25-566 Grant v. Higgins (consolidated, 1 hr. for argument). Court convenes at 10 a.m.",
-    "corrections": []
+    "corrections": [
+      {
+        "date": "2026-12-02",
+        "field": "why",
+        "old": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Viramontes v. Cook County and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+        "new": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Khaya v. Cook County (captioned Viramontes v. Cook County until the Court dismissed lead petitioner Cutberto Viramontes on Nov. 23) and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+        "reason": "Outdated case name: the Supreme Court dismissed Cutberto Viramontes from No. 25-238 on Nov. 23, 2026, and the case is now Khaya v. Cook County.",
+        "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html"
+      },
+      {
+        "date": "2026-12-02",
+        "field": "correction",
+        "old": "",
+        "new": "On Dec. 2, 2026, the explanation was updated: the Cook County case is now captioned Khaya v. Cook County, after the Supreme Court dismissed lead petitioner Cutberto Viramontes on Nov. 23, 2026, and the Court's revised Dec. 1 argument calendar lists it that way. The verdict is unchanged.",
+        "reason": "Added the reader-facing correction note the Rectified page displays.",
+        "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html"
+      }
+    ],
+    "correction": "On Dec. 2, 2026, the explanation was updated: the Cook County case is now captioned Khaya v. Cook County, after the Supreme Court dismissed lead petitioner Cutberto Viramontes on Nov. 23, 2026, and the Court's revised Dec. 1 argument calendar lists it that way. The verdict is unchanged."
   },
   {
     "id": "20261126-late",
