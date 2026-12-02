@@ -1472,5 +1472,25 @@
     "new": "On Nov. 18, 2026, the verdict was changed from Missing context to Contradicted. The Atlanta Fed Wage Growth Tracker's latest 12-month figures show median wage growth of 3.4% for the lowest-paid quarter of workers and 3.8% for the highest-paid quarter, the opposite of the claim that gains at the bottom are outpacing those at the top. The explanation, what-would-change note, script, and read were updated to match.",
     "reason": "Added the reader-facing correction note the Rectified page displays.",
     "source_url": "https://www.atlantafed.org/chcs/wage-growth-tracker"
+  },
+  {
+    "story_id": "20261127-morning-cnn",
+    "date": "2026-12-02",
+    "field": "why",
+    "what_changed": "Updated the Cook County case name from Viramontes v. Cook County to Khaya v. Cook County.",
+    "old": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Viramontes v. Cook County and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+    "new": "In Smith & Wesson v. Mexico, decided June 5, 2025, Justice Kagan wrote for a unanimous Court that the guns Mexico targeted are \"both widely legal and bought by many ordinary consumers,\" adding, \"The AR–15 is the most popular rifle in the country.\" The Court's December argument calendar lists the consolidated Cook County and Connecticut cases, Khaya v. Cook County (captioned Viramontes v. Cook County until the Court dismissed lead petitioner Cutberto Viramontes on Nov. 23) and Grant v. Higgins, for Wednesday, Dec. 2. One piece of context: the 2025 ruling was about Mexico's lawsuit against gunmakers, not the Second Amendment.",
+    "reason": "Outdated case name: the Supreme Court dismissed Cutberto Viramontes from No. 25-238 on Nov. 23, 2026, and the case is now Khaya v. Cook County.",
+    "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html"
+  },
+  {
+    "story_id": "20261127-morning-cnn",
+    "date": "2026-12-02",
+    "field": "correction",
+    "what_changed": "correction added",
+    "old": "",
+    "new": "On Dec. 2, 2026, the explanation was updated: the Cook County case is now captioned Khaya v. Cook County, after the Supreme Court dismissed lead petitioner Cutberto Viramontes on Nov. 23, 2026, and the Court's revised Dec. 1 argument calendar lists it that way. The verdict is unchanged.",
+    "reason": "Added the reader-facing correction note the Rectified page displays.",
+    "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html"
   }
 ]
