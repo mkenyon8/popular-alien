@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261201-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-01T23:00:00-06:00",
+    "headline": "The White House says its permitting bill will deliver 'up to $922 in annual wage gains and $366 in increased annual savings'; those figures come from its economists' faster one-year review scenario, while their estimate for the bill's own two-year deadline tops out at $637 in wages",
+    "video_url": "",
+    "claim": "\"BAAJA puts more money in Americans' pockets, delivering up to $922 in annual wage gains and $366 in increased annual savings, while unlocking up to $1.5 trillion in new investment.\" — The White House, release on the Bipartisan American Affordability and Jobs Act of 2026, Dec. 1, 2026",
+    "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
+    "record_url": "https://www.whitehouse.gov/wp-content/uploads/2026/10/Economic-Benefits-of-Permitting-Reform.pdf",
+    "record_title": "Council of Economic Advisers, \"The Economic Benefits of Permitting Reform,\" October 2026 (White House PDF)",
+    "verdict": "Missing context",
+    "why": "The figures come from the White House Council of Economic Advisers' own October report, but $922 in wages and $366 in lower electric bills are the top of its range for cutting environmental reviews \"all the way down to 1 year,\" which the report calls going \"even more aggressively\" than the bill. For the two-year deadline the bill actually sets, which the Senate-passed text confirms, the CEA estimates $306 to $637 in wage gains and $178 to $251 off electric bills (plus $125 to $176 in other savings), and the report contains no $1.5 trillion investment estimate. All of these are model projections of long-run effects, not measured results.",
+    "what_would_change": "If the CEA published an updated estimate showing the bill as passed would itself produce $922 in wage gains, or if the final law required one-year reviews, the claim would stand as stated. A source for the $1.5 trillion figure would also help; the CEA report doesn't contain one.",
+    "outlet": "The White House, Dec. 1, 2026",
+    "outlet_url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
+    "script": "Today Congress sent President Trump a big permitting bill, the Bipartisan American Affordability and Jobs Act, after the House passed it two hundred forty-nine to one seventy-six. The White House says it will deliver up to nine hundred twenty-two dollars a year in wage gains and three hundred sixty-six dollars in annual savings. Those numbers come from the White House's own Council of Economic Advisers, so we read its October report. The bill requires agencies to finish environmental impact statements within two years. For that, the economists estimate wage gains of three hundred six to six hundred thirty-seven dollars a year for the average household, and electric bills down by one hundred seventy-eight to two hundred fifty-one dollars. The nine twenty-two and three sixty-six figures are the top of a separate scenario where reviews are cut all the way to one year, which the report calls going even more aggressively than the bill. The report also has no one-and-a-half-trillion-dollar investment estimate, and all of these are long-run model projections. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "The White House: President Trump's Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again, Dec. 1, 2026",
+        "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/"
+      },
+      {
+        "title": "Council of Economic Advisers: The Economic Benefits of Permitting Reform, October 2026 (PDF)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/10/Economic-Benefits-of-Permitting-Reform.pdf"
+      },
+      {
+        "title": "H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, Engrossed Amendment Senate, Nov. 19, 2026 (GPO text via Congress.gov)",
+        "url": "https://www.congress.gov/119/bills/hr2347/BILLS-119hr2347eas.htm"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 332, H.R. 2347, On Motion to Concur in the Senate Amendment, Dec. 1, 2026 (XML)",
+        "url": "https://clerk.house.gov/evs/2026/roll332.xml"
+      }
+    ],
+    "read": "CEA, October 2026, executive summary: \"The Bipartisan American Affordability and Jobs Act (BAAJA) would institute enforceable NEPA review deadlines. In particular, agencies would be required to complete EISs within two years. We find that reducing review times down to the levels required by the BAAJA would: ... Increase real wages by $306 to $637 per year for the average household. Reduce electric bills by $178 to $251 per year for the average household. Reduce other expenses by $125 to $176 per year for the average household. Reducing completion time even more aggressively – all the way down to 1 year – would: ... Increase real wages by $445 to $922 per year for the average household. Reduce electric bills by $259 to $366 per year for the average household. Reduce other expenses by $184 to $257 per year for the average household.\" Senate-passed text (EAS), new NEPA deadline: \"the lead agency shall publish an environmental impact statement, if applicable, not later than the date that is 2 years after ...\" House Clerk roll call 332 (Dec. 1, 2026, 5:53 p.m. ET): motion to concur in the Senate amendment to H.R. 2347 passed 249-176.",
+    "corrections": []
+  },
+  {
+    "id": "20261201-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-01T23:00:00-06:00",
+    "headline": "Fox News says Sen. Tom Cotton cited a Meta report finding the U.S. is the most targeted country for covert influence operations, with Russia behind 53 networks, Iran 41 and China 14; Meta's report matches, though those are running totals since 2017",
+    "video_url": "",
+    "claim": "\"Cotton cited Meta's August 'Adversarial Threat Report,' which found that the 'United States continues to be the most targeted country globally,' from foreign threats online, followed by Ukraine and France. Meta listed the countries that act as the world's top online meddlers that the social media company has worked to disrupt, including Russia with 53 networks, Iran with 41 networks and China with 14.\" — Fox News (Alex Miller), Dec. 1, 2026, on Sen. Tom Cotton's letter to FTC Chair Andrew Ferguson",
+    "source_url": "https://www.foxnews.com/politics/top-republican-warns-foreign-adversaries-invading-america-unlikely-place",
+    "record_url": "https://transparency.meta.com/sr/H2-2026-adversarial-threat-report",
+    "record_title": "Meta, \"Adversarial Threat Report, Second Half 2026\" (August 2026), Coordinated Inauthentic Behavior section",
+    "verdict": "Matches record",
+    "why": "Meta's report says \"the United States continues to be the most targeted country globally, followed by Ukraine and France,\" and that Russia is the most frequent source of covert influence operations (53 networks), followed by Iran (41) and China (14), just as Fox reports. Meta's network summary also backs Cotton's Iran example: 4 Facebook and 31 Instagram accounts posing as U.S. students, activists and designers, followed by about 79,400 accounts. One caveat: these are running totals since Meta began public reporting in 2017, not counts from this year alone.",
+    "what_would_change": "If Meta revised its cumulative counts or rankings in a later report, the figures would be out of date. If the figures Cotton and Fox cite turned out to cover only 2026, Meta's wording would contradict that, since it describes totals \"since our public reporting began.\"",
+    "outlet": "Fox News, Dec. 1, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/top-republican-warns-foreign-adversaries-invading-america-unlikely-place",
+    "script": "Fox News reports that Senate Intelligence Committee Chairman Tom Cotton is asking the Federal Trade Commission to crack down on fake social media accounts run by foreign adversaries. Fox says Cotton cited Meta's latest threat report, which found the United States is the most targeted country in the world, followed by Ukraine and France, with Russia behind fifty-three influence networks, Iran forty-one and China fourteen. We read Meta's report. It says exactly that: the United States continues to be the most targeted country, and Russia, Iran and China are the top sources, with those same counts. Cotton also pointed to an Iran-linked network that posed as American students and activists and drew nearly eighty thousand followers. Meta's own summary says four Facebook and thirty-one Instagram accounts, followed by about seventy-nine thousand four hundred accounts. One thing to know: those country counts are running totals since Meta started public reporting in 2017, not just this year. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Tom Cotton demands FTC crackdown on foreign fake accounts on social media (Alex Miller), Dec. 1, 2026",
+        "url": "https://www.foxnews.com/politics/top-republican-warns-foreign-adversaries-invading-america-unlikely-place"
+      },
+      {
+        "title": "Meta Transparency Center: Adversarial Threat Report, Second Half 2026 (August 2026)",
+        "url": "https://transparency.meta.com/sr/H2-2026-adversarial-threat-report"
+      },
+      {
+        "title": "Meta threat-research on GitHub: Iran-Based Influence Operation Targeting United States, network summary from Meta's H2 2026 Adversarial Threat Report",
+        "url": "https://github.com/meta/threat-research/blob/main/indicators/meta-h2-2026-iran-cib-based-network.md"
+      }
+    ],
+    "read": "Meta, Adversarial Threat Report H2 2026, Coordinated Inauthentic Behavior section: \"Since we began publicly reporting on CIB disruptions, we have disrupted hundreds of Coordinated Inauthentic Behavior operations worldwide. ... since our public reporting began, at least 135 different countries have been targeted by at least one CIB network. The United States continues to be the most targeted country globally, followed by Ukraine and France. The CIB networks we have disrupted originated from 81 different countries, with Russia remaining the most frequent geographic source of covert influence operations (53 networks), followed by Iran (41 networks), and China (14 networks).\" Meta's GitHub network summary: \"We disrupted 4 Facebook accounts and 31 Instagram accounts originating in Iran and targeting audiences in the United States ... About 79,400 accounts followed one or more of these Instagram accounts.\" Operators posed \"as US-based individuals—such as activists, students, and graphic designers.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261201-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-01T23:00:00-06:00",
+    "headline": "CNN says the Wall Street Journal filed Monday night to make Trump pay $1,011,996.13 in attorneys' fees and $14,282.50 in costs after a judge threw out his Epstein-letter lawsuit; the court filing matches",
+    "video_url": "",
+    "claim": "\"In a court filing Monday night, the Journal demanded that Trump reimburse the news outlet for $1,011,996.13 in attorneys' fees and $14,282.50 in costs.\" — CNN (Brian Stelter), Dec. 1, 2026",
+    "source_url": "https://www.cnn.com/2026/12/01/media/wall-street-journal-murdoch-trump-lawsuit-epstein-slapp",
+    "record_url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.693830/gov.uscourts.flsd.693830.83.0.pdf",
+    "record_title": "Trump v. Dow Jones & Co., No. 1:25-cv-23232-DPG (S.D. Fla.), ECF No. 83, Defendants' Verified Motion for Award of Attorneys' Fees and Taxable Costs, filed Nov. 30, 2026",
+    "verdict": "Matches record",
+    "why": "The motion, docketed Monday, Nov. 30, asks for \"$1,011,996.13 in attorneys' fees and $14,282.50 in costs\" under Florida's anti-SLAPP law and says the court dismissed Trump's amended complaint \"in its entirety with prejudice\" on Oct. 31. The two passages CNN quotes, including \"exactly the kind of lawsuit the Florida legislature meant to deter,\" appear in the filing, and it lists three firms: Davis Wright Tremaine, Dechert and Gunster. The judge hasn't ruled, and the filing says Trump's lawyers oppose both the fees and the costs.",
+    "what_would_change": "If the docket showed a different amount or filing date, or if the motion were withdrawn or amended, the verdict would change. How much Trump actually pays depends on the judge's ruling, which hasn't come yet.",
+    "outlet": "CNN, Dec. 1, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/01/media/wall-street-journal-murdoch-trump-lawsuit-epstein-slapp",
+    "script": "CNN reports that the Wall Street Journal wants President Trump to pay its legal bills after a judge threw out his defamation lawsuit over the Journal's story about a birthday letter to Jeffrey Epstein bearing his name. CNN says that in a filing Monday night, the Journal asked for one million, eleven thousand, nine hundred ninety-six dollars in attorneys' fees, plus fourteen thousand two hundred eighty-two dollars in costs. We pulled the filing from the federal court in Miami. Docket entry eighty-three, filed November thirtieth, asks for exactly those amounts under Florida's anti-SLAPP law, which lets defendants recover fees from lawsuits that target speech on public issues. It says the court dismissed Trump's amended complaint with prejudice on October thirty-first, and the lines CNN quotes, including that this is exactly the kind of lawsuit the Florida legislature meant to deter, are in the motion. Trump's lawyers oppose it, and the judge hasn't ruled. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Wall Street Journal seeks $1 million from Trump after defeating his lawsuit over Epstein story (Brian Stelter), Dec. 1, 2026",
+        "url": "https://www.cnn.com/2026/12/01/media/wall-street-journal-murdoch-trump-lawsuit-epstein-slapp"
+      },
+      {
+        "title": "U.S. District Court, S.D. Fla.: Trump v. Dow Jones & Co., No. 1:25-cv-23232, ECF No. 83, Defendants' Verified Motion for Award of Attorneys' Fees and Taxable Costs, Nov. 30, 2026 (PDF via CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.flsd.693830/gov.uscourts.flsd.693830.83.0.pdf"
+      }
+    ],
+    "read": "ECF No. 83, entered on FLSD docket 11/30/2026: Defendants \"respectfully submit this motion requesting $1,011,996.13 in attorneys' fees and $14,282.50 in costs in this action.\" \"On October 31, 2026, this Court issued an order granting Defendants' motion to dismiss the First Amended Complaint ... in its entirety with prejudice. See ECF No. 80.\" \"This is exactly the kind of lawsuit the Florida legislature meant to deter: the highest public official in the country pursuing a meritless case against a news organization for reporting about public issues.\" \"Given the unprecedented situation of a sitting President suing a news organization for purportedly billions of dollars, the rates charged by each of Defendants' law firms were reasonable.\" Fees based on \"1,130.20 combined hours\" at discounted rates (Davis Wright Tremaine, Dechert, Gunster). Certificate of conference: \"Plaintiff opposes Defendants' entitlement to fees and the requested fees amount ... Plaintiff also opposes Defendants' request for costs.\" Dated Nov. 30, 2026.",
+    "corrections": []
+  },
+  {
     "id": "20261201-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-01T17:30:00-06:00",
