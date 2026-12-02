@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261202-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-02T17:30:00-06:00",
+    "headline": "Trump says China is spending 'over 4 Trillion Dollars, including Subsidies, on their Military'; China's announced 2026 central defense budget is 1.91 trillion yuan, about $277 billion, and the Pentagon's own estimate of its full spending, off-budget items included, is $304 billion to $377 billion",
+    "video_url": "",
+    "claim": "\"China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year.\" — President Donald Trump, Truth Social post, Dec. 2, 2026, as shared by the White House's Rapid Response 47 account (@RapidResponse47)",
+    "source_url": "https://x.com/RapidResponse47/status/2128211643272454584",
+    "record_url": "https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/ANNUAL-REPORT-TO-CONGRESS-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA-2025.PDF",
+    "record_title": "U.S. Department of Defense, \"Military and Security Developments Involving the People's Republic of China 2025,\" Annual Report to Congress (released Dec. 23, 2025), Chapter 4: Defense Spending, Resource, and Technology",
+    "verdict": "Contradicted",
+    "why": "The Pentagon's latest report to Congress on China's military says China's total defense spending, counting off-budget items such as the People's Armed Police, defense-related R&D, mobilization and veterans' costs, was \"probably approximately $304-$377 billion\" in 2024, against an announced budget of $231 billion. China's announced 2026 defense budget is 1.94 trillion yuan nationally and 1.91 trillion yuan at the central level, which CSIS converts to about $277 billion, and outside estimates from SIPRI ($335.5 billion) and IISS ($341 billion) for 2025 are in the same range. None of these records comes anywhere near $4 trillion, in dollars or in yuan; the \"record amount\" part fits only in the sense that China's announced budget has risen every year.",
+    "what_would_change": "A U.S. government estimate, such as a new Pentagon China report or a CRS analysis, putting China's military spending including subsidies anywhere near $4 trillion would change the verdict. The White House could also point to the source of the figure; Trump's post cites none.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), sharing President Trump's Truth Social post, Dec. 2, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2128211643272454584",
+    "script": "President Trump posted today that China is spending over four trillion dollars, including subsidies, on its military, a record amount, as he pressed Congress to approve a one-point-five-trillion-dollar military request. We checked the records. China announced a 2026 central defense budget of one-point-nine-one trillion yuan, which is roughly two hundred seventy-seven billion dollars. China does hide some spending, and the Pentagon's own latest report to Congress adds in off-budget items like paramilitary police, defense research and veterans' costs. Its estimate: about three hundred four to three hundred seventy-seven billion dollars a year. Independent trackers like SIPRI and IISS land around three hundred thirty-five to three hundred forty-one billion. Every record we found is less than a tenth of four trillion dollars. Our verdict: contradicted by the record.",
+    "sources": [
+      {
+        "title": "Rapid Response 47 on X: screenshot of President Trump's Truth Social post on China's military spending and the $1.5 trillion request, Dec. 2, 2026",
+        "url": "https://x.com/RapidResponse47/status/2128211643272454584"
+      },
+      {
+        "title": "Donald J. Trump on Truth Social: \"China is spending over 4 Trillion Dollars, including Subsidies, on their Military...\" Dec. 2, 2026",
+        "url": "https://truthsocial.com/@realDonaldTrump/117718388201619979"
+      },
+      {
+        "title": "U.S. Department of Defense: Military and Security Developments Involving the People's Republic of China 2025, Annual Report to Congress (PDF), Dec. 23, 2025",
+        "url": "https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/ANNUAL-REPORT-TO-CONGRESS-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA-2025.PDF"
+      },
+      {
+        "title": "PRC Ministry of National Defense: Chinese Military Spokesperson Details 2026 Defense Spending Arrangement, March 10, 2026",
+        "url": "http://eng.mod.gov.cn/2025xb/P/16447711.html"
+      },
+      {
+        "title": "CSIS ChinaPower Project: What Does China Really Spend on its Military? (2026 budget RMB 1.91 trillion, about $276.7 billion; SIPRI and IISS 2025 estimates)",
+        "url": "https://chinapower.csis.org/military-spending/"
+      }
+    ],
+    "read": "Trump Truth Social post (Dec. 2, 2026, shared as a screenshot by @RapidResponse47): \"China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. ... The 1.5 Trillion Dollar Military Request cannot be cut!\" DoD 2025 China Military Power Report, Ch. 4: \"China's total defense spending in 2024 was probably approximately $304-$377 billion, or 32-to-63% higher than Beijing's announced budget of $231 billion. This includes China's announced defense budget and spending on People's Armed Police, provincial security spending, veterans' affairs, mobilization activities, defense-related R&D, and capital spending.\" PRC Ministry of National Defense (March 10, 2026): \"the national general public budget for 2026 allocates 1.94 trillion yuan for defense spending, an increase of 6.9% ... Of this amount, the central government expenditure is 1.91 trillion yuan.\" CSIS ChinaPower: 2026 budget \"RMB 1.91 trillion ($276.7 billion)\"; SIPRI 2025 estimate \"$335.5 billion,\" IISS \"$341 billion.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261202-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-02T17:30:00-06:00",
+    "headline": "Fox News says 2,567 uncounted early ballots flipped Ohio House District 44 from Republican Edward Schimmel to Democrat David Fournier; the Lucas County elections board's release matches, showing a 40-vote Schimmel lead turned into a 312-vote Fournier lead, with a recount set for Thursday",
+    "video_url": "",
+    "claim": "\"The election outcome for an Ohio state House race flipped in favor of the Democratic candidate after it was discovered that 2,567 ballots were not counted in the official certified results, according to the Lucas County Board of Elections.\" Also: \"the county board of elections' updated tally appears to now be 21,355 for Schimmel and 21,896 for Fournier.\" — Alex Nitzberg, Fox News Digital, Dec. 2, 2026",
+    "source_url": "https://www.foxnews.com/politics/newfound-votes-flip-ohio-state-house-election-result-republican-democrat",
+    "record_url": "https://cms.stateaffairs.com/wp-content/uploads/2026/12/December-1-Press-Release-LCBOE.pdf",
+    "record_title": "Lucas County (Ohio) Board of Elections, press release, \"Lucas County Board of Elections Amends General Election Results Following Discovery of 2,567 Uncounted Early-Voting Ballots,\" Dec. 1, 2026 (PDF as posted by State Affairs)",
+    "verdict": "Matches record",
+    "why": "The board's Dec. 1 release says 2,567 ballots cast in the first two days of in-person early voting were left out of the results it certified Nov. 23 because their tallies were never imported into a rebuilt election database, and that the correction turns Schimmel's 40-vote districtwide lead into a 312-vote lead for Fournier. The board's amended figures, as published by WTVG 13abc, match Fox's 21,896 to 21,355 tally, but those are Lucas County's votes only; the district also covers parts of Wood and Ottawa counties, and the amended districtwide total is 27,363 to 27,051. The result isn't final: the board is still holding the recount the secretary of state ordered, starting Dec. 3.",
+    "what_would_change": "A recount result that changes the margin or the winner, or a board or secretary of state finding that the 2,567-ballot count or amended totals are wrong, would change the verdict.",
+    "outlet": "Fox News, Dec. 2, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/newfound-votes-flip-ohio-state-house-election-result-republican-democrat",
+    "script": "Fox News reports that an Ohio statehouse race flipped from Republican to Democrat after election officials found two thousand five hundred sixty-seven ballots that were never counted. We read the Lucas County Board of Elections' own release. It says ballots from the first two days of early voting were scanned, but their results were never loaded into a rebuilt election database, so they were left out of the totals the board certified in November. The ballots themselves weren't lost. Adding them turns Republican Edward Schimmel's forty-vote lead in House District forty-four into a three-hundred-twelve-vote lead for Democrat David Fournier. The vote counts Fox cites, about twenty-one thousand nine hundred for Fournier and twenty-one thousand four hundred for Schimmel, are Lucas County's share only; the district spans three counties. A recount starts Thursday. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Discovery that votes went uncounted flips Ohio state House race from GOP to Dem (Alex Nitzberg), Dec. 2, 2026",
+        "url": "https://www.foxnews.com/politics/newfound-votes-flip-ohio-state-house-election-result-republican-democrat"
+      },
+      {
+        "title": "Lucas County Board of Elections: press release on amended General Election results and 2,567 uncounted early-voting ballots, Dec. 1, 2026 (PDF)",
+        "url": "https://cms.stateaffairs.com/wp-content/uploads/2026/12/December-1-Press-Release-LCBOE.pdf"
+      },
+      {
+        "title": "WTVG 13abc: Lucas County Board of Elections apologizes after 2,567 early-voting ballots omitted, and then amended (board's amended results table), Dec. 1-2, 2026",
+        "url": "https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/"
+      }
+    ],
+    "read": "Lucas County BOE release (Dec. 1, 2026): \"The Lucas County Board of Elections voted today to amend and recertify the results of the November 3, 2026, General Election after discovering that 2,567 ballots cast during the first two days of in person early voting were not included in either the unofficial election night results or the official results certified by the Board on November 23. The correction changes the outcome of the Ohio House of Representatives District 44 race.\" ... \"When the updated election database was put into operation, the previously recorded results from those two days were not imported into the updated database.\" ... \"The original certified districtwide results showed Republican candidate Edward Schimmel leading by 40 votes. The amended certification shows Democratic candidate David Fournier leading by 312 votes, representing a net change in the margin of 352 votes.\" ... recounts of House District 44 and Issue 14 begin \"at 8:30 a.m. on Thursday, December 3, 2026.\" Board's amended results as published by 13abc: Fournier (D) Lucas County 21,388 previously certified, 21,896 amended (+508), districtwide 27,363; Schimmel (R) 21,199 to 21,355 (+156), districtwide 27,051.",
+    "corrections": []
+  },
+  {
+    "id": "20261202-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-02T17:30:00-06:00",
+    "headline": "CNN says USDA's proposed school-meal overhaul would cost $4.8 billion to $13 billion over five years, more than the $4 billion to $8 billion Secretary Brooke Rollins cited; the proposed rule's cost analysis matches, with a central estimate of $7.9 billion",
+    "video_url": "",
+    "claim": "\"Rollins acknowledged that the proposed rule will be more expensive for schools, noting that it is expected to add $4 billion to $8 billion to costs over a five-year period. According to the rule, the extra cost would amount to between $4.8 billion and $13 billion over five years.\" — CNN (Dec. 2, 2026)",
+    "source_url": "https://www.cnn.com/2026/12/02/health/school-meals-ultraprocessed-foods-wellness",
+    "record_url": "https://fna-bwbufwdzbabpezgc.z01.azurefd.us/sites/default/files/resource-files/schoolMeals-DGAproposedRule120226.pdf",
+    "record_title": "USDA Food and Nutrition Administration, Proposed Rule: Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans (RIN 0584-AF17), preview copy released Dec. 2, 2026, scheduled for Federal Register publication Dec. 4, 2026",
+    "verdict": "Matches record",
+    "why": "The proposed rule's cost summary estimates total five-year costs, undiscounted, of $4.8 billion in its low-cost scenario, about $7.9 billion in its central scenario and $13.0 billion in its high-cost scenario, mostly for food ($4.5 billion) and labor ($2.9 billion) in the central case, so CNN's range matches the document. The $4 billion to $8 billion figure CNN attributes to Rollins roughly tracks the low and central estimates and leaves out the high case. These are projections in a proposal that's open for 30 days of public comment, and USDA says some provisions would phase in through 2028.",
+    "what_would_change": "A revised cost analysis in the Federal Register version or the final rule, or a USDA explanation showing Rollins' $4 billion to $8 billion figure comes from a different estimate in the rule, would change the verdict.",
+    "outlet": "CNN, Dec. 2, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/02/health/school-meals-ultraprocessed-foods-wellness",
+    "script": "CNN reports that the Trump administration's proposed overhaul of school meals, with more protein, whole milk and no artificial sweeteners or deep-fried food, will cost schools more. CNN says Agriculture Secretary Brooke Rollins put the added cost at four to eight billion dollars over five years, while the rule itself says four-point-eight to thirteen billion. We read the proposed rule. Its cost analysis gives a low estimate of four-point-eight billion dollars, a central estimate of about seven-point-nine billion, and a high estimate of thirteen billion over five years, driven mainly by food and labor. So CNN's numbers match the document, and Rollins' range leaves out the high end. It's still a proposal, open for thirty days of public comment. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods, Dec. 2, 2026",
+        "url": "https://www.cnn.com/2026/12/02/health/school-meals-ultraprocessed-foods-wellness"
+      },
+      {
+        "title": "USDA FNA: Proposed Rule: Child Nutrition Programs - Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans, preview PDF (207 pages), Dec. 2, 2026",
+        "url": "https://fna-bwbufwdzbabpezgc.z01.azurefd.us/sites/default/files/resource-files/schoolMeals-DGAproposedRule120226.pdf"
+      },
+      {
+        "title": "USDA FNA: proposed rule page (Federal Register publication Dec. 4, 2026; comments due Jan. 4, 2027)",
+        "url": "https://www.fna.usda.gov/schoolmeals/fr-120426"
+      },
+      {
+        "title": "USDA FNA news release: USDA, HHS Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods, Dec. 2, 2026",
+        "url": "https://www.fna.usda.gov/newsroom/usda-0162.26"
+      }
+    ],
+    "read": "Proposed rule, cost summary: \"The rule is estimated to result in five-year annualized costs of $1.54 billion over baseline in a central-cost scenario at a 3-percent discount rate ... For the central estimate, total costs (undiscounted, October 2026 dollars) are estimated to be about $7.9 billion total over the five-year horizon. Under a low-cost scenario ... The low-cost scenario undiscounted total costs over the period are estimated at $4.8 billion. ... The high-cost scenario undiscounted total costs over the period are estimated at $13.0 billion. Across all three scenarios, the drivers of the increase in cost are food and labor. In the central-cost scenario (undiscounted), food costs account for $4.5 billion and labor costs account for $2.9 billion of the $7.9 billion total.\" USDA rule page: \"This is a preview of the proposed rule scheduled to be published in the Federal Register Dec. 4, 2026\"; comment period ends Jan. 4, 2027. USDA release: proposals \"will each be available for 30 days of public comment.\"",
+    "corrections": []
+  },
+  {
     "id": "20261202-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-02T11:30:00-06:00",
