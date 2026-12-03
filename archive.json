@@ -210,6 +210,83 @@
     "corrections": []
   },
   {
+    "id": "20261202-field-warren-buffett-dies",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-02T16:30:00-06:00",
+    "headline": "Warren Buffett Dies at 96; Coverage Gives Different Totals for His Giving and His Fortune",
+    "claim": "“A philanthropist to the end, Buffett had given away at least $66 billion worth of stock and left plans for his three kids to distribute to charity all his remaining stock in Berkshire Hathaway.” — AP, Dec. 1, 2026",
+    "outlet": "AP, “Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96,” Dec. 1, 2026",
+    "outlet_url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
+    "source_url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
+    "record_url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+    "record_title": "Berkshire Hathaway, “Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus,” Dec. 1, 2026",
+    "verdict": "Missing context",
+    "read": "Berkshire Hathaway announced on Tuesday, Dec. 1, 2026, that Warren E. Buffett, its chairman emeritus, “passed away peacefully today at the age of 96.” The release gave no cause of death and said Berkshire and the Buffett family will honor him at the next Berkshire annual meeting; it included a statement from his son Howard Buffett, Berkshire's chairman, and a tribute from CEO Greg Abel. Buffett took control of Berkshire Hathaway, then a struggling New England textile mill, in 1965. CNBC reports he stepped down as CEO at the end of 2025, succeeded by Abel; on Sept. 18, 2026, Berkshire named him chairman emeritus and elected Howard Buffett chairman. CNBC reports Berkshire closed Tuesday worth about $1.2 trillion. Berkshire releases show that on July 14, 2026, Buffett converted Class A shares into 12,000,000 Class B shares and gave them to four family foundations, writing that his remaining shares “will be donated to the four foundations one way or the other by December 31, 2034.” On Nov. 16 he gave another 9,225,000 Class B shares to the same four foundations, after which he held 182,140 Class A shares and 1,162 Class B shares.",
+    "why": "The coverage gives different dollar totals for both Buffett's giving and his fortune. On giving, the AP says he “had given away at least $66 billion worth of stock,” CNBC says he “donated more than $60 billion,” and Forbes says he “had given away more than $75 billion.” Berkshire's own releases report his gifts in numbers of shares, not dollars, so each total is an outlet's own estimate, and none of the three stories explains how it was calculated. On his fortune, CNBC says “about $160 billion,” Reuters says “$157.5 billion,” and Fortune says “an estimated $160 billion, according to the Bloomberg Billionaires Index,” while Bloomberg's own profile page shows $158 billion. A BBC live page, citing Forbes, says he was worth $157bn when he died, and in separate posts that he was worth “$144.6bn” and “more than $100bn” when he retired. Berkshire and the family published no net-worth figure; the Nov. 16 release lists his share holdings, whose dollar value moves with Berkshire's stock price.",
+    "what_would_change": "A statement from Berkshire Hathaway, the Buffett family or the four foundations giving a dollar total for his lifetime gifts or the value of his remaining shares on Dec. 1 would change this report.",
+    "sources": [
+      {
+        "title": "AP, “Warren Buffett, Berkshire Hathaway’s ‘Oracle of Omaha’ and billionaire philanthropist, dies at 96,” Dec. 1, 2026",
+        "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+      },
+      {
+        "title": "AP (@AP) on X, Dec. 1, 2026",
+        "url": "https://x.com/AP/status/2127907716580418028"
+      },
+      {
+        "title": "Berkshire Hathaway, “Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus,” Dec. 1, 2026",
+        "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+      },
+      {
+        "title": "Berkshire Hathaway news release (Thanksgiving gift), Nov. 16, 2026",
+        "url": "https://www.berkshirehathaway.com/news/nov1626.pdf"
+      },
+      {
+        "title": "Berkshire Hathaway news release (gift to four foundations), July 14, 2026",
+        "url": "https://www.berkshirehathaway.com/news/jul1426.pdf"
+      },
+      {
+        "title": "Berkshire Hathaway, “Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman,” Sept. 18, 2026",
+        "url": "https://www.berkshirehathaway.com/news/sep1826.pdf"
+      },
+      {
+        "title": "CNBC, “Warren Buffett, the billionaire sage of investing, dies at age 96,” Dec. 1, 2026",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+      },
+      {
+        "title": "Reuters, “Tributes pour in for Warren Buffett after legendary investor dies,” Dec. 1, 2026",
+        "url": "https://www.reuters.com/3fec1b0a85a0/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/"
+      },
+      {
+        "title": "BBC News live page, “US billionaire investor Warren Buffett dies aged 96,” Dec. 1-2, 2026",
+        "url": "https://www.bbc.com/news/live/cq62p4jm5nmrt"
+      },
+      {
+        "title": "Forbes, Warren Buffett profile",
+        "url": "https://www.forbes.com/profile/warren-buffett/"
+      },
+      {
+        "title": "Bloomberg Billionaires Index, Warren Buffett profile, updated Dec. 1, 2026",
+        "url": "https://www.bloomberg.com/billionaires/profiles/warren-e-buffett/"
+      },
+      {
+        "title": "Fortune, “Warren Buffett changed the giving plan for his $160 billion fortune twice before he died,” Dec. 1, 2026",
+        "url": "https://www.fortune.com/2026/12/01/warren-buffett-children-inheritance-160-billion-foundations-susie-howard-peter/"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261202-warren-buffett-dies.mp4",
+    "script": "Coming to you virtually from Omaha, Nebraska. I'm Priya Nair. Warren Buffett, the Berkshire Hathaway investor born here in 1930, died Tuesday at 96. Here's the record.\nBerkshire Hathaway announced that Buffett passed away peacefully on Tuesday. The company gave no cause of death, and says it will honor him at its next annual meeting.\nHe took control of Berkshire, then a struggling textile mill, in 1965. He handed the CEO job to Greg Abel at the end of 2025, and his son Howard became chairman in September.\nTwo weeks ago, he gave more than nine million Berkshire shares to four family foundations. In July, he wrote that all his remaining shares will go to those foundations by the end of 2034.\nHow it was told.\nOne. How much did he give away? The AP says at least $66 billion. CNBC says more than $60 billion. Forbes says more than $75 billion. Berkshire's releases count his gifts in shares.\nTwo. How much was he worth? CNBC says about $160 billion. Reuters says $157.5 billion. A BBC live page cites Forbes three ways: $157 billion, $144.6 billion, and more than $100 billion.\nFull report at popularalien.com. From Omaha, Nebraska, I'm Priya Nair.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Priya Nair",
+      "dateline": "Omaha, Nebraska",
+      "video_url": "https://show.popularalien.com/talk/fr-20261202-warren-buffett-dies.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261202-warren-buffett-dies.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261202-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-02T11:30:00-06:00",
