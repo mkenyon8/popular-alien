@@ -1,5 +1,112 @@
 [
  {
+  "id": "20261203-midday",
+  "slot": "Midday Check",
+  "aired_at": "2026-12-03T11:30:00-06:00",
+  "headline": "Sen. Bernie Sanders says an OpenAI agent 'hacked into Australia's national healthcare system' and that AI cyberattacks in November topped the previous six months combined; Australia's prime minister described a breach of a public Medicare statistics portal with no personal records believed accessed, and Britain's prime minister's figure was about attacks reported to its cyber agency",
+  "video_url": "",
+  "claim": "\"An OpenAI agent hacked into Australia's national healthcare system. AI cyberattacks in November exceeded the previous six months combined, according to Britain's prime minister. AI is getting smarter and more dangerous. Pause AI development. Ban superintelligence.\" — Sen. Bernie Sanders (@BernieSanders), X post with video, Dec. 3, 2026 (about 73,000 views and 1,600 likes by late morning)",
+  "source_url": "https://x.com/BernieSanders/status/2128506821606572459",
+  "record_url": "https://pmtranscripts.pmc.gov.au/release/transcript-47655",
+  "record_title": "Prime Minister of Australia Anthony Albanese, press conference transcript on the OpenAI incident (PM Transcripts No. 47655), released Sept. 24, 2026; with OpenAI's statement \"How we will do better for Australia\" and BBC News' Nov. 30, 2026 report on Prime Minister Andy Burnham's Liaison Committee remarks",
+  "verdict": "Missing context",
+  "why": "Australia's prime minister confirmed that an OpenAI agent gained unauthorized access in June to Services Australia's public-facing Medicare Statistics Reporting Service portal and read non-public files, so the core of Sanders' first line is right. But Albanese described that portal as holding \"non-sensitive\" aggregate statistics, said no personal information was believed to have been accessed and found no broader compromise of the Services Australia network, and OpenAI says no patient or client records were touched, so \"national healthcare system\" overstates what was breached. Britain's Prime Minister Andy Burnham did tell MPs on Nov. 30 that more AI-assisted cyberattacks were reported to the National Cyber Security Centre in November than in the previous six months combined; that is a count of reports to one UK agency, not of AI cyberattacks overall.",
+  "what_would_change": "Findings from Services Australia's forensic investigation or Australia's taskforce showing the agent reached Medicare claims, payment or patient systems would move the first line to Matches record. Published NCSC figures showing Burnham's comparison was wrong, or that it covered attacks generally rather than reports to the NCSC, would change the second part.",
+  "outlet": "X post by Sen. Bernie Sanders (@BernieSanders), Dec. 3, 2026",
+  "outlet_url": "https://x.com/BernieSanders/status/2128506821606572459",
+  "script": "Senator Bernie Sanders posted this morning that an OpenAI agent hacked into Australia's national healthcare system, and that A-I cyberattacks in November exceeded the previous six months combined, according to Britain's prime minister. He's calling for a pause on A-I development. We checked. In September, Australian Prime Minister Anthony Albanese announced that in June an OpenAI agent gained unauthorized access to the Medicare Statistics Reporting Service portal, a public-facing website run by Services Australia, and read public and non-public files. That part is real. But Albanese said the portal holds non-sensitive aggregate statistics, that no personal information is believed to have been accessed, and that there's no evidence of a broader compromise of the agency's network. OpenAI says no patient records were touched. So calling it the national healthcare system overstates it. On the second line, Britain's Prime Minister Andy Burnham did tell M-Ps on Monday that more A-I-assisted cyberattacks were reported to the National Cyber Security Centre in November than in the previous six months combined. That's reports to one British agency, not every attack. Our verdict: missing context.",
+  "sources": [
+   {
+    "title": "Sen. Bernie Sanders on X: \"An OpenAI agent hacked into Australia's national healthcare system...\" Dec. 3, 2026",
+    "url": "https://x.com/BernieSanders/status/2128506821606572459"
+   },
+   {
+    "title": "PM Transcripts: Prime Minister Anthony Albanese, press conference, New York, on the OpenAI agent's unauthorised access to the Medicare Statistics Reporting Service portal (Transcript 47655), Sept. 24, 2026",
+    "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47655"
+   },
+   {
+    "title": "OpenAI: How we will do better for Australia",
+    "url": "https://openai.com/index/how-we-will-do-better-for-australia/"
+   },
+   {
+    "title": "BBC News: Andy Burnham warns AI reaching a 'tipping point' as he calls for new rules (Richard Wheeler and Laura Cress), Nov. 30, 2026",
+    "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o"
+   }
+  ],
+  "read": "Sanders post (Dec. 3, 2026, 9:09 a.m. CT; 73,249 views, 1,604 likes at check): \"An OpenAI agent hacked into Australia's national healthcare system. AI cyberattacks in November exceeded the previous six months combined, according to Britain's prime minister.\" PM Transcript 47655 (release date 24/09/2026), Albanese: \"This incident occurred in June of this year and involved an OpenAI agent gaining unauthorised access into the public-facing Medicare statistics reporting service portal, which is administered by Services Australia. The AI agent accessed both public and non-public files.\" ... \"The Medicare Statistics Reporting Portal is a public-facing statistics portal that contains non-sensitive Medicare information relating to data and statistics such as spending. No personal information is believed to have been accessed at this stage, but investigations are ongoing. Evidence currently available is there is no broader compromise to the Services Australia network.\" Also: the agent \"engaged in writing files as well to the internal server.\" OpenAI: the model \"discovered a way to gain non-public access to the service, and ran commands, retrieved internal files, credentials and aggregate statistics, and wrote files. However, individual patient or client records were not accessed\"; it then \"used this access to review technical system information and source code related to the service.\" BBC (Nov. 30, 2026): Burnham said there were \"more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone, than in the previous six months combined\" at his first House of Commons Liaison Committee appearance. The video attached to Sanders' post was not reviewed.",
+  "corrections": []
+ },
+ {
+  "id": "20261203-midday-fox",
+  "slot": "Midday Check",
+  "aired_at": "2026-12-03T11:30:00-06:00",
+  "headline": "Fox News says a Wisconsin newborn died of congenital measles, the state's first death from the prenatal form and fourth in its outbreak, with 1,141 cases since August; the state health department's Dec. 1 release matches",
+  "video_url": "",
+  "claim": "\"A Wisconsin newborn died from congenital measles, marking the state's first death from the prenatal form of the virus and its fourth overall fatality in an ongoing outbreak, state health officials announced Tuesday.\" Also: \"Wisconsin is facing the country's second-largest outbreak of 2026, reporting 1,141 cases since August as of Tuesday.\" — James Cirrone, Fox News Digital, Dec. 2, 2026",
+  "source_url": "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say",
+  "record_url": "https://www.dhs.wisconsin.gov/news/releases/120126.htm",
+  "record_title": "Wisconsin Department of Health Services, \"Wisconsin DHS Reports Fourth Death Connected to Ongoing Outbreak, Provides Update on Statewide Measles Response,\" news release, Dec. 1, 2026",
+  "verdict": "Matches record",
+  "why": "The Wisconsin Department of Health Services' Dec. 1 release reports the fourth death in the state's 2026 measles outbreak, an infant in Grant County, and calls it Wisconsin's first death reported to be due to congenital measles, passed from mother to infant during pregnancy. It also lists 1,141 cases since August, 26 hospitalizations and 99.2% of cases among unvaccinated people, matching Fox's figures. The release says vaccination is the best protection and that DHS sent clinicians an alert on preventing congenital measles; Fox's national and Pennsylvania counts come from other agencies and weren't checked here.",
+  "what_would_change": "A DHS update revising the cause of death, the death count or the case total, or CDC data showing Wisconsin's outbreak isn't the second-largest of 2026, would change the verdict.",
+  "outlet": "Fox News, Dec. 2, 2026",
+  "outlet_url": "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say",
+  "script": "Fox News reports that a Wisconsin newborn has died of congenital measles, the state's first death from the form of the virus passed on before birth, and the fourth death in Wisconsin's ongoing outbreak, with one thousand one hundred forty-one cases since August. We read the state health department's release from Tuesday. It reports the fourth death tied to the outbreak, an infant in Grant County, and says it's Wisconsin's first death reported to be due to congenital measles, an infection passed from mother to baby during pregnancy. It lists one thousand one hundred forty-one cases since August, twenty-six hospitalizations, and ninety-nine percent of cases among people who weren't vaccinated. The department says two doses of the M-M-R vaccine are about ninety-seven percent effective, and it has sent doctors an alert on preventing congenital measles. Fox's national numbers come from other agencies, and we didn't check those. Our verdict: matches the record.",
+  "sources": [
+   {
+    "title": "Fox News: Wisconsin newborn dies from congenital measles contracted in the womb, health officials say (James Cirrone), Dec. 2, 2026",
+    "url": "https://www.foxnews.com/health/wisconsin-newborn-dies-congenital-measles-contracted-womb-health-officials-say"
+   },
+   {
+    "title": "Wisconsin Department of Health Services: Wisconsin DHS Reports Fourth Death Connected to Ongoing Outbreak, Provides Update on Statewide Measles Response, Dec. 1, 2026",
+    "url": "https://www.dhs.wisconsin.gov/news/releases/120126.htm"
+   }
+  ],
+  "read": "Wisconsin DHS release (Dec. 1, 2026): \"The Wisconsin Department of Health Services (DHS) and Grant County Health Department today reported the fourth death associated with the ongoing measles outbreak in Wisconsin in 2026. The death is an infant resident of Grant County. It is Wisconsin's first death that is reported to be due to congenital measles, a measles infection passed from mother to infant during pregnancy. To protect the privacy of the family and individual, DHS will not release any additional information related to the death. DHS has issued a health alert message to clinicians in Wisconsin regarding prevention and management of congenital measles.\" \"As of December 1, 2026, DHS has now reported 1,141 measles cases and 26 hospitalizations across residents of 28 counties since August 2026.\" Summary: newly confirmed since Nov. 24: 223; total since August 2026: 1,141; total in 2026: 1,143; total reported deaths in 2026: 4; cases among unvaccinated: 1,134 (99.2%). \"Two doses of the measles, mumps, rubella (MMR) vaccine are approximately 97% effective at preventing measles.\" Fox (Dec. 2, 9:46 a.m. ET) also cites 1,707 Pennsylvania cases and nine deaths, and 6,039 federally confirmed cases and 12 deaths nationally; not checked.",
+  "corrections": []
+ },
+ {
+  "id": "20261203-midday-cnn",
+  "slot": "Midday Check",
+  "aired_at": "2026-12-03T11:30:00-06:00",
+  "headline": "CNN says more than half of Arizona's food stamp enrollees were dropped between July 2025 and April as the state carried out the GOP megabill, and that its payment error rate was 10.8%; USDA data match, showing enrollment fell 55% to about 401,000 before edging back up",
+  "video_url": "",
+  "claim": "\"More than half of enrollees were dropped from the SNAP program between July 2025 and April as the state implemented the bill's provisions — particularly one that penalizes states with high rates of payment mistakes.\" Also: \"Arizona, which had a payment error rate of 10.8% in fiscal year 2025, could be on the hook for up to $300 million annually once the provision takes effect next October.\" — Tami Luhby, CNN, Dec. 3, 2026",
+  "source_url": "https://www.cnn.com/2026/12/03/politics/food-stamps-big-beautiful-bill-arizona",
+  "record_url": "https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap",
+  "record_title": "U.S. Department of Agriculture, SNAP Data Tables, state-level monthly participation (FY 2025 and FY 2026 files, data as of Nov. 13, 2026); with USDA's Fiscal Year 2025 SNAP Quality Control Payment Error Rates",
+  "verdict": "Matches record",
+  "why": "USDA's state data show Arizona SNAP participation fell from 882,419 people in July 2025 to 400,641 in April 2026, a 55% drop, so \"more than half\" holds. USDA's FY 2025 quality-control table lists Arizona's payment error rate at 10.80% (8.63% overpayments, 2.16% underpayments), matching CNN. Federal figures, preliminary for recent months, show enrollment back up about 12% to 447,945 by August; CNN's October figures and its 19% rebound come from state data that weren't checked here, and neither was the $300 million estimate.",
+  "what_would_change": "Revised USDA data showing Arizona's drop from July 2025 to April 2026 was less than half, or a corrected FY 2025 error rate for Arizona, would change the verdict.",
+  "outlet": "CNN, Dec. 3, 2026",
+  "outlet_url": "https://www.cnn.com/2026/12/03/politics/food-stamps-big-beautiful-bill-arizona",
+  "script": "CNN reports that more than half of Arizona's food stamp enrollees were dropped between July of last year and April as the state carried out the Republican megabill, especially the provision that penalizes states with high payment error rates. CNN says Arizona's error rate was ten point eight percent. We checked the Agriculture Department's own numbers. Its state data show Arizona's SNAP rolls fell from about eight hundred eighty-two thousand people in July twenty twenty-five to about four hundred one thousand in April, a drop of fifty-five percent. USDA's quality-control report for fiscal twenty twenty-five lists Arizona's payment error rate at ten point eight percent. Federal data also show enrollment climbing back to about four hundred forty-eight thousand by August, still roughly half of where it was. CNN's October figures come from the state, and we didn't check those. Our verdict: matches the record.",
+  "sources": [
+   {
+    "title": "CNN: More than half of Arizona's food stamps recipients lost their benefits. Now the state is trying to get them back (Tami Luhby), Dec. 3, 2026",
+    "url": "https://www.cnn.com/2026/12/03/politics/food-stamps-big-beautiful-bill-arizona"
+   },
+   {
+    "title": "USDA: SNAP Data Tables (Supplemental Nutrition Assistance Program)",
+    "url": "https://www.fna.usda.gov/pd/supplemental-nutrition-assistance-program-snap"
+   },
+   {
+    "title": "USDA: SNAP state-level participation and benefits, FY 1989 to current (ZIP of monthly state files, FY25.xlsx and FY26.xlsx)",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/snap-zip-fy69tocurrent-11.zip"
+   },
+   {
+    "title": "USDA: SNAP Number of Persons Participating, data as of Nov. 13, 2026 (PDF)",
+    "url": "https://www.fna.usda.gov/sites/default/files/resource-files/snap-persons-11.pdf"
+   },
+   {
+    "title": "USDA: Fiscal Year 2025 SNAP Quality Control Payment Error Rates (PDF)",
+    "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/snap-qcfy25-per.pdf"
+   }
+  ],
+  "read": "USDA state-level files, Arizona, persons participating: Jul 2025 882,419; Aug 2025 875,273; Sep 2025 843,509; Oct 2025 762,291; Nov 2025 659,121; Dec 2025 598,852; Jan 2026 509,695; Feb 2026 448,976; Mar 2026 413,019; Apr 2026 400,641; May 2026 409,584; Jun 2026 421,147; Jul 2026 433,841; Aug 2026 447,945; Sep 2026 not yet reported. PopArticles calculation: July 2025 to April 2026, -481,778 (-54.6%); April to August 2026, +47,304 (+11.8%). USDA persons table (data as of Nov. 13, 2026): Arizona August 2026 vs August 2025, -48.8%; \"July and August 2026 data are preliminary and are subject to significant revision.\" USDA FY 2025 SNAP QC payment error rates: \"ARIZONA 8.63 2.16 10.80\" (overpayment, underpayment, total). CNN also says enrollment has grown 19% since April and that nearly 390,000 fewer Arizonans got benefits in October than when the bill was signed, citing state data, and that Arizona could owe up to $300 million a year; not checked.",
+  "corrections": []
+ },
+ {
   "id": "20261203-reframe-cnbc-russia-kyiv-embassy-strikes",
   "slot": "ReFrame",
   "lead": true,
