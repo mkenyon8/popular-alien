@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261202-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-02T23:00:00-06:00",
+    "headline": "The White House says U.S. Trade Representative Jamieson Greer pointed to 'Audi opening factories in the U.S. for the first time' while Volkswagen closes German plants; Audi has announced its first U.S. plant, but construction starts in 2027 and production in the early 2030s",
+    "video_url": "",
+    "claim": "\"We have Audi opening factories in the U.S. for the first time while Volkswagen — Audi's parent company — closes factories in Germany. We have Canadian companies moving packaging manufacturing to Texas.\" — U.S. Trade Representative Jamieson Greer, as posted by the White House's Rapid Response 47 account (@RapidResponse47) under the line \"@USTradeRep on tariffs bringing manufacturing back to America,\" Dec. 2, 2026",
+    "source_url": "https://x.com/RapidResponse47/status/2128243694062989641",
+    "record_url": "https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420",
+    "record_title": "AUDI AG media release, \"Audi to establish first U.S. production site in Georgia, investing $4 billion and creating 4,500 jobs,\" Oct. 25, 2026",
+    "verdict": "Missing context",
+    "why": "Audi's own release confirms that Georgia will be home to its first U.S. production site, a roughly $4 billion plant at the Middle Georgia Mega Site with about 4,500 jobs. But it isn't opening: construction is \"scheduled to begin in 2027, with production planned to start in the early 2030s.\" Audi links the move to growth in the U.S. market and to cutting its exposure to \"trade and currency risks,\" which fits a tariff argument without proving one. On Volkswagen, the company's newsroom says car production at its Dresden factory ended Dec. 16, 2025, and that production at Osnabrück ends in summer 2027 with no decision yet on the site's future, so \"closes factories\" is broadly accurate. We did not check the claim about Canadian packaging companies.",
+    "what_would_change": "An Audi announcement moving U.S. production start much earlier, or showing a U.S. plant already operating, would make the claim match the record. A Volkswagen decision keeping vehicle production at Osnabrück past 2027 would weaken the factory-closing half.",
+    "outlet": "X post by Rapid Response 47 (@RapidResponse47), quoting U.S. Trade Representative Jamieson Greer, Dec. 2, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2128243694062989641",
+    "script": "The White House's rapid response account quotes Trade Representative Jamieson Greer saying tariffs have Audi opening factories in the U.S. for the first time while its parent company, Volkswagen, closes factories in Germany. We checked Audi's own announcement from October. Audi does plan its first American plant, a four-billion-dollar site in Georgia with about forty-five hundred jobs. But nothing is opening yet. Construction is scheduled to start in twenty twenty-seven, and production isn't planned until the early twenty-thirties. Audi says the plant should reduce its exposure to trade and currency risks. As for Volkswagen, its newsroom confirms car production at its Dresden factory ended last December, and Osnabrück's last model ends in summer twenty twenty-seven. So the plant is real, but it's years away. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "X: Rapid Response 47 post quoting USTR Jamieson Greer on tariffs and manufacturing, Dec. 2, 2026",
+        "url": "https://x.com/RapidResponse47/status/2128243694062989641"
+      },
+      {
+        "title": "AUDI AG media release: Audi to establish first U.S. production site in Georgia, investing $4 billion and creating 4,500 jobs, Oct. 25, 2026",
+        "url": "https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420"
+      },
+      {
+        "title": "Volkswagen Newsroom: Dresden (Transparent Factory) site page",
+        "url": "https://www.volkswagen-newsroom.com/en/dresden-3730"
+      },
+      {
+        "title": "Volkswagen Newsroom: Osnabrück site page",
+        "url": "https://www.volkswagen-newsroom.com/en/osnabrueck-3736"
+      }
+    ],
+    "read": "Audi release (Oct. 25, 2026): \"Audi is taking a major step in its global growth strategy with plans to establish its first U.S. production site in Georgia. The company intends to invest around $4 billion and create approximately 4,500 jobs. Construction of the plant, designed for an annual production capacity of up to 200,000 vehicles, is scheduled to begin in 2027, with production planned to start in the early 2030s.\" ... \"A stronger presence in North America will help Audi build a more balanced and resilient global business, reduce exposure to trade and currency risks ...\" Volkswagen Newsroom, Dresden: \"After 24 years, car production at the Transparent Factory came to an end on 16 December 2025.\" Osnabrück: \"Currently, Volkswagen Osnabrück produces the T-Roc Cabriolet, whose production will end in summer 2027. For the period thereafter, Volkswagen is currently reviewing sustainable future perspectives. No concrete decisions regarding the future direction of the site have yet been made.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261202-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-02T23:00:00-06:00",
+    "headline": "Fox News says New Jersey Gov. Mikie Sherrill's administration is cutting the gas tax by one cent a gallon under an automatic formula because collections beat their target; the state Treasury's notice matches, putting the rate at 48.1 cents from Jan. 1 after a $20.2 million surplus",
+    "video_url": "",
+    "claim": "\"New Jersey Gov. Mikie Sherrill faced ridicule from Republican lawmakers and taxpayers after her administration announced it would reduce the state's gas tax by one cent per gallon, contrasting an estimated 15-cent savings per fill-up ...\" Also: \"A law enacted under former Democratic Gov. Phil Murphy later updated revenue targets through fiscal year 2029, with the one-cent drop in January 2027 triggered because revenue collections exceeded their goal.\" — Charles Creitz, Fox News Digital, Dec. 2, 2026",
+    "source_url": "https://www.foxnews.com/politics/blue-states-gas-tax-cut-draws-gop-jeers-saving-literal-pennies-pump",
+    "record_url": "https://www.nj.gov/treasury/news/2026/12012026.shtml",
+    "record_title": "New Jersey Department of the Treasury, press release, \"Treasury Announces Gas Tax Rate Will Decrease by 1.0 Cent Effective January 1,\" Dec. 1, 2026",
+    "verdict": "Matches record",
+    "why": "Treasury's Dec. 1 notice says the state's gas tax will fall 1.0 cent per gallon on Jan. 1, 2027, from 49.1 to 48.1 cents for gasoline and from 56.1 to 55.1 cents for diesel. The cut comes from the formula in the 2024 law (Chapter 7) because fiscal 2026 highway fuel collections ended $20.2 million above the cap. That matches Fox's account, including its point that the cut is automatic rather than a policy choice. A penny a gallon works out to about 15 cents on a 15-gallon fill-up. Fox doesn't say that the rate went up 4.2 cents in fiscal 2026, so even after the cut, drivers will pay 3.2 cents more than before that increase.",
+    "what_would_change": "A revised Treasury notice changing the Jan. 1 rate, or legislation that overrides the Chapter 7 formula before then, would change the verdict.",
+    "outlet": "Fox News, Dec. 2, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/blue-states-gas-tax-cut-draws-gop-jeers-saving-literal-pennies-pump",
+    "script": "Fox News reports that New Jersey Governor Mikie Sherrill is being mocked for cutting the state gas tax by just one cent a gallon, a cut Fox says was triggered by a formula because collections beat their target. We read the New Jersey Treasury's notice. It matches. On January first the gas tax drops from forty-nine point one to forty-eight point one cents a gallon, and diesel drops a penny too. The cut isn't a new policy decision. It's required by a twenty twenty-four law, because fuel tax collections last fiscal year came in twenty point two million dollars above the state's cap. A penny a gallon is about fifteen cents on a fifteen-gallon tank. One thing Fox leaves out: the same tax went up four point two cents last year, so drivers still pay more than they did before. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: 'Celebrate pennies': Sherrill skewered for 1-cent gas tax cut while spending millions on illegal immigrants (Charles Creitz), Dec. 2, 2026",
+        "url": "https://www.foxnews.com/politics/blue-states-gas-tax-cut-draws-gop-jeers-saving-literal-pennies-pump"
+      },
+      {
+        "title": "New Jersey Department of the Treasury: Treasury Announces Gas Tax Rate Will Decrease by 1.0 Cent Effective January 1, Dec. 1, 2026",
+        "url": "https://www.nj.gov/treasury/news/2026/12012026.shtml"
+      }
+    ],
+    "read": "NJ Treasury (Dec. 1, 2026): \"New Jersey's gas tax rate will decrease by 1.0 cent per gallon beginning January 1, 2027. This decrease is the result of the 2024 law (Chapter 7) which gradually raises the State's Highway Fuel Cap from Fiscal Year 2025 through Fiscal Year 2029. The FY 2027 Highway Fuel Cap is set by statute at exactly $2.199 billion ... FY 2026 actual Highway Fuel collections finished with a surplus of $20.2 million above the Cap. As a result of this year-end surplus, the FY 2027 Highway Fuel Cap is reduced to $2.179 billion.\" ... \"the total tax rates that motorists will pay for gasoline and diesel fuel will be 48.1 cents and 55.1 cents, respectively.\" Treasurer Aaron Binder: \"Last year's 4.2 cent rate increase was necessary to make up for a prior-year shortfall ...\" Rate history (gasoline): FY2026 $0.491 (+$0.042); FY2027 $0.481 (-$0.010); FY2017 change +$0.226.",
+    "corrections": []
+  },
+  {
+    "id": "20261202-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-02T23:00:00-06:00",
+    "headline": "CNN says more than 700,000 Ford Escape and Bronco Sport SUVs face a carbon monoxide risk after two deaths; Ford's recall filing confirms 704,152 vehicles and two deaths in a 2021 Bronco Sport, but dates the deaths to Jan. 19, 2026, not February",
+    "video_url": "",
+    "claim": "\"More than 700,000 Ford Escape and Bronco Sport SUVs are at risk of exhaust fumes getting into their car cabins, potentially leading to carbon monoxide poisoning, Ford said Wednesday, following two deaths that prompted the warning.\" Also: \"The two deaths occurred in a single incident in a Bronco Sport in February 2026, according to the company's NHTSA filing.\" — Chris Isidore, CNN Business, Dec. 2, 2026",
+    "source_url": "https://www.cnn.com/2026/12/02/business/ford-suvs-carbon-monoxide-risk",
+    "record_url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V782-9154.pdf",
+    "record_title": "Ford Motor Company, Part 573 Safety Recall Report 26V782 (Ford recall 26S84), submitted to NHTSA Nov. 24, 2026",
+    "verdict": "Missing context",
+    "why": "Ford's recall filing covers 704,152 vehicles with 1.5-liter engines: 270,179 Escapes from model years 2020-2022 and 433,973 Bronco Sports from 2021-2024. It also confirms that a 2023 internal review, which looked at 169 warranty claims, was closed after Ford found no unreasonable safety risk. But the filing says the two people died on Jan. 19, 2026, not in February, and that Ford reopened its review only after its lawyers got written notice of the deaths on July 17. CNN says Ford will recall the SUVs once it has a fix, but the recall was filed Nov. 24. Interim owner letters go out Dec. 11 to 15, and the repair isn't expected until August 2027.",
+    "what_would_change": "An amended Ford filing or NHTSA record dating the deaths to February, or a CNN correction, would move the verdict toward matching the record. A revised vehicle count in the recall would also change the details.",
+    "outlet": "CNN Business, Dec. 2, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/02/business/ford-suvs-carbon-monoxide-risk",
+    "script": "CNN reports that more than seven hundred thousand Ford Escape and Bronco Sport SUVs can leak carbon monoxide into the cabin, after two deaths. We read Ford's recall report to federal safety regulators. The count is right: seven hundred four thousand one hundred fifty-two vehicles, all with one-point-five-liter engines, from model years twenty twenty through twenty twenty-four. A cracked catalytic converter can let exhaust in, mostly while the vehicle idles. The filing also confirms that Ford closed an earlier review in twenty twenty-three. But it dates the two deaths, in a parked twenty twenty-one Bronco Sport, to January nineteenth, not February. And the recall isn't waiting on a fix. It was filed in November, owner warning letters go out next week, and the repair is expected in August twenty twenty-seven. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "CNN Business: Ford alerts 700,000 SUV owners of carbon monoxide poisoning risk after 2 deaths (Chris Isidore), Dec. 2, 2026",
+        "url": "https://www.cnn.com/2026/12/02/business/ford-suvs-carbon-monoxide-risk"
+      },
+      {
+        "title": "NHTSA: Ford Part 573 Safety Recall Report 26V782, submitted Nov. 24, 2026 (PDF)",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V782-9154.pdf"
+      },
+      {
+        "title": "NHTSA recalls API: campaign 26V782000 record (summary, 704,152 units, remedy schedule)",
+        "url": "https://api.nhtsa.gov/safetyIssues/byNhtsaId?filter=recalls&nhtsaId=26V782"
+      }
+    ],
+    "read": "Part 573 report 26V782: \"Total number of potentially involved: 704,152\"; 2020-2022 Ford Escape, 270,179; 2021-2024 Ford Bronco Sport, 433,973; \"Affected vehicles are equipped with 1.5L engines.\" Chronology: \"On January 10, 2023, Ford's Critical Concern Review Group (CCRG) first reviewed a concern ... Ford identified two potentially responsive Vehicle Owner Questionnaires, one potentially responsive field report, and 169 potentially responsive warranty claims ... the investigation was closed on February 28, 2023. On July 17, 2026, Ford's legal team received written notice of two fatalities that occurred in a 2021 MY Bronco Sport on January 19, 2026. According to the police report, two occupants were found deceased in the parked vehicle.\" ... \"The updated warranty and field-data assessment identified 6,959 warranty and field reports associated with inlet cone cracks ...\" \"On November 17, 2026, Ford's Field Review Committee reviewed the concern and approved a safety recall.\" Schedule: dealer notification Dec. 2, 2026; interim owner letters Dec. 11-15, 2026; remedy owner letters Aug. 1, 2027. NHTSA record: \"The remedy is currently under development.\"",
+    "corrections": []
+  },
+  {
     "id": "20261202-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-02T17:30:00-06:00",
