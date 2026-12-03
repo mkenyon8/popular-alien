@@ -1,5 +1,108 @@
 [
  {
+  "id": "20261203-evening",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-03T17:30:00-06:00",
+  "headline": "Sen. Bernie Sanders says the UAE 'armed the militia that committed genocide' in Sudan and that Trump and Putin want to install Lana Nusseibeh, 'the person who helped cover it up,' as UN secretary-general; the U.S. genocide finding and a UN panel's 'credible' arms findings back his core points, but U.S. and Russian support rests on reporting about anonymous straw polls, and 'cover it up' is his characterization",
+  "video_url": "",
+  "claim": "\"In Sudan, the UAE, an oligarchic-dictatorship, armed the militia that committed genocide slaughtering tens of thousands of people. Now, Trump and Putin, two oligarchs, want to install the person who helped cover it up to lead the UN. UNACCEPTABLE. We must say no to Lana Nusseibeh for UN Secretary-General.\" — Sen. Bernie Sanders (@SenSanders), X post, Dec. 3, 2026 (about 205,000 views and 2,000 likes by evening)",
+  "source_url": "https://x.com/SenSanders/status/2128592690111721738",
+  "record_url": "https://2021-2025.state.gov/genocide-determination-in-sudan-and-imposing-accountability-measures/",
+  "record_title": "U.S. Secretary of State Antony J. Blinken, \"Genocide Determination in Sudan and Imposing Accountability Measures,\" Jan. 7, 2025; with the final report of the UN Panel of Experts on the Sudan (S/2024/65), Jan. 15, 2024",
+  "verdict": "Missing context",
+  "why": "The State Department concluded in January 2025 that members of the RSF and allied militias committed genocide in Sudan, in a war it said had left \"tens of thousands dead,\" and a UN Panel of Experts called allegations that weapons flown in on UAE cargo planes reached the RSF through Chad \"credible,\" though the UAE denied any involvement and said the flights carried aid. The Guardian and Middle East Eye report that the U.S. and Russia back Nusseibeh, but Security Council straw polls are anonymous and we found no public U.S. or Russian statement endorsing her. \"Helped cover it up\" is Sanders' characterization: The Guardian reports that as the UAE's UN ambassador she repeatedly denied the RSF-arming charge and publicly disputed UN investigators' findings, but no document we found shows a cover-up.",
+  "what_would_change": "An official U.S. or Russian statement endorsing Nusseibeh would firm up the second line. A UN panel or court finding that the UAE did not supply the RSF, or a revised U.S. genocide determination, would move the verdict toward Contradicted, while documents showing Nusseibeh concealed evidence would support \"cover it up.\"",
+  "outlet": "X post by Sen. Bernie Sanders (@SenSanders), Dec. 3, 2026",
+  "outlet_url": "https://x.com/SenSanders/status/2128592690111721738",
+  "script": "Senator Bernie Sanders posted this afternoon that the United Arab Emirates armed the militia that committed genocide in Sudan, and that President Trump and Vladimir Putin want to install the person who helped cover it up, Emirati diplomat Lana Nusseibeh, as the next U-N secretary-general. We checked the record. In January twenty twenty-five, the State Department concluded that members of Sudan's Rapid Support Forces and allied militias committed genocide, in a war it said had left tens of thousands dead. A U-N panel of experts called allegations that weapons flown in on Emirati cargo planes reached the R-S-F through Chad credible. The U-A-E denied any involvement and said the flights carried aid. Reporting from The Guardian and Middle East Eye says the U-S and Russia back Nusseibeh, but Security Council straw polls are anonymous, and we found no public endorsement from either government. As for a cover-up, The Guardian reports that as the U-A-E's U-N ambassador she denied the charge and disputed U-N investigators' findings. That's on the record, but we found no document showing a cover-up. Our verdict: missing context.",
+  "sources": [
+   {
+    "title": "Sen. Bernie Sanders (@SenSanders) on X, Dec. 3, 2026",
+    "url": "https://x.com/SenSanders/status/2128592690111721738"
+   },
+   {
+    "title": "U.S. Department of State: Genocide Determination in Sudan and Imposing Accountability Measures (Antony J. Blinken), Jan. 7, 2025",
+    "url": "https://2021-2025.state.gov/genocide-determination-in-sudan-and-imposing-accountability-measures/"
+   },
+   {
+    "title": "UN Security Council: Final report of the Panel of Experts on the Sudan (S/2024/65), Jan. 15, 2024",
+    "url": "https://digitallibrary.un.org/nanna/record/4039195/files/S_2024_65-EN.pdf"
+   },
+   {
+    "title": "The Guardian: 'I'm no longer a UAE official': UN hopeful Lana Nusseibeh tries to shake off Sudan record (Patrick Wintour), Nov. 26, 2026",
+    "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general"
+   },
+   {
+    "title": "Middle East Eye: UK, France and China vote against UAE's Lana Nusseibeh at UN, Nov. 21, 2026",
+    "url": "https://www.middleeasteye.net/news/uk-france-and-china-vote-against-uaes-lana-nusseibeh-un"
+   }
+  ],
+  "read": "State Department (Jan. 7, 2025): the war \"has resulted in the world's largest humanitarian catastrophe, leaving 638,000 Sudanese experiencing the worst famine in Sudan's recent history, over 30 million people in need of humanitarian assistance, and tens of thousands dead.\" \"Based on this information, I have now concluded that members of the RSF and allied militias have committed genocide in Sudan.\" It also sanctioned \"seven RSF-owned companies located in the United Arab Emirates and one individual for their roles in procuring weapons for the RSF.\" UN Panel of Experts (S/2024/65, para. 42): \"According to information gathered by the Panel from sources in Chad and Darfur, the allegations were credible ... weapons and ammunition shipments were unloaded from cargo planes arriving at Am Djarass airport.\" The UAE's Dec. 21, 2023 response \"denied any involvement in the shipment of arms and ammunition from the United Arab Emirates to RSF through Chad\" and said the flights \"transported humanitarian assistance.\" The Guardian (Nov. 26, 2026): Nusseibeh \"has the backing of the US and Russia\"; the RSF charge was \"repeatedly denied by Nusseibeh, who has publicly disputed the findings of UN investigators.\" Middle East Eye (Nov. 21, 2026), citing diplomatic sources: \"The US, Russia and Israel ... all back Nusseibeh\"; straw-poll votes \"are cast anonymously.\"",
+  "corrections": []
+ },
+ {
+  "id": "20261203-evening-fox",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-03T17:30:00-06:00",
+  "headline": "Fox News says a DHS watchdog found ICE 'weakened officer readiness' by giving more than 2,200 new deportation officers up to 45% less in-person training during its hiring surge of 7,405 officers; the inspector general's Dec. 2 report matches",
+  "video_url": "",
+  "claim": "\"A watchdog says U.S. Immigration and Customs Enforcement 'weakened officer readiness' for thousands of recruits in its deportation wing by significantly cutting back on training before sending officers into the field.\" Also: between Aug. 2025 and July 2026, more than 2,200 ERO officers \"received up to 45 percent less in-person basic training,\" and ICE onboarded \"7,405 new deportation officers.\" — Greg Norman-Diamond, Fox News, Dec. 3, 2026",
+  "source_url": "https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog",
+  "record_url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf",
+  "record_title": "DHS Office of Inspector General, \"ICE Hiring and Training: Curriculum Cuts and Virtual Training Weakened Officer Readiness,\" OIG-27-04, Dec. 2, 2026",
+  "verdict": "Matches record",
+  "why": "The DHS inspector general's Dec. 2 report says more than 2,200 deportation officers got up to 45% less in-person basic training between August 2025 and July 2026, with the course cut from 72 to 42 days and from 543 to 297.5 in-person hours, and it concludes the cuts \"weakened officer readiness.\" It also reports 7,405 new deportation officers hired from July 2025 to June 2026 (5,875 of them graduated by June 2026), one recruit passing only after 32 exam attempts, and an internal review finding 84% of field offices didn't properly run on-the-job training, all as Fox reported. The report says ICE agreed with all four recommendations and that DHS Secretary Markwayne Mullin restored pre-surge in-person training standards in June 2026.",
+  "what_would_change": "A revised or withdrawn inspector general's report, or ICE training records showing the cuts were smaller or reached fewer officers than the watchdog found, would change the verdict. ICE's Thursday statement quoted by Fox wasn't checked against a record.",
+  "outlet": "Fox News, Dec. 3, 2026",
+  "outlet_url": "https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog",
+  "script": "Fox News reports that a Homeland Security watchdog found ICE weakened officer readiness by sharply cutting training for thousands of new deportation officers during its hiring surge. We read the inspector general's report, released Wednesday. It says more than two thousand two hundred deportation officers hired between August twenty twenty-five and July twenty twenty-six got up to forty-five percent less in-person basic training. The course was cut from seventy-two days to forty-two, and from five hundred forty-three in-person hours to under three hundred. The report says ICE hired seven thousand four hundred five new deportation officers in a year, that one recruit passed a virtual course exam only on the thirty-second try, and that eighty-four percent of field offices didn't properly run on-the-job training. It concludes the cuts weakened officer readiness. ICE agreed with all four recommendations, and the department restored the old training standards in June. Our verdict: matches the record.",
+  "sources": [
+   {
+    "title": "Fox News: ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog (Greg Norman-Diamond), Dec. 3, 2026",
+    "url": "https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog"
+   },
+   {
+    "title": "DHS Office of Inspector General: ICE Hiring and Training: Curriculum Cuts and Virtual Training Weakened Officer Readiness (OIG-27-04), Dec. 2, 2026",
+    "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf"
+   }
+  ],
+  "read": "DHS OIG, OIG-27-04 (Dec. 2, 2026): \"Between August 2025 and July 2026, more than 2,200 U.S. Immigration and Customs Enforcement (ICE) Enforcement and Removal Operations (ERO) deportation officers received up to 45 percent less in-person basic training before deploying to the field as compared to pre-August 2025 requirements.\" \"ERO compressed training by 30 days (from 72 to 42) and reduced the in-person training hours by 45 percent (from 543 to 297.5 hours).\" \"Recruits were allowed to retake exams indefinitely, with one passing only after 32 attempts.\" \"An internal review found that 84 percent of field offices did not properly execute the program.\" \"ICE began an aggressive hiring surge, onboarding 7,405 new deportation officers from July 2025 to June 2026 ... As of June 2026, 5,875 of the 7,405 new hires (79 percent) graduated from basic training.\" \"In June 2026, DHS Secretary Mullin announced a return to pre-surge (pre-August 2025) in-person training standards for new deportation officers.\" \"ICE concurred with the four recommendations.\"",
+  "corrections": []
+ },
+ {
+  "id": "20261203-evening-cnn",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-03T17:30:00-06:00",
+  "headline": "CNN says the CFTC is proposing sportsbook-style protections for prediction markets, including federal marketing limits, curbs on incentive programs and liability for influencer ads; the commission's Dec. 3 proposed rule matches, though it is still a proposal open to 60 days of comment",
+  "video_url": "",
+  "claim": "\"The new regulations include the first-ever federal marketing restrictions for prediction companies, and would also rein in some of the incentive programs they use to encourage traders to spend more money.\" Also: \"Under the new rules, companies would also be held responsible for any misleading or deceptive content put out by brand ambassadors or online influencers. The promoters could also personally face fines from the CFTC.\" — Marshall Cohen, CNN, Dec. 3, 2026",
+  "source_url": "https://www.cnn.com/2026/12/03/business/cftc-consumer-protections-for-prediction-markets",
+  "record_url": "https://www.cftc.gov/media/15106/NPRM_CustomerProtectionIdentification120326/download",
+  "record_title": "Commodity Futures Trading Commission, \"Regulation Customer Protection & Identification,\" notice of proposed rulemaking (RIN 3038-AF84), as approved by the commission Dec. 3, 2026; with CFTC press release 9333-26",
+  "verdict": "Matches record",
+  "why": "The CFTC's proposed rule would set marketing standards for exchanges and clearinghouses, which it notes aren't NFA members and so aren't covered by the NFA's advertising rules, barring high-pressure pitches and claims that derivatives trading \"is appropriate for all persons,\" and it would add new standards and review for incentive programs, with retail-focused ones its \"greatest concern.\" It would treat third-party marketers' work as the platform's own, making the exchange liable for their violations, and require those marketers to consent to CFTC enforcement, which backs CNN's points on influencers and personal fines. CNN's description came from unnamed sources; the published text is a proposal, not a final rule, and it treats hypothetical results as potentially misleading without adequate risk warnings rather than banning them outright.",
+  "what_would_change": "Changes to the marketing, incentive-program or third-party-marketer provisions in the final rule, or a Federal Register version that differs from the text the commission approved, would change the verdict. The past Kalshi and Polymarket ad practices CNN describes weren't checked here.",
+  "outlet": "CNN, Dec. 3, 2026",
+  "outlet_url": "https://www.cnn.com/2026/12/03/business/cftc-consumer-protections-for-prediction-markets",
+  "script": "CNN reports that the Commodity Futures Trading Commission is proposing sportsbook-style consumer protections for prediction markets like Kalshi and Polymarket, including federal marketing limits, curbs on incentive programs, and liability for influencer ads. We read the proposed rule the commission approved Thursday. It would set marketing standards for the exchanges and clearinghouses that run these markets, which aren't covered by the industry's existing advertising rules, and would bar high-pressure pitches and claims that trading is appropriate for everyone. It adds new standards and review for incentive programs, especially ones aimed at retail traders. And it would treat the work of outside marketers, including influencers, as the platform's own, while requiring those marketers to accept the commission's enforcement power. CNN's account came from unnamed sources, and this is still a proposal, open for sixty days of public comment. Our verdict: matches the record.",
+  "sources": [
+   {
+    "title": "CNN: Federal regulator proposes sportsbook-style consumer protections for prediction markets (Marshall Cohen), Dec. 3, 2026",
+    "url": "https://www.cnn.com/2026/12/03/business/cftc-consumer-protections-for-prediction-markets"
+   },
+   {
+    "title": "CFTC: Regulation Customer Protection & Identification, notice of proposed rulemaking (RIN 3038-AF84), Dec. 3, 2026",
+    "url": "https://www.cftc.gov/media/15106/NPRM_CustomerProtectionIdentification120326/download"
+   },
+   {
+    "title": "CFTC press release 9333-26: CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants, Dec. 3, 2026",
+    "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+   }
+  ],
+  "read": "CFTC proposed rule (approved Dec. 3, 2026, subject to pre-publication technical corrections): proposes \"marketing regulations for designated contract markets and derivatives clearing organizations, as well as standards for incentive programs.\" \"Given that DCMs and DCOs are not NFA members, they are not subj[ect]\" to NFA's promotional rules. Proposed § 38.402(b) and § 39.21(d)(2) would prohibit marketing that \"employs or is part of a high-pressure approach,\" \"states that trading derivatives is appropriate for all persons,\" or \"is likely to deceive the public.\" Third-party marketers: the proposal \"would also deem the marketing activity of a third-party marketer to be marketing activity of the DCM or DCO itself, such that the DCM or DCO could be held liable,\" and any agreement \"would have to require the third-party marketer to consent to the jurisdiction of the Commission to investigate and take enforcement action against the marketer.\" \"Marketing materials offering testimonials or hypothetical results may also be misleading ... if they do not give an adequate warning of the risk of loss.\" On incentives: \"the Commission's greatest concern regards incentive programs directed at retail\" participants. Press release 9333-26: comments \"must be received in writing within 60 days\" of Federal Register publication; Chairman Michael S. Selig: rules should \"adequately protect such participants and the markets without imposing unnecessary or excessive compliance costs on registrants.\"",
+  "corrections": []
+ },
+ {
   "id": "20261203-midday",
   "slot": "Midday Check",
   "aired_at": "2026-12-03T11:30:00-06:00",
