@@ -1,5 +1,40 @@
 [
 {
+  "id": "20261204-reframe-bbc-huang-senate-chips-smuggled",
+  "slot": "ReFrame",
+  "lead": true,
+  "aired_at": "2026-12-04T09:44:16-06:00",
+  "label": "Story of the Day",
+  "claim": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+  "outlet": "BBC News",
+  "outlet_url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+  "source_url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+  "record_url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo",
+  "record_title": "BBC News, “Jensen Huang says AI chips were smuggled into China in bruising Senate hearing,” Dec. 3, 2026",
+  "read": "BBC News reports that Nvidia CEO Jensen Huang, in a Senate Banking Committee hearing, admitted AI chips were smuggled into China and denied that Megaspeed diverted them. AP, Reuters, and Huang's written Senate testimony back it up. Huang admits his chips reach China but says Nvidia found no evidence against the one customer it had already cut off. The White House's all-clear rests on an investigation nobody says took place. Huang gets a D+: argument from ignorance. He says \"we found no evidence\" that Megaspeed sent chips to China, even though, by his own account, Megaspeed kept Nvidia from inspecting some boxes, and Nvidia then put Megaspeed on its no-ship list. The admission that chips are being smuggled is real. The White House (Trump; Vance, as Huang described him) gets a C-: also argument from ignorance. Huang says Vance told him to tell the board the Justice Department felt there was no evidence of wrongdoing. An investigation that hasn't happened can't clear anyone. \"I want the total truth to come out\" is a fair thing to say. BBC News earns an A-: it is accurate, fair, and quotes Huang's own words, but it gives a lot of room to Sen. Kennedy's jab and doesn't point out that the Vance assurance comes only from Huang. Graded C across 3 arguments (Nvidia CEO Jensen Huang D+; the White House C-; BBC News A-). Scorecard: 33% valid, 33% cogent, 33% supported, 60% fallacy-free.",
+  "grade": "C",
+  "scores": {
+    "valid": 33,
+    "cogent": 33,
+    "supported": 33,
+    "fallacy_free": 60
+  },
+  "why": "Huang admits his chips reach China but says Nvidia found no evidence against the one customer it had already cut off. The White House's all-clear rests on an investigation nobody says took place. Key question: If Nvidia found no evidence against Megaspeed, why did it put Megaspeed on the no-ship list?",
+  "sources": [
+    {
+      "title": "BBC News, “Jensen Huang says AI chips were smuggled into China in bruising Senate hearing,” Dec. 3, 2026",
+      "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo"
+    },
+    {
+      "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+      "url": "https://show.popularalien.com/talk/sotd-20261204-huang-senate-chips-smuggled-full.mp4"
+    }
+  ],
+  "video_url": "https://show.popularalien.com/talk/sotd-20261204-huang-senate-chips-smuggled-full.mp4",
+  "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... BBC News reports: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.\nLet's grade the headline.\nHere's the question worth asking. If Nvidia found no evidence against Megaspeed, why did it put Megaspeed on the no-ship list?\nDon't just read the news. ReFrame it.",
+  "corrections": []
+},
+{
   "id": "20261204-morning",
   "slot": "Morning Check",
   "aired_at": "2026-12-04T06:30:00-06:00",
