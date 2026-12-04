@@ -1,5 +1,108 @@
 [
 {
+  "id": "20261204-evening",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-04T17:30:00-06:00",
+  "headline": "Vice President JD Vance's office says 82% of manufacturers are optimistic about their companies' prospects, up from 79% and the highest share in four years; the National Association of Manufacturers' fourth-quarter survey matches, and also shows raw-material costs and tariffs still topping their worries",
+  "video_url": "",
+  "claim": "\"The latest outlook survey from the National Association of Manufacturers showed that 82% of manufacturers reported being optimistic about their companies' prospects in the fourth quarter. That is up from 79% in the previous quarter and the highest share in four years.\" — Office of Vice President JD Vance (@VP), X post, Dec. 4, 2026",
+  "source_url": "https://x.com/VP/status/2128968032236216492",
+  "record_url": "https://nam.org/wp-content/uploads/2026/12/Q4-2026-OutlooK-Survey-Writeup_Dec4.pdf",
+  "record_title": "National Association of Manufacturers, \"NAM Manufacturers' Outlook Survey, Fourth Quarter 2026,\" Dec. 4, 2026",
+  "verdict": "Matches record",
+  "why": "NAM's Q4 2026 write-up says 82.3% of the 204 manufacturers surveyed Nov. 3–19 felt somewhat or very positive about their company's outlook, up 3.4 points from 78.9% in Q3 and the highest level since Q2 2022, so the 82%, the 79% and 'highest in four years' all hold up. The post's wording is copied word for word from an Axios report on the survey, which it puts in quotation marks without naming. The same survey shows the pressures behind that optimism: 76.6% named rising raw-material costs as a top challenge, 65.7% named trade uncertainty, and 71.4% said they've been hit by the added tariffs on USMCA-compliant goods from Canada and Mexico, with more than 94% of those calling the impact negative.",
+  "what_would_change": "A corrected or revised NAM release putting Q4 or Q3 sentiment at a different level, or showing a quarter since Q2 2022 at or above 82.3%, would move the verdict. Evidence that the post was describing a different survey than NAM's Q4 2026 Outlook Survey would too.",
+  "outlet": "X post by the Office of Vice President JD Vance (@VP), Dec. 4, 2026",
+  "outlet_url": "https://x.com/VP/status/2128968032236216492",
+  "script": "Vice President JD Vance's office posted that eighty-two percent of manufacturers are optimistic about their companies' prospects, up from seventy-nine percent last quarter and the highest share in four years. We checked the National Association of Manufacturers' fourth-quarter survey, released today. It found eighty-two point three percent of the two hundred four manufacturers surveyed in November were positive about their outlook, up from seventy-eight point nine percent in the third quarter and the highest since the spring of twenty twenty-two. The post's wording comes straight from an Axios story on the survey. The same survey also shows rising raw-material costs, health care costs and trade uncertainty topping manufacturers' worries, and most say the added tariffs on Canadian and Mexican goods have hurt them. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "X: Office of Vice President JD Vance (@VP), post of Dec. 4, 2026",
+      "url": "https://x.com/VP/status/2128968032236216492"
+    },
+    {
+      "title": "National Association of Manufacturers: Manufacturers' Outlook Survey, Fourth Quarter 2026 (PDF), Dec. 4, 2026",
+      "url": "https://nam.org/wp-content/uploads/2026/12/Q4-2026-OutlooK-Survey-Writeup_Dec4.pdf"
+    },
+    {
+      "title": "National Association of Manufacturers: Manufacturers' Outlook Survey page",
+      "url": "https://nam.org/manufacturers-outlook-survey/"
+    },
+    {
+      "title": "Axios: Exclusive: Manufacturers' optimism hits four-year high, Dec. 4, 2026",
+      "url": "https://www.axios.com/2026/12/04/manufacturing-confidence-recovery-economy"
+    }
+  ],
+  "read": "NAM Q4 2026 Outlook Survey: \"Number of Responses: 204 ... In the Field: Nov. 3–19, 2026.\" \"In Q4, 82.3% of respondents felt either somewhat or very positive about their company’s outlook, up 3.4 percentage points from Q3 2026 (Figures 1 and 2) and the highest level since Q2 2022. Sentiment was above the historical average of 74.4%, and the average sentiment over the past four quarters is 77.7%.\" (Q3: 78.9%.) \"In Q4, 76.6% of manufacturers cited increased raw material costs as their top business challenge ... The second- and third-highest concerns raised by respondents were rising healthcare and insurance costs (69.7%) and trade uncertainties (65.7%).\" \"Nearly three-fourths (71.4%) of manufacturers said they have been affected directly or indirectly by additional tariffs on goods imported from Canada and Mexico that are United States–Mexico–Canada Agreement-compliant, and more than 94% reported a negative impact from these tariffs.\" Axios, Dec. 4: \"The latest outlook survey from the National Association of Manufacturers showed that 82% of manufacturers reported being optimistic about their companies' prospects in the fourth quarter. That is up from 79% in the previous quarter and the highest share in four years.\"",
+  "corrections": []
+},
+{
+  "id": "20261204-evening-fox",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-04T17:30:00-06:00",
+  "headline": "Fox News says former national security adviser John Bolton was sentenced Friday to six months in prison after pleading guilty to unlawfully retaining classified information, with a $2.25 million fine; the Justice Department's release matches",
+  "video_url": "",
+  "claim": "\"John Bolton, who served as national security advisor during President Donald Trump's first term, was sentenced Friday to six months in prison after pleading guilty to unlawfully retaining classified information, including intelligence on an adversary's plans to attack U.S. forces abroad.\" Also: \"The plea agreement requires Bolton to pay $2.25 million in fines.\" — James Cirrone, Fox News, Dec. 4, 2026",
+  "source_url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+  "record_url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+  "record_title": "U.S. Department of Justice, Office of Public Affairs, \"Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act,\" Dec. 4, 2026",
+  "verdict": "Matches record",
+  "why": "The Justice Department's release says Bolton, 78, was sentenced Dec. 4 to six months in prison and a $2.25 million fine for the transmission and retention of national defense information, matching Fox's sentence and fine. It also backs Fox's description of the case: diary entries with information classified up to Top Secret/SCI, including adversaries' military operation plans, sent to two unauthorized family members over personal email and a messaging app, copies kept at his Bethesda home, and an Iran-linked hack of his personal email that he reported without saying the account held national defense information. Fox's other details, including the Feb. 8, 2027 report date, the pension forfeiture and the 100 hours of community service, come from the courtroom and plea terms and aren't in the release; CBS News separately reports the same report date, fine and community service.",
+  "what_would_change": "The written judgment on the Maryland federal court docket showing a different prison term, fine or count of conviction would move the verdict. The redacted sentencing filings the judge ordered released within seven days could add or change details about what Bolton retained.",
+  "outlet": "Fox News, Dec. 4, 2026",
+  "outlet_url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+  "script": "Fox News reports that John Bolton, President Trump's former national security adviser, was sentenced Friday to six months in prison after pleading guilty to unlawfully keeping classified information, and that his plea deal carries a two-point-two-five-million-dollar fine. We checked the Justice Department's release. It says Bolton was sentenced today to six months in prison and a two-point-two-five-million-dollar fine for transmitting and retaining national defense information. It says he put Top Secret material into personal diary entries, sent them to two family members over personal email and a messaging app, kept copies at his Maryland home, and never told agents that the email account Iranian-linked hackers broke into held classified information. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "Fox News: John Bolton sentenced to six months in classified documents case, Dec. 4, 2026",
+      "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking"
+    },
+    {
+      "title": "U.S. Department of Justice: Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act, Dec. 4, 2026",
+      "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act"
+    },
+    {
+      "title": "CBS News: John Bolton sentenced to 6 months in prison for retaining classified info for a book, Dec. 4, 2026",
+      "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    }
+  ],
+  "read": "DOJ release, Dec. 4, 2026: \"John Robert Bolton II, 78, of Maryland, was sentenced today to six months in prison and to pay a $2.25 million fine for the transmission and retention of national defense information. Bolton served as National Security Advisor between April 2018 and September 2019.\" \"These diaries contained information classified up to the Top Secret level, as well as Sensitive Compartmented Information. This included foreign adversaries’ military operation plans, covert U.S. government actions in foreign countries, and intelligence about adversary foreign leaders obtained from clandestine human sources and intercepted communications.\" \"Bolton sent these documents to two family members who were not authorized ... via non-governmental email accounts and a non-governmental messaging application ... Bolton also retained copies of these documents at his Bethesda home.\" \"After Bolton left office in September 2019, a cyber actor believed to be associated with the Islamic Republic of Iran hacked Bolton’s personal email account. He reported the hack to law enforcement but did not tell the agents, or anyone else in the U.S. government, that the account contained national defense information.\"",
+  "corrections": []
+},
+{
+  "id": "20261204-evening-cnn",
+  "slot": "Evening Check",
+  "aired_at": "2026-12-04T17:30:00-06:00",
+  "headline": "CNN says Trump's super PAC MAGA Inc. spent $471 million on the midterms and was down to $3.5 million in cash by Nov. 23, after $5 million from Marc Andreessen and Ben Horowitz late in the race; the PAC's own FEC filing matches",
+  "video_url": "",
+  "claim": "\"President Donald Trump’s main political group spent $471 million as it nearly emptied its coffers trying — and failing — to prevent steep losses for the Republican Party in the midterms.\" Also: \"The group was down to $3.5 million cash on hand as of November 23\" and \"It received a combined $5 million from Marc Andreessen and Ben Horowitz.\" — CNN, Dec. 4, 2026",
+  "source_url": "https://www.cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending",
+  "record_url": "https://docquery.fec.gov/dcdev/posted/2058132.fec",
+  "record_title": "MAGA Inc. (FEC committee C00892471), Form 3X Post-General Report covering Oct. 15–Nov. 23, 2026, filed Dec. 3, 2026 (FEC file no. 2058132)",
+  "verdict": "Matches record",
+  "why": "MAGA Inc.'s Post-General report, filed Thursday, Dec. 3, shows $170.7 million spent from Oct. 15 to Nov. 23, $471.2 million spent so far in calendar 2026, and $3,492,319.81 cash on hand at the end of the period, down from $164.3 million on Oct. 15, matching CNN's $471 million and $3.5 million. Its itemized receipts list $2.5 million from Ben Horowitz on Oct. 21 and $2.5 million from Marc Andreessen on Oct. 22, the combined $5 million CNN reports. FEC totals for the full 2025–26 cycle are a bit higher, at $479.7 million, and only $44.1 million of that is the PAC's own independent expenditures, with the rest mostly other disbursements, which fits CNN's description of money routed to allied groups.",
+  "what_would_change": "An amended MAGA Inc. report changing its 2026 disbursements or ending cash, or itemized receipts showing different Andreessen or Horowitz amounts, would move the verdict. Spending by Trump's nonprofit Securing American Greatness, which doesn't file the same reports, wouldn't change these figures but would raise the network's total.",
+  "outlet": "CNN, Dec. 4, 2026",
+  "outlet_url": "https://www.cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending",
+  "script": "CNN reports that President Trump's main super PAC, MAGA Inc., spent four hundred seventy-one million dollars trying to stop Republican losses in the midterms, and was down to three and a half million dollars in cash by November twenty-third, even after taking in five million from venture capitalists Marc Andreessen and Ben Horowitz. We checked the PAC's own report to the Federal Election Commission, filed Thursday. It shows four hundred seventy-one point two million dollars spent so far this year, about three point five million in cash left on November twenty-third, down from a hundred sixty-four million in mid-October, and two-and-a-half-million-dollar checks each from Horowitz and Andreessen in late October. Over the full two-year cycle the PAC spent a bit more, about four hundred eighty million. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "CNN: Trump’s PAC spent $471 million on midterms as Republicans suffered historic losses, Dec. 4, 2026",
+      "url": "https://www.cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending"
+    },
+    {
+      "title": "FEC: MAGA Inc. Form 3X Post-General Report, filed Dec. 3, 2026 (electronic filing 2058132)",
+      "url": "https://docquery.fec.gov/dcdev/posted/2058132.fec"
+    },
+    {
+      "title": "FEC: MAGA Inc. committee page (C00892471), filings and 2025–26 totals",
+      "url": "https://www.fec.gov/data/committee/C00892471/"
+    }
+  ],
+  "read": "MAGA Inc. Form 3X, Post-General (30G), coverage Oct. 15–Nov. 23, 2026, filed Dec. 3, 2026: cash on hand at start of period $164,291,863.46; total receipts $9,949,808.68; total disbursements $170,749,352.33; cash on hand at close $3,492,319.81; calendar-year-to-date total disbursements $471,204,500.00. Schedule A: Horowitz, Benjamin, 2026-10-21, $2,500,000.00 (non-contribution account); Andreessen, Marc L, 2026-10-22, $2,500,000.00 (non-contribution account). FEC committee totals, 2026 cycle (Jan. 1, 2025–Nov. 23, 2026): disbursements $479,691,030.00; independent expenditures $44,096,873.15; other disbursements $435,594,156.85; receipts $459,383,353.86.",
+  "corrections": []
+},
+{
   "id": "20261204-midday",
   "slot": "Midday Check",
   "aired_at": "2026-12-04T11:30:00-06:00",
