@@ -1,4 +1,115 @@
 [
+{
+  "id": "20261203-late",
+  "slot": "Late Check",
+  "aired_at": "2026-12-03T23:00:00-06:00",
+  "headline": "Sen. Rand Paul says the U.S. has spent more on debt interest than on defense 'for two years running' and that interest growth last year was 'more than 2X' defense growth; Treasury's books show three straight years, and the 2X depends on which year and which interest measure",
+  "video_url": "",
+  "claim": "\"For two years running, our country has spent more on interest on the debt than on national defense. And the gap is growing. The annual increase in interest payments last year was more than 2X the annual increase in defense spending. The debt crisis is a national security issue.\" — Sen. Rand Paul (@RandPaul), X post, Dec. 3, 2026",
+  "source_url": "https://x.com/RandPaul/status/2128601418080850051",
+  "record_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+  "record_title": "U.S. Treasury, Bureau of the Fiscal Service, Final Monthly Treasury Statement for Fiscal Year 2026 (through Sept. 30, 2026), Table 9, Outlays by Function; with the Final Monthly Treasury Statement for Fiscal Year 2025",
+  "verdict": "Missing context",
+  "why": "Treasury's final statements show net interest beat national defense spending in fiscal 2026 ($1.052 trillion vs. $965 billion), in fiscal 2025 ($970 billion vs. $917 billion) and also in fiscal 2024 ($881 billion vs. $874 billion). So it's three years running, not two, and the gap has grown each year, from about $7 billion to $54 billion to $87 billion. Whether interest growth was \"more than 2X\" defense growth depends on the year and the measure: by net interest it was about 2.1 times in fiscal 2025 but about 1.7 times in fiscal 2026 ($81 billion vs. $49 billion), while gross interest on Treasury securities grew about three times as fast as Defense Department military spending in fiscal 2026.",
+  "what_would_change": "A statement from Sen. Paul's office saying which year and which interest and defense figures he used would settle the 2X comparison: if he meant fiscal 2025 net interest, or gross interest in fiscal 2026, that part matches the record. Revised Treasury figures for fiscal 2024 showing defense ahead of net interest would make 'two years running' accurate.",
+  "outlet": "X post by Sen. Rand Paul (@RandPaul), Dec. 3, 2026",
+  "outlet_url": "https://x.com/RandPaul/status/2128601418080850051",
+  "script": "Senator Rand Paul posted today that for two years running, the country has spent more on interest on the debt than on national defense, that the gap is growing, and that last year's increase in interest payments was more than double the increase in defense spending. We checked Treasury's final monthly statements. Net interest topped defense in fiscal twenty twenty-six, at about one point zero five trillion dollars against nine hundred sixty-five billion. It also topped defense in fiscal twenty twenty-five and in fiscal twenty twenty-four, so that's three years in a row, not two. The gap has grown every year, to about eighty-seven billion dollars. The double claim depends on the numbers you pick. Net interest grew about two point one times as much as defense in fiscal twenty twenty-five, but only about one point seven times as much in the fiscal year that just ended. Gross interest on Treasury securities grew about three times as much as Pentagon military spending. Our verdict: missing context.",
+  "sources": [
+    {
+      "title": "Sen. Rand Paul (@RandPaul) on X, Dec. 3, 2026",
+      "url": "https://x.com/RandPaul/status/2128601418080850051"
+    },
+    {
+      "title": "U.S. Treasury: Final Monthly Treasury Statement, Fiscal Year 2026 through Sept. 30, 2026 (PDF)",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf"
+    },
+    {
+      "title": "U.S. Treasury: Final Monthly Treasury Statement, Fiscal Year 2025 through Sept. 30, 2025 (PDF)",
+      "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf"
+    }
+  ],
+  "read": "MTS Sept. 2026, Table 9 (outlays by function, $ millions, FY2026 to date / prior FY): National Defense 965,160 / 916,649; Net Interest 1,051,754 / 970,359. MTS Sept. 2025, Table 9 (FY2025 / FY2024): National Defense 916,649 / 874,041; Net Interest 970,359 / 881,020. MTS Sept. 2026, outlays by agency: Department of Defense--Military Programs 916,836 / 868,412; Interest on Treasury Debt Securities (Gross) 1,359,953 / 1,215,614. PopArticles calculation: net interest minus defense, FY2024 +6,979, FY2025 +53,710, FY2026 +86,594. Year-over-year increases: FY2025 net interest +89,339 vs defense +42,608 (2.10x); FY2026 net interest +81,395 vs defense +48,511 (1.68x); FY2026 gross interest +144,339 vs DoD military programs +48,424 (2.98x).",
+  "corrections": []
+},
+{
+  "id": "20261203-late-fox",
+  "slot": "Late Check",
+  "aired_at": "2026-12-03T23:00:00-06:00",
+  "headline": "Fox News says DHS announced 5,188 arrests in a crackdown on illegally issued CDLs from an operation launched around September; DHS's own figures cover nearly two years, back to Jan. 20, 2025, and its last breakdown counted most such arrests as 'CDL-related' rather than of CDL holders",
+  "video_url": "",
+  "claim": "\"An Oregon mother whose newlywed son and daughter-in-law were killed by an unlit 18-wheeler joined Homeland Security officials Thursday as they announced 5,188 arrests in a crackdown on illegally issued commercial driver's licenses (CDLs).\" Also: \"Mullin said the arrests stem from a joint Department of Homeland Security (DHS) and Department of Transportation (DOT) operation launched around September.\" — Stephen Sorace, Fox News, Dec. 3, 2026",
+  "source_url": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests",
+  "record_url": "https://www.dhs.gov/news/2026/11/02/secretary-mullin-announces-results-operation-guardian-crackdown-illegal-aliens",
+  "record_title": "U.S. Department of Homeland Security, \"Secretary Mullin Announces Results of Operation Guardian Crackdown on Illegal Aliens with Commercial Driver's Licenses,\" Nov. 2, 2026; with DHS's Dec. 3, 2026 posts on X giving the 5,188 figure",
+  "verdict": "Missing context",
+  "why": "DHS's own post on Thursday says the 5,188 figure covers ICE arrests from Jan. 20, 2025, to Dec. 2, 2026, nearly two years, so the number isn't the result of an operation that began around September; DHS's Nov. 2 release dates Operation Guardrail to Sept. 25, 2026, with 303 arrests as of Oct. 29. That release also split the running total: through Oct. 28, ICE had made 4,795 \"CDL-related arrests\" but only 1,233 \"arrests involving CDL holders.\" Secretary Mullin called the new figure \"CDL related arrests,\" while DHS's post describes all 5,188 as people \"in possession of CDLs,\" and DHS hasn't published a new breakdown.",
+  "what_would_change": "A DHS or ICE breakdown of the 5,188 arrests showing that most involved people holding CDLs, or that most came from an operation launched in September, would move this toward Matches record. A breakdown showing the CDL-holder share stayed near the October level would strengthen the missing-context finding.",
+  "outlet": "Fox News, Dec. 3, 2026",
+  "outlet_url": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests",
+  "script": "Fox News reports that Homeland Security officials on Thursday announced five thousand one hundred eighty-eight arrests in a crackdown on illegally issued commercial driver's licenses, and that Secretary Markwayne Mullin tied the arrests to a joint operation with the Transportation Department launched around September. We checked D-H-S's own numbers. The department's post on Thursday says the five thousand one hundred eighty-eight arrests run from January twentieth, twenty twenty-five, to December second, twenty twenty-six. That's nearly two years, not a few months. D-H-S's November second release says Operation Guardrail began September twenty-fifth and had three hundred three arrests by late October. That same release split the running total: four thousand seven hundred ninety-five C-D-L-related arrests, but only one thousand two hundred thirty-three involving people who actually held C-D-Ls. Mullin called the new number C-D-L-related arrests. D-H-S hasn't released a new breakdown. Our verdict: missing context.",
+  "sources": [
+    {
+      "title": "Fox News: Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests (Stephen Sorace), Dec. 3, 2026",
+      "url": "https://www.foxnews.com/politics/angel-mom-blames-newsom-cdl-policies-newlyweds-deaths-dhs-announces-5188-illegal-trucker-arrests"
+    },
+    {
+      "title": "DHS: Secretary Mullin Announces Results of Operation Guardian Crackdown on Illegal Aliens with Commercial Driver's Licenses, Nov. 2, 2026",
+      "url": "https://www.dhs.gov/news/2026/11/02/secretary-mullin-announces-results-operation-guardian-crackdown-illegal-aliens"
+    },
+    {
+      "title": "DHS (@DHSgov) on X: 5,188 arrests from Jan. 20, 2025, to Dec. 2, 2026, Dec. 3, 2026",
+      "url": "https://x.com/DHSgov/status/2128487716274729354"
+    },
+    {
+      "title": "DHS (@DHSgov) on X: Secretary Mullin quote, '5,188 CDL related arrests', Dec. 3, 2026",
+      "url": "https://x.com/DHSgov/status/2128510892795191452"
+    }
+  ],
+  "read": "DHS release, Nov. 2, 2026: \"On September 25, 2026, ICE launched Operation Guardrail, a nationwide operation targeting commercial vehicles operating in violation of U.S. laws. As of October 29, ICE has arrested 303 aliens through Operation Guardrail.\" \"From January 20, 2025 to October 28, 2026, ICE has made 4,795 CDL-related arrests nationwide and 1,233 arrests involving CDL holders.\" @DHSgov, Dec. 3, 2026: \"From January 20, 2025, to December 2, 2026, @ICEgov has arrested 5,188 illegal aliens who were in possession of CDLs.\" @DHSgov quoting Mullin, Dec. 3, 2026: \"As I stand here today, we've taken 5,188 CDL related arrests off the road.\" Fox's reporting on the Oregon crash, the 35,000 English-proficiency out-of-service orders and the 10,000 training providers wasn't checked here.",
+  "corrections": []
+},
+{
+  "id": "20261203-late-cnn",
+  "slot": "Late Check",
+  "aired_at": "2026-12-03T23:00:00-06:00",
+  "headline": "CNN says a former NASA contractor pleaded guilty to stealing a VIPER moon rover wheel and listing it on Facebook Marketplace for $2,000, a fraction of its estimated $40,000 value; federal prosecutors' and NASA's inspector general's announcements match",
+  "video_url": "",
+  "claim": "\"Christopher Garcia, 28, pleaded guilty on Wednesday to stealing a wheel from NASA's Volatiles Investigating Polar Exploration Rover (VIPER) program in June 2025, according to court records.\" Also: he \"listed the wheel on Facebook Marketplace for $2,000 – a mere fraction of its estimated $40,000 value,\" and \"could face up to 10 years in prison on top of a maximum fine of $250,000.\" — Caitlin McCormack, CNN, Dec. 3, 2026",
+  "source_url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
+  "record_url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+  "record_title": "U.S. Attorney's Office, Southern District of Texas, \"Former NASA contractor admits stealing lunar rover wheel,\" Dec. 3, 2026; with NASA Office of Inspector General's announcement of the same date",
+  "verdict": "Matches record",
+  "why": "NASA's inspector general says Garcia, a 28-year-old former Air Force reservist from Bossier City, Louisiana, pleaded guilty to theft of government property after listing a VIPER wheel on Facebook Marketplace for $2,000 in June 2025, and that a NASA employee spotted the listing and reported it at Johnson Space Center. The U.S. Attorney's Office release, as quoted by USA Today and Houston's KPRC, values the wheel at more than $40,000, sets sentencing for Feb. 25, 2027, and lists a maximum of 10 years in prison and a $250,000 fine. USA Today, citing the Houston Chronicle, puts the plea hearing on Wednesday, Dec. 2, as CNN reported.",
+  "what_would_change": "Court records showing a different charge, plea date or valuation, or a corrected U.S. Attorney's release, would change the verdict. CNN's description of VIPER as a half-billion-dollar rover and its roughly $600 million program cost weren't checked; USA Today puts development cost at about $450 million.",
+  "outlet": "CNN, Dec. 3, 2026",
+  "outlet_url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
+  "script": "CNN reports that a former NASA contractor has pleaded guilty to stealing a wheel from VIPER, the agency's moon rover, and listing it on Facebook Marketplace for two thousand dollars. We checked the government's announcements. NASA's inspector general says Christopher Garcia, twenty-eight, a former Air Force reservist from Louisiana, pleaded guilty to theft of government property. It says he listed the VIPER wheel for two thousand dollars in June twenty twenty-five, and a NASA employee spotted the listing and reported it at Johnson Space Center. Federal prosecutors in Houston value the wheel at more than forty thousand dollars. He faces up to ten years in prison and a two hundred fifty thousand dollar fine, with sentencing set for February. We didn't check CNN's cost figures for the rover program. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "CNN: Former NASA contractor pleads guilty to stealing wheel from moon rover (Caitlin McCormack), Dec. 3, 2026",
+      "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa"
+    },
+    {
+      "title": "U.S. Attorney's Office, Southern District of Texas: Former NASA contractor admits stealing lunar rover wheel, Dec. 3, 2026",
+      "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel"
+    },
+    {
+      "title": "NASA Office of Inspector General: Former NASA Contractor Admits to Stealing Lunar Rover Wheel, Dec. 3, 2026",
+      "url": "https://oig.nasa.gov/news/former-nasa-contractor-admits-to-stealing-lunar-rover-wheel/"
+    },
+    {
+      "title": "USA Today: Former NASA contractor pleads guilty to stealing VIPER rover wheel, Dec. 3, 2026",
+      "url": "https://www.usatoday.com/story/news/nation/2026/12/03/former-nasa-contractor-pleads-guilty-stealing-viper-wheel/93076751007/"
+    },
+    {
+      "title": "KPRC Click2Houston: Former Houston NASA contractor pleads guilty to stealing $40,000 rover wheel, Dec. 3, 2026",
+      "url": "https://www.click2houston.com/news/local/2026/12/03/former-houston-nasa-contractor-pleads-guilty-to-stealing-40000-rover-wheel/"
+    }
+  ],
+  "read": "NASA OIG, Dec. 3, 2026: \"A 28-year-old former Air Force reservist residing in Bossier City, Louisiana, has pleaded guilty to theft of government property. Christopher Garcia admitted to stealing a wheel from NASA. In June 2025, Garcia listed a wheel from NASA's Volatiles Investigating Polar Exploration Rover (VIPER) program for $2,000 on Facebook Marketplace. A NASA employee discovered the listing and reported it to authorities at Johnson Space Center.\" The justice.gov release page didn't load for PopArticles; its terms as reported by USA Today and KPRC: wheel \"valued at more than $40,000\"; sentencing Feb. 25, 2027, before U.S. District Judge David Hittner; up to 10 years and a $250,000 maximum fine; free on bond. USA Today, citing the Houston Chronicle: plea hearing Dec. 2 before U.S. Magistrate Judge Jason Libby.",
+  "corrections": []
+},
  {
   "id": "20261203-evening",
   "slot": "Evening Check",
