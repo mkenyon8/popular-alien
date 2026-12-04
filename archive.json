@@ -364,6 +364,83 @@
   "corrections": []
  },
  {
+  "id": "20261203-field-kyiv-german-embassy-strike",
+  "slot": "Midday Check",
+  "label": "Field Report",
+  "aired_at": "2026-12-03T16:30:00-06:00",
+  "headline": "Drone Explodes Outside German Embassy in Kyiv; Coverage Differs on Where It Hit and How Many Died",
+  "claim": "“The incident took place on Wednesday, when a drone slammed into parked vehicles across the street from the embassy, setting several cars ablaze. The strike – one of a series that killed at least 21 people in the Ukrainian capital – shattered windows at the embassy and damaged its facade.” — Reuters, Dec. 3, 2026",
+  "outlet": "Reuters, “Germany protests to Russian envoy over ‘dangerous, provocative’ attack near Kyiv embassy,” Dec. 3, 2026",
+  "outlet_url": "https://www.reuters.com/5f374b32b07b/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/",
+  "source_url": "https://www.reuters.com/5f374b32b07b/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/",
+  "record_url": "https://x.com/AuswaertigesAmt/status/2128494331422036313",
+  "record_title": "German Federal Foreign Office (@AuswaertigesAmt) on X, Dec. 3, 2026",
+  "verdict": "Missing context",
+  "read": "On Wednesday, Dec. 2, 2026, during a day of Russian drone and missile strikes on Kyiv, a projectile exploded on the street outside the German Embassy, near Ukraine's National Opera, setting parked cars on fire. Germany's Federal Foreign Office said on X on Dec. 3 that it “strongly condemns” the Russian attacks on civilian infrastructure in Kyiv, that it is “unacceptable” that Russia is also accepting a risk to diplomatic missions, and that it had summoned the Russian ambassador. Foreign Minister Johann Wadephul said the embassy's facade was damaged and several windows shattered, and that staff were unhurt because all were in shelters. The National Opera's artistic director, Anatoly Solovyanenko, said double bassist Oleksandr Melnyk, an Honored Artist of Ukraine, was killed and several colleagues were injured; the AP reports Melnyk had worked at the opera house for 46 years, and performances were suspended. Russia's embassy in Berlin said no evidence had been presented that a Russian drone caused the damage rather than Ukrainian air defenses, and repeated Moscow's call for countries to evacuate diplomats from Kyiv. The BBC reports that the Russian Defense Ministry's Dec. 2 strike report named targets in Sumy and Odesa and did not mention Kyiv or Kharkiv.",
+  "why": "The coverage differs on where the drone hit and on how many people died. Reuters says the drone “slammed into parked vehicles across the street from the embassy,” while the Guardian says “a Russian drone damaged the German embassy,” and the BBC quotes German Defense Minister Boris Pistorius saying it exploded “in very close proximity” to the embassy grounds. Germany's foreign minister, Johann Wadephul, said, “Whether it was targeted, we also don't know,” though he later told reporters the drone was precisely guided and did not land there by chance. On the death toll, a BBC World post on Dec. 2 said “eight killed,” a Reuters post that evening said “at least 19 people,” Reuters on Dec. 3 said the strikes “killed at least 21 people in the Ukrainian capital,” the BBC on Dec. 3 said “25 people were killed across Ukraine - including 10 in the heart of the capital,” and the AP says Wednesday's toll “rose to 24,” citing Ukraine's Interior Ministry. Reuters' 21 in Kyiv and the BBC's 10 in Kyiv cannot both describe the same day in the same city, and most of the tallies do not say what time or area they cover. Today's ReFrame Story of the Day grades CNBC's version of this story: https://popularalien.com/story/20261203-reframe-cnbc-russia-kyiv-embassy-strikes.",
+  "what_would_change": "A consolidated casualty count from Ukraine's Interior Ministry or Kyiv city officials for Dec. 2, broken out by city, or a German or Ukrainian finding on the drone's impact point and intended target, would change this report.",
+  "sources": [
+    {
+      "title": "Reuters, “Germany protests to Russian envoy over ‘dangerous, provocative’ attack near Kyiv embassy,” Dec. 3, 2026",
+      "url": "https://www.reuters.com/5f374b32b07b/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+    },
+    {
+      "title": "Reuters (@Reuters) on X, Dec. 2, 2026",
+      "url": "https://x.com/Reuters/status/2128239030156337290"
+    },
+    {
+      "title": "German Federal Foreign Office (@AuswaertigesAmt) on X, Dec. 3, 2026",
+      "url": "https://x.com/AuswaertigesAmt/status/2128494331422036313"
+    },
+    {
+      "title": "BBC News, “Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv,” Dec. 3, 2026",
+      "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
+    },
+    {
+      "title": "BBC News (World) (@BBCWorld) on X, Dec. 2, 2026",
+      "url": "https://x.com/BBCWorld/status/2128166076798120204"
+    },
+    {
+      "title": "AP, “Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say,” Dec. 3, 2026",
+      "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+    },
+    {
+      "title": "AP, “Kyiv opera house staff clear debris after Russian strike that killed longtime musician,” Dec. 3, 2026",
+      "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-9ebbef09d4ca66ea430ace66fef8cfc1"
+    },
+    {
+      "title": "The Guardian, “German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv,” Dec. 2, 2026",
+      "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+    },
+    {
+      "title": "DW, “Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein,” Dec. 3, 2026",
+      "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535"
+    },
+    {
+      "title": "tagesschau, “Wadephul prangert ‘gefährliches Verhalten’ Russlands an,” Dec. 3, 2026",
+      "url": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
+    },
+    {
+      "title": "Popular Alien, ReFrame Story of the Day: CNBC on Russia, Kyiv and the embassy strikes, Dec. 3, 2026",
+      "url": "https://popularalien.com/story/20261203-reframe-cnbc-russia-kyiv-embassy-strikes"
+    },
+    {
+      "title": "Field Report with Lena Sato (video)",
+      "url": "https://show.popularalien.com/talk/fr-20261203-kyiv-german-embassy-strike.mp4"
+    }
+  ],
+  "video_url": "https://show.popularalien.com/talk/fr-20261203-kyiv-german-embassy-strike.mp4",
+  "script": "Coming to you virtually from Kyiv, Ukraine. I'm Lena Sato. On Wednesday, a Russian drone exploded on the street outside the German Embassy here, beside the National Opera. Here's the record.\nGermany's Foreign Office says it summoned Russia's ambassador on Thursday. It says Russia is accepting a risk to diplomatic missions, and calls that unacceptable. No embassy staff were hurt.\nThe National Opera says Oleksandr Melnyk, a double bassist with the orchestra, was killed, and several colleagues were injured. The AP says he had played there for 46 years.\nRussia's embassy in Berlin says there's no evidence a Russian drone caused the damage, rather than Ukrainian air defenses. Russia's defense ministry reported Wednesday's strikes without mentioning Kyiv.\nHow it was told.\nOne. Where did it hit? Reuters says the drone slammed into parked cars across the street. The Guardian says a drone damaged the embassy. Germany's foreign minister says it isn't clear the embassy was the target.\nTwo. How many died Wednesday? An early BBC post said eight. A Reuters post said at least 19. Reuters later said 21 in Kyiv alone. The BBC says 10 in Kyiv and 25 nationwide. The AP cites 24.\nFull report at popularalien.com. From Kyiv, Ukraine, I'm Lena Sato.",
+  "corrections": [],
+  "field_report": {
+    "reporter": "Lena Sato",
+    "dateline": "Kyiv, Ukraine",
+    "video_url": "https://show.popularalien.com/talk/fr-20261203-kyiv-german-embassy-strike.mp4",
+    "poster_url": "https://show.popularalien.com/talk/fr-20261203-kyiv-german-embassy-strike.jpg",
+    "note": "Field reports state facts and show receipts; they never grade."
+  }
+},
+{
   "id": "20261203-midday",
   "slot": "Midday Check",
   "aired_at": "2026-12-03T11:30:00-06:00",
