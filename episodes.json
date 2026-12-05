@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261205-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-05T11:30:00-06:00",
+    "headline": "Sen. Elizabeth Warren says CVS owns your insurer, drug middleman, specialty pharmacy and doctor's offices, and that its planned breakup 'still lets CVS profit off you at each step'; CVS's own separation plan keeps Aetna, Caremark, CVS Specialty and Oak Street Health in one company and splits off only the drugstore business",
+    "video_url": "",
+    "claim": "\"CVS owns your: Insurer / Drug middleman / Specialty pharmacy / Even your doctor’s offices. Now it says it’s breaking itself up. The catch? The new model still lets CVS profit off you at each step. This plan isn’t going to cut it. Congress needs to break up Big Medicine.\" — Sen. Elizabeth Warren (@ewarren), X, Dec. 4, 2026 (about 2,000 likes, 445 reposts and 184,000 views by Saturday midday)",
+    "source_url": "https://x.com/ewarren/status/2128994656792777121",
+    "record_url": "https://investors.cvshealth.com/news/news-details/2026/CVS-Health-Announces-Intent-to-Create-Two-Distinct-Leaders-in-Healthcare/default.aspx",
+    "record_title": "CVS Health, \"CVS Health Announces Intent to Create Two Distinct Leaders in Healthcare\" (press release, Nov. 4, 2026), filed with the SEC as Exhibit 99.1 to CVS Health's Form 8-K dated Nov. 4, 2026",
+    "verdict": "Matches record",
+    "why": "CVS's Nov. 4 announcement says the company will split into a \"healthcare solutions company,\" still called CVS Health, made up of Aetna (the insurer), CVS Caremark (the pharmacy benefit manager), CVS Specialty, Oak Street Health and Signify Health, and a separate CVS Pharmacy company with about 9,000 drugstores, mail pharmacy, MinuteClinic and Health100. So the insurer, the drug middleman, the specialty pharmacy and the Oak Street primary-care clinics Warren lists all stay together after the breakup, and CVS says that company \"will maintain the connections that drive value for clients and members.\" Two caveats: the plan was announced a month ago, not this week, and isn't expected to close until the first half of 2028; and the retail drugstore step does move to a separate company, though CVS shareholders will own both, so \"profit off you at each step\" is Warren's characterization of a structure the record otherwise matches.",
+    "what_would_change": "A revised separation plan or Form 10 filing that moves Caremark, CVS Specialty or Oak Street Health out of the company that keeps Aetna, or a sale of one of those businesses to an unrelated owner, would undercut Warren's point that the integrated model survives. If CVS dropped the breakup before its expected 2028 close, her description of what the plan does would no longer apply.",
+    "outlet": "X post by Sen. Elizabeth Warren (@ewarren), Dec. 4, 2026",
+    "outlet_url": "https://x.com/ewarren/status/2128994656792777121",
+    "script": "Senator Elizabeth Warren says CVS owns your insurer, your drug middleman, your specialty pharmacy and even your doctor's offices, and that its plan to break itself up still lets CVS profit off you at each step. We checked CVS's own announcement. On November fourth, CVS said it will split into two public companies. One, still called CVS Health, keeps Aetna, the insurer; CVS Caremark, the pharmacy benefit manager; CVS Specialty; and the Oak Street Health and Signify Health care businesses. The other, CVS Pharmacy, gets about nine thousand drugstores, mail pharmacy and MinuteClinic. So the four pieces Warren names stay under one roof, which is the catch she's pointing to. Two notes: the plan was announced a month ago and isn't expected to close until the first half of twenty twenty-eight, and the retail drugstores do become a separate company, though current shareholders will own both. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "X: Sen. Elizabeth Warren (@ewarren), post on CVS breakup, Dec. 4, 2026",
+        "url": "https://x.com/ewarren/status/2128994656792777121"
+      },
+      {
+        "title": "CVS Health: CVS Health Announces Intent to Create Two Distinct Leaders in Healthcare, Nov. 4, 2026",
+        "url": "https://investors.cvshealth.com/news/news-details/2026/CVS-Health-Announces-Intent-to-Create-Two-Distinct-Leaders-in-Healthcare/default.aspx"
+      },
+      {
+        "title": "SEC: CVS Health Corp. Form 8-K (Item 7.01, Exhibit 99.1 press release), Nov. 4, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312526446150/d148827d8k.htm"
+      }
+    ],
+    "read": "CVS Health, Nov. 4, 2026: \"CVS Health® (NYSE: CVS) today announced that it intends to separate into two independent, publicly traded companies.\" \"A leading healthcare solutions company, comprising Aetna, CVS Caremark, CVS Specialty, Oak Street Health and Signify Health. The healthcare solutions company, in the interim, will be referred to as CVS Health.\" \"The leading national retail pharmacy and community healthcare company, comprising approximately 9,000 CVS pharmacies, mail pharmacy, MinuteClinic (including virtual care), and the Health100 technology services business. This company will be named CVS Pharmacy.\" \"The healthcare solutions company, CVS Health, will maintain the connections that drive value for clients and members.\" \"Upon completion, CVS Health shareholders will own shares in both companies.\" \"The separation is expected to be completed in the first half of 2028.\" Form 8-K, Nov. 4, 2026, Item 7.01: the company \"issued a press release announcing its intention to separate into two independent, publicly traded companies.\" Whether the structure lets CVS \"profit off you at each step\": Warren's characterization, not a figure in the record.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-05T11:30:00-06:00",
+    "headline": "Fox News says Senate Judiciary Chairman Chuck Grassley warned in a Nov. 24 letter that a new Justice Department policy could sink whistleblower fraud suits, citing the Crescent Dunes solar case and a record $6.8 billion in False Claims Act recoveries, $5.3 billion from whistleblower cases; Grassley's letter and DOJ's own releases match",
+    "video_url": "",
+    "claim": "\"Grassley raised the concerns in a Nov. 24 letter to the Justice Department, citing a recent Fox News Digital investigation into alleged fraud involving a $275 million federal grant for the Obama-era Crescent Dunes solar plant in Nevada. ... Such whistleblower lawsuits, known as qui tam cases, accounted for $5.3 billion of the record $6.8 billion-plus in False Claims Act settlements and judgments secured by the Justice Department in fiscal year 2025.\" — Michael Dorgan, Fox News Digital, Dec. 5, 2026",
+    "source_url": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant",
+    "record_url": "https://www.grassley.senate.gov/download/grassley-to-doj-civil-division_-qui-tam-dismissals-follow-up---updated?download=1",
+    "record_title": "Sen. Charles E. Grassley, Chairman, Senate Judiciary Committee, letter to Acting Assistant Attorney General Jonathan Guynn, DOJ Civil Division, on qui tam dismissals (Nov. 24, 2026); with DOJ's \"False Claims Act Settlements and Judgments Exceed $6.8B in Fiscal Year 2025\" (Jan. 16, 2026) and \"DOJ Revises Justice Manual to Strengthen False Claims Act Enforcement\" (Sept. 18, 2026)",
+    "verdict": "Matches record",
+    "why": "Grassley's Nov. 24 letter says the Sept. 18 Justice Manual change requires DOJ attorneys to consider dismissing qui tam cases they decline to join and to revisit that during litigation, warns whistleblowers could see cases dismissed \"years later for reasons unrelated to the merits,\" cites the Tonopah Solar/Crescent Dunes suit, and sets a Dec. 8 deadline for a list of such dismissals from January to November, all as Fox reports; DOJ's own releases confirm the policy wording and the record $6.8 billion-plus in fiscal 2025, with more than $5.3 billion from qui tam suits. One caveat: the letter's account of the Crescent Dunes case cites Fox's own Nov. 22 article for every detail, so it isn't independent confirmation of those facts. And the 27 dismissals and \"fewer than 0.3%\" figures come from a July 10 DOJ letter that Grassley says is on file with committee staff and that isn't public; his letter quotes the 27 figure but not the 0.3%.",
+    "what_would_change": "A DOJ response or public list showing the September policy hasn't been used to dismiss cases late in litigation would weaken Grassley's concern, though not Fox's account of the letter. Release of the July 10 DOJ letter showing different figures than the 27 dismissals or the 0.3% Fox cites, or a court ruling on the Crescent Dunes fraud allegations, would also change parts of the story.",
+    "outlet": "Fox News Digital (Michael Dorgan), Dec. 5, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant",
+    "script": "Fox News reports that Senate Judiciary Chairman Chuck Grassley is warning a new Justice Department policy could sink whistleblower fraud lawsuits, citing the bankrupt Crescent Dunes solar plant in Nevada. We read Grassley's November twenty-fourth letter. It says DOJ's September change to its Justice Manual tells attorneys to consider dismissing whistleblower, or qui tam, cases they decline to join, and to revisit that during litigation, and it warns cases could be dropped years later for reasons unrelated to the merits. It cites the Tonopah Solar case and gives DOJ until December eighth to list such dismissals this year. DOJ's own releases confirm the policy and a record six point eight billion dollars in False Claims Act recoveries in fiscal twenty twenty-five, more than five point three billion from whistleblower cases. One note: Grassley's account of the solar case cites Fox's own earlier reporting. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Grassley warns new Trump DOJ policy could sink whistleblower fraud lawsuits, Dec. 5, 2026",
+        "url": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant"
+      },
+      {
+        "title": "Sen. Chuck Grassley: letter to DOJ Civil Division on qui tam dismissals (follow-up), Nov. 24, 2026 (PDF)",
+        "url": "https://www.grassley.senate.gov/download/grassley-to-doj-civil-division_-qui-tam-dismissals-follow-up---updated?download=1"
+      },
+      {
+        "title": "DOJ: False Claims Act Settlements and Judgments Exceed $6.8B in Fiscal Year 2025, Jan. 16, 2026",
+        "url": "https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025"
+      },
+      {
+        "title": "DOJ: DOJ Revises Justice Manual to Strengthen False Claims Act Enforcement, Sept. 18, 2026",
+        "url": "https://www.justice.gov/opa/pr/doj-revises-justice-manual-strengthen-false-claims-act-enforcement"
+      }
+    ],
+    "read": "Grassley letter, Nov. 24, 2026: \"On September 18, 2026, the Justice Department revised its Justice Manual qui tam dismissal policy.\" That response stated that the Justice Department \"sought dismissal of 27 cases pursuant to Section 3730(c)(2)(A) in 2025.\" The update \"raises concerns that the update will be used to target qui tam cases where whistleblowers have spent considerable time and resources on the taxpayers’ behalf only to have the Justice Department dismiss the case years later for reasons unrelated to the merits.\" \"The lack of transparency raises questions whether these dismissals were based on reasons other than the merits, such as embarrassment to the defrauded agency or on other grounds.\" \"in 2025, FCA settlements and judgments totaled more than $6.8 billion, the highest ever in a single year. An overwhelming majority of this amount, $5.3 billion, came from whistleblower qui tam cases.\" \"no later than December 8, 2026, for the period January 2026 to November 2026, please provide...\" Its Crescent Dunes footnotes (5–9) cite Fox News, Nov. 22, 2026. DOJ, Sept. 18, 2026: the Department \"should consider exercising its dismissal authority when it declines to intervene in a qui tam action and, where it does not seek dismissal, revisit that assessment as appropriate during litigation.\" DOJ, Jan. 16, 2026: settlements and judgments \"exceeded $6.8 billion\" in FY2025, \"the highest in a single year,\" and \"settlements and judgments exceeding $5.3 billion in these and earlier-filed qui tam suits.\" DOJ's July 10, 2026 letter to Grassley (source of the \"fewer than 0.3%\" figure): not public; not independently verified.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-05T11:30:00-06:00",
+    "headline": "CNN says food prices were up 2.5% over the year to September and grocery prices 1.8%, and that grocery prices rose 0.4% in October after two months of flat or falling prices; the Bureau of Labor Statistics' September and October price reports match, and October has no yearly figure because of the 2025 shutdown",
+    "video_url": "",
+    "claim": "\"Food prices were up 2.5% in September from a year earlier, according to the latest annual Consumer Price Index data. Grocery prices rose at a more modest pace of 1.8% over that period. But more recently, grocery prices have started climbing again, rising 0.4% in October alone after two consecutive months of flat or declining prices.\" — Elisabeth Buchwald, CNN Business, Dec. 5, 2026",
+    "source_url": "https://www.cnn.com/2026/12/05/business/grocery-prices-food-companies",
+    "record_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "record_title": "U.S. Bureau of Labor Statistics, \"Consumer Price Index — October 2026\" (USDL-26-1685, released Nov. 10, 2026), Table A; with \"Consumer Price Index — September 2026\" (USDL-26-1574, Oct. 14, 2026)",
+    "verdict": "Matches record",
+    "why": "BLS's September report shows the food index up 2.5% and food at home, the grocery measure, up 1.8% over the 12 months ending September, and its October report shows food at home rising 0.4% in October after 0.0% in August and -0.1% in September, exactly as CNN describes. CNN's \"latest annual\" wording is accurate because BLS says it cannot publish 12-month changes for October 2026 for most series, since it collected no October 2025 data during the 2025 funding lapse. The article's other figures, such as Stifel's 1.1% volume decline and Kraft Heinz's expected cost increase, come from a private analysis and company statements, not a public government record, and weren't checked here.",
+    "what_would_change": "BLS revisions to the seasonally adjusted food-at-home figures, or the November CPI report showing October's 0.4% rise was revised away, would change the verdict on the recent trend. A correction to the September 12-month food or food-at-home figures would change the rest.",
+    "outlet": "CNN Business (Elisabeth Buchwald), Dec. 5, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/05/business/grocery-prices-food-companies",
+    "script": "CNN reports Americans are already buying less food, yet grocery bills could rise again in twenty twenty-seven, and it cites government price data: food up two point five percent over the year to September, groceries up one point eight percent, and grocery prices rising point four percent in October after two flat or falling months. We checked the Bureau of Labor Statistics reports. The September report shows the food index up two point five percent and food at home up one point eight percent over twelve months. The October report shows food at home up point four percent for the month, after zero in August and down point one in September. And CNN is right to call September the latest annual figure: BLS says it can't publish yearly changes for October because it collected no data during the twenty twenty-five shutdown. The company forecasts in the story are their own statements. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Americans are already buying less food, yet grocery bills could go up anyways, Dec. 5, 2026",
+        "url": "https://www.cnn.com/2026/12/05/business/grocery-prices-food-companies"
+      },
+      {
+        "title": "BLS: Consumer Price Index — October 2026 (USDL-26-1685), Nov. 10, 2026",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "title": "BLS: Consumer Price Index — September 2026 (USDL-26-1574), Oct. 14, 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm"
+      }
+    ],
+    "read": "BLS, CPI September 2026 (Oct. 14, 2026): \"The food index increased 2.5 percent over the last year.\" Table A, unadjusted 12 months ended Sept. 2026: Food 2.5; Food at home 1.8. \"The index for food was unchanged in September, as the index for food away from home increased 0.2 percent and the index for food at home fell 0.1 percent.\" BLS, CPI October 2026 (Nov. 10, 2026): \"The food index increased 0.5 percent in October, as the food at home index rose 0.4 percent.\" Table A, seasonally adjusted monthly changes, food at home: Aug. 2026 0.0, Sep. 2026 -0.1, Oct. 2026 0.4. \"BLS did not collect survey data for October 2025 because of a lapse in appropriations ... BLS cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable.\" Stifel volume and spending figures, Kraft Heinz and Kroger statements, and JPMorgan forecast: not checked against a public record.",
+    "corrections": []
+  },
+  {
     "id": "20261205-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-05T06:30:00-06:00",
