@@ -1,5 +1,96 @@
 [
   {
+    "id": "20261205-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-05T17:30:00-06:00",
+    "headline": "Sen. Elizabeth Warren says 'more than 9.3 million' student loan borrowers are in default today; that was Federal Student Aid's count as of June 30, and the agency's newest data, released Dec. 2, puts it even higher, at 9.8 million as of Sept. 30",
+    "video_url": "",
+    "claim": "\"We tell young people that if they get an education and play by the rules, they can succeed in America. But today, more than 9.3 MILLION student loan borrowers are in default. Getting a degree should help you get ahead, not bury you in debt.\" — Sen. Elizabeth Warren (D-Mass.), X post from her official @SenWarren account, Dec. 5, 2026 (about 100,000 views by early evening)",
+    "source_url": "https://x.com/SenWarren/status/2129305605298942119",
+    "record_url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center",
+    "record_title": "U.S. Department of Education, Federal Student Aid, \"Federal Student Aid Posts Updated Reports to FSA Data Center\" (Electronic Announcement GENERAL-26-74, Dec. 2, 2026; data through Sept. 30, 2026), with the prior quarterly update, GENERAL-26-57 (Sept. 22, 2026; data through June 30, 2026)",
+    "verdict": "Matches record",
+    "why": "Federal Student Aid's September update counted \"more than 9.3 million\" recipients in default as of June 30, 2026, and its Dec. 2 update says a net increase of nearly 500,000 brought the total to 9.8 million as of Sept. 30, owing more than $250 billion, about 15% of the federally managed portfolio. So Warren's \"more than 9.3 million\" holds up as a floor, though it uses the older count; the current figure is about half a million higher. FSA counts a loan as defaulted once it is at least 360 days delinquent, and it warns that recent figures aren't comparable to earlier periods because of the payment pause and programs like Fresh Start.",
+    "what_would_change": "An FSA revision showing fewer than 9.3 million recipients in default as of Sept. 30, 2026, or a later quarterly count falling below that level, would change the verdict. Her broader point that a degree shouldn't 'bury you in debt' is opinion and isn't rated.",
+    "outlet": "X post by Sen. Elizabeth Warren (@SenWarren), Dec. 5, 2026",
+    "outlet_url": "https://x.com/SenWarren/status/2129305605298942119",
+    "script": "Senator Elizabeth Warren posted that we tell young people to get an education and play by the rules, but today, more than nine point three million student loan borrowers are in default. We checked Federal Student Aid's own quarterly reports. In September, the agency counted more than nine point three million recipients in default as of the end of June. Its newest update, posted December second, says nearly half a million more fell into default over the summer, bringing the total to nine point eight million as of September thirtieth, owing more than two hundred fifty billion dollars, about fifteen percent of the federal portfolio. A loan counts as defaulted once it's at least three hundred sixty days past due, and the agency warns the numbers aren't directly comparable to the years before the payment pause. So 'more than nine point three million' is accurate, and the latest count is higher. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "X: Sen. Elizabeth Warren (@SenWarren), post on student loan defaults, Dec. 5, 2026",
+        "url": "https://x.com/SenWarren/status/2129305605298942119"
+      },
+      {
+        "title": "Federal Student Aid: Federal Student Aid Posts Updated Reports to FSA Data Center (GENERAL-26-74), Dec. 2, 2026",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center"
+      },
+      {
+        "title": "Federal Student Aid: Federal Student Aid Posts Updated Reports to FSA Data Center (GENERAL-26-57), Sept. 22, 2026",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-09-22/federal-student-aid-posts-updated-reports-fsa-data-center"
+      }
+    ],
+    "read": "FSA, GENERAL-26-57 (Sept. 22, 2026): \"This quarter, the cumulative number of recipients in default increased by approximately 400,000 to more than 9.3 million. Their outstanding federal student loans total $234 billion or approximately 14 percent of the total $1.64 trillion federally managed portfolio as of June 2026.\" FSA, GENERAL-26-74 (Dec. 2, 2026): \"Last fall (between October and December 2025) was the first time that many borrowers' accounts could potentially fall into default (i.e., at least 360 days delinquent), following the extended pause on federal student loan payments. This quarter, there was a net increase of nearly 500,000 recipients in default, bringing the total to 9.8 million recipients with more than $250 billion in outstanding loans. These outstanding balances represent approximately 15 percent of the total $1.67 trillion federally managed portfolio as of September 2026.\" Also: \"approximately 1.2 million recipients in late-stage delinquency who are at risk of entering the defaulted loan portfolio in the next six months\"; \"recent data is not comparable to prior periods due to the three-and-a-half-year federal student loan payment pause coupled with the implementation of programs, such as the on-ramp and Fresh Start\"; \"recipient counts are based at the loan level.\" Opinion that a degree should not 'bury you in debt': not rated.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-05T17:30:00-06:00",
+    "headline": "Fox News says Trump posthumously pardoned Billie Holiday for her 1947 federal narcotics conviction in Pennsylvania, which carried a sentence of a year and a day; the Justice Department's clemency list matches, dating the grant Dec. 2 with the warrant still 'forthcoming'",
+    "video_url": "",
+    "claim": "\"Trump pardoned Holiday's federal drug conviction she received nearly 80 years ago. Holiday was convicted of narcotics possession in 1947 in Pennsylvania, leading the singer to receive a sentence of one year and a day behind bars. Holiday was one of 63 pardons and commutations that the White House said Trump signed earlier this week.\" — Lauryn Overhultz, Fox News Digital, Dec. 5, 2026",
+    "source_url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+    "record_url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present",
+    "record_title": "U.S. Department of Justice, Office of the Pardon Attorney, \"Clemency Grants by President Donald J. Trump (2025-Present),\" entries dated Dec. 2, 2026 (page updated Dec. 4, 2026)",
+    "verdict": "Matches record",
+    "why": "The Pardon Attorney's list shows a Dec. 2, 2026 posthumous pardon for \"Eleanora Fagan, aka Billie Holiday,\" for \"Possession of narcotics\" in the Eastern District of Pennsylvania, with a sentence of \"One year and one day's imprisonment\" dated May 27, 1947, just as Fox reports, and Wednesday's date fits 'earlier this week.' The same Dec. 2 entries list 59 pardons, two posthumous pardons (Holiday and boxer Joe Louis) and three commutations, 64 grants in all; Fox's 63, which it attributes to the White House, equals that total without the Louis pardon, a one-grant gap that doesn't affect the Holiday facts. The department notes the warrants are still \"forthcoming.\"",
+    "what_would_change": "A Justice Department correction to the Holiday entry's district, offense, sentence or date, or a White House count of this week's grants that differs from both 63 and 64, would change the verdict. The article's account of the 1947 raid and Holiday's lost cabaret card wasn't checked against a public record.",
+    "outlet": "Fox News Digital (Lauryn Overhultz), Dec. 5, 2026",
+    "outlet_url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
+    "script": "Fox News reports President Trump has posthumously pardoned jazz legend Billie Holiday for a federal drug conviction nearly eighty years ago. Fox says she was convicted of narcotics possession in Pennsylvania in nineteen forty-seven and sentenced to a year and a day, and that hers was one of sixty-three pardons and commutations signed this week. We checked the Justice Department's official clemency list. It shows a December second posthumous pardon for Eleanora Fagan, also known as Billie Holiday, for possession of narcotics in the Eastern District of Pennsylvania, with a sentence of one year and one day, dated May twenty-seventh, nineteen forty-seven. That same day's list has fifty-nine pardons, two posthumous pardons, Holiday and boxer Joe Louis, and three commutations. Leave out Louis, and you get Fox's sixty-three. The department says the formal warrants are still forthcoming. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid, Dec. 5, 2026",
+        "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid"
+      },
+      {
+        "title": "U.S. Department of Justice, Office of the Pardon Attorney: Clemency Grants by President Donald J. Trump (2025-Present), updated Dec. 4, 2026",
+        "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present"
+      }
+    ],
+    "read": "DOJ Office of the Pardon Attorney, Clemency Grants by President Donald J. Trump (2025-Present), updated Dec. 4, 2026: \"December 2, 2026 – 2 Posthumous Pardons (Warrants Forthcoming)\": \"Eleanora Fagan, aka Billie Holiday | Eastern District of Pennsylvania | One year and one day's imprisonment (May 27, 1947) | Possession of narcotics\"; \"Joe Louis | --- | --- | All tax offenses against the United States.\" Same date: \"December 2, 2026 - 59 Pardons (Warrants Forthcoming)\" and \"December 2, 2026 - 3 Commutations (Warrants Forthcoming)\" (59 + 2 + 3 = 64 grants). Fox: \"Holiday was one of 63 pardons and commutations that the White House said Trump signed earlier this week\" (63 = 59 + 3 + Holiday). Details of the 1947 raid, the cabaret card and the 2021 film: not checked.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-05T17:30:00-06:00",
+    "headline": "CNN says MI6 chief Blaise Metreweli put Russia's war dead above 600,000 and said Moscow had taken 'just 0.03%' of Ukraine this year; the official transcript matches the death toll but says 0.3%, ten times CNN's figure",
+    "video_url": "",
+    "claim": "\"More than 600,000 Russian troops have been killed in the invasion of Ukraine, the head of Britain’s foreign intelligence service MI6 said Saturday in a rare public speech. It is the highest Russian death toll from the war in Ukraine reported by a western official, with Blaise Metreweli’s adding that more than one million Russians are believed to have been seriously injured. ... Moscow had taken just 0.03% of Ukraine’s territory this year proving, she said, that the Kremlin’s war was “not working.”\" — Nick Paton Walsh, CNN, Dec. 5, 2026",
+    "source_url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl",
+    "record_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "record_title": "Secret Intelligence Service and Foreign, Commonwealth & Development Office, \"Speech by Blaise Metreweli, Chief of SIS, 5 December 2026\" (GOV.UK, published Dec. 5, 2026; \"Transcript of the speech, exactly as it was delivered\" at the 24th Doha Forum)",
+    "verdict": "Contradicted",
+    "why": "The transcript GOV.UK published Saturday, labeled \"exactly as it was delivered,\" says Russia has suffered \"over 1.6 million casualties, over 600,000 killed,\" which matches CNN's death toll and implies roughly a million wounded, though she didn't say \"seriously injured.\" But it says \"Russia has taken just 0.3% of Ukraine this year,\" not 0.03%, so CNN's territory figure is off by a factor of ten; the \"not working\" quote and her AI numbers (over £2 trillion a year on AI against £80 million for the AI Security Institute, or 0.004%) match. CNN also calls the venue the \"Doha Media Forum,\" while she told the audience it was the \"24th Doha Forum.\"",
+    "what_would_change": "A revised GOV.UK transcript, or video of the speech, showing she said 0.03% would change the verdict, and a CNN correction to 0.3% would resolve it. The 600,000 toll is an MI6 assessment, not an independently verifiable count, and the leaked-data estimate of 720,000 deaths that CNN mentions wasn't checked.",
+    "outlet": "CNN (Nick Paton Walsh), Dec. 5, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl",
+    "script": "CNN reports that the head of Britain's MI6, Blaise Metreweli, said in a rare speech Saturday that more than six hundred thousand Russian troops have been killed in Ukraine, that more than a million have been seriously injured, and that Moscow has taken just zero point zero three percent of Ukraine's territory this year. We checked the official transcript the British government published, which it says is exactly as delivered at the Doha Forum. It says Russia has suffered over one point six million casualties and over six hundred thousand killed, so the death toll matches, and the wounded figure is roughly right. But the transcript says Russia has taken just zero point three percent of Ukraine this year, not zero point zero three. That's ten times CNN's number. Her line that the war is 'not working' and her figures on AI security funding match. Our verdict: contradicted, on the territory figure.",
+    "sources": [
+      {
+        "title": "CNN: More than 600,000 Russian troops killed in Ukraine war, MI6 chief says in rare speech, Dec. 5, 2026",
+        "url": "https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl"
+      },
+      {
+        "title": "GOV.UK: Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 (transcript as delivered)",
+        "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+      }
+    ],
+    "read": "GOV.UK transcript (\"Transcript of the speech, exactly as it was delivered\"), Dec. 5, 2026: \"It is a privilege to join you in Qatar for the 24th Doha Forum.\" \"Nearly 5 years in, Russia’s war with Ukraine has run longer than the First World War.\" \"Russia has now suffered over 1.6 million casualties, over 600,000 killed, and 50,000 every month dead or wounded on the battlefield, including those coerced from Africa, Asia and Latin America.\" \"Russia has taken just 0.3% of Ukraine this year. In some months, it lost more than it gained.\" \"It’s not working.\" \"Britain has no desire or plan to inflict “strategic defeat” on Russia. Russia will not deter us from supporting Ukraine. But we want this war to end. Russia could choose to end it tomorrow.\" \"Over £2 trillion a year is spent on AI. AISI funding sits at £80 million a year: that’s 0.004% of global annual AI investment.\" CNN (as fetched Dec. 5, 5:30 PM CT): \"Moscow had taken just 0.03% of Ukraine’s territory this year\"; \"In a speech at the Doha Media Forum in Qatar.\" Leaked-data estimate of more than 720,000 Russian fatalities: not checked.",
+    "corrections": []
+  },
+  {
     "id": "20261205-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-05T11:30:00-06:00",
