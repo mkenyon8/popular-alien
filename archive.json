@@ -1,5 +1,136 @@
 [
 {
+  "id": "20261204-late",
+  "slot": "Late Check",
+  "aired_at": "2026-12-04T23:00:00-06:00",
+  "headline": "Trump says tariffs brought U.S. industry 'roaring back,' pointing to a Maryland shipyard, a Wyoming rare-earth mine, an Iowa steel plant and a 'record $365B' from TSMC; TSMC says its official Arizona investment is still $265 billion, and the other three projects are announced or early-stage, not yet producing",
+  "video_url": "",
+  "claim": "\"Tariffs have brought our industrial base roaring back. In Maryland, we are building the largest U.S. shipyard since World War II. In Wyoming, we are opening the first rare-earth mine in 70 years. In Iowa, we are building the largest steel plant in American history. And I just came from Arizona, where TSMC is investing a record $365B to build the most powerful semiconductors ever conceived.\" — President Donald Trump, keynote at the Reagan National Defense Forum, Dec. 4, 2026, as posted by the White House's @RapidResponse47 account (about 33,000 views by late evening)",
+  "source_url": "https://x.com/RapidResponse47/status/2129020233461424131",
+  "record_url": "https://pr.tsmc.com/english/news/3358",
+  "record_title": "TSMC, \"TSMC Celebrates Continued U.S. Expansion\" (press release, Dec. 4, 2026) and TSMC's Dec. 4 statement to Reuters; with Ramaco Resources' Q3 2026 results (SEC Form 8-K, Exhibit 99.1, Nov. 3, 2026), the White House's Oct. 6, 2026 Sparrows Point remarks (Compilation of Presidential Documents) and Iowa Public Radio's Dec. 4, 2026 report on the Mesabi Metallics steel plant",
+  "verdict": "Missing context",
+  "why": "TSMC told Reuters on Friday that \"TSMC's official investment in Arizona remains US$265 billion\" and that the $100 billion its chairman mentioned at the groundbreaking was already part of that total, so the \"record $365B\" is not the company's figure, though a White House official stood by it. The other three examples are real projects, but none is producing yet: Anduril's Arsenal-2 shipyard at Sparrows Point, which Trump called the largest new U.S. shipyard since World War II when he announced it in October, targets first operations in 2030; Ramaco's Brook Mine in Wyoming, billed as the first new U.S. rare-earth mine in more than 70 years, opened in July 2025, but the company's latest SEC filing still calls it \"an exploration stage property,\" with a pilot plant due in the second half of 2027; and Iowa's economic development chief said this week that the $15 billion Mesabi Metallics plant, pitched as the largest steel plant in U.S. history, is \"not a done deal.\"",
+  "what_would_change": "A TSMC filing or statement raising its official Arizona commitment to $365 billion would change the TSMC part of the verdict. Ramaco reporting rare-earth production at the Brook Mine, Iowa and Mesabi Metallics finalizing their deal and starting construction, or Anduril breaking ground at Sparrows Point would make 'opening' and 'building' accurate as stated.",
+  "outlet": "X post by the White House's Rapid Response account (@RapidResponse47), quoting President Trump's Reagan National Defense Forum speech, Dec. 4, 2026",
+  "outlet_url": "https://x.com/RapidResponse47/status/2129020233461424131",
+  "script": "In a speech at the Reagan National Defense Forum, President Trump said tariffs have brought American industry roaring back, pointing to a giant new shipyard in Maryland, the first rare-earth mine in seventy years in Wyoming, the largest steel plant in American history in Iowa, and a record three hundred sixty-five billion dollars from chipmaker TSMC in Arizona. We checked. TSMC told Reuters its official Arizona investment remains two hundred sixty-five billion dollars, and that the extra hundred billion its chairman mentioned Friday was already counted. The other projects are real, but early. The Maryland shipyard aims to start operating in twenty thirty. The Wyoming mine opened last year, but its owner's latest filing still calls it an exploration-stage property, with a pilot plant due in late twenty twenty-seven. And Iowa's economic development chief says the steel plant is not a done deal. Our verdict: missing context.",
+  "sources": [
+    {
+      "title": "X: White House Rapid Response (@RapidResponse47), post of Dec. 4, 2026 quoting President Trump",
+      "url": "https://x.com/RapidResponse47/status/2129020233461424131"
+    },
+    {
+      "title": "TSMC: TSMC Celebrates Continued U.S. Expansion (press release), Dec. 4, 2026",
+      "url": "https://pr.tsmc.com/english/news/3358"
+    },
+    {
+      "title": "Reuters (via Investing.com): TSMC says it has not increased investment in Arizona factory, Dec. 4, 2026",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464"
+    },
+    {
+      "title": "Ramaco Resources: Third Quarter 2026 Results, SEC Form 8-K Exhibit 99.1, Nov. 3, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687187/000110465926121974/metc-ex99d1.htm"
+    },
+    {
+      "title": "Ramaco Resources: Brook Mine FAQ, SEC filing exhibit, 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390025104661/ea026337701ex99-1_ramaco.htm"
+    },
+    {
+      "title": "Compilation of Presidential Documents: Remarks on Maritime Policy in Sparrows Point, Maryland, Oct. 6, 2026",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600680/html/DCPD-202600680.htm"
+    },
+    {
+      "title": "Engineering News-Record: Anduril Plans $3.7B Maryland Shipyard to Expand Navy Submarine Production, Oct. 8, 2026",
+      "url": "https://www.enr.com/articles/63811-anduril-plans-37b-maryland-shipyard-to-expand-navy-submarine-production"
+    },
+    {
+      "title": "Maryland Department of Commerce: Anduril Industries to Invest $3.7B, Create Over 3,100 Jobs with New Shipbuilding Facility, Oct. 6, 2026",
+      "url": "https://commerce.maryland.gov/press-room/anduril-industries-invest-37b-create-over-3100-jobs-new-shipbuilding-facility"
+    },
+    {
+      "title": "Iowa Public Radio: Head of Iowa economic development efforts says steel plant is 'not a done deal,' Dec. 4, 2026",
+      "url": "https://www.iowapublicradio.org/political-news/2026-12-04/iowa-economic-development-steel-plant-is-not-a-done-deal-lee-county-mesabi-metallics"
+    },
+    {
+      "title": "White House: ICYMI: President Trump Announces Largest-Ever Steel Plant Coming to Iowa, Sept. 30, 2026",
+      "url": "https://www.whitehouse.gov/releases/2026/09/icymi-president-trump-announces-largest-ever-steel-plant-coming-to-iowa/"
+    },
+    {
+      "title": "Mesabi Metallics: Lee County and Mesabi Metallics sign tax incentive term sheet to support $15 Billion Steel Complex, Nov. 12, 2026",
+      "url": "https://www.mesabimetallics.com/lee-county-and-mesabi-metallics-sign-tax-incentive-term-sheet-to-support-15-billion-steel-complex/"
+    }
+  ],
+  "read": "Reuters, Dec. 4: \"Taiwan's TSMC said it had not increased an investment in a chip production campus in Arizona, clarifying that the $100 billion figure announced by its chairman, CC Wei, was part of a previously disclosed total investment of $265 billion.\" \"\\\"TSMC's official investment in Arizona remains US$265 billion,\\\" the company said in an email to Reuters.\" \"a White House official reaffirmed the $365 billion total.\" TSMC press release, Dec. 4: groundbreaking on its fifth Arizona fab, described as \"a transformative, multi-hundred-billion-dollar initiative, and the largest foreign direct investment in U.S. history\" (no dollar total given). Ramaco Q3 2026 8-K: \"The Brook Mine remains an exploration stage property, and no assurance can be given that it will be successfully developed into a commercial scale mine\"; \"We expect the pilot plant to be completed in the second half of 2027.\" Ramaco Brook Mine FAQ: broke ground July 11, 2025; \"the launch of the first new rare earth mine in the United States in more than 70 years.\" Trump at Sparrows Point, Oct. 6, 2026: \"Today we're officially launching the construction of the largest new shipyard in the United States. This is—since World War II, there's been nothing like what we're doing today.\" ENR, Oct. 8: construction to start once approvals are secured, initial operations targeted for 2030, groundbreaking expected by early 2027 (per Defense One). Iowa Public Radio, Dec. 4: IEDA Director Debi Durham said the project is \"not a done deal\"; \"Durham did not provide a timeline ... for when the deal will be finalized or when construction will begin.\" White House, Sept. 30: \"$15 billion Mesabi Metallics steel complex ... the largest steel plant ever built in the United States.\" Causal claim that tariffs produced these projects: not checked.",
+  "corrections": []
+},
+{
+  "id": "20261204-late-fox",
+  "slot": "Late Check",
+  "aired_at": "2026-12-04T23:00:00-06:00",
+  "headline": "Fox News says the Supreme Court on Friday denied Fort Hood shooter Nidal Hasan's emergency bid to stay his execution, an application Justice Neil Gorsuch referred to the full court; the court's one-paragraph order matches, giving no reasons and noting no dissents",
+  "video_url": "",
+  "claim": "\"The U.S. Supreme Court on Friday denied Fort Hood shooter Nidal Hasan's emergency bid to stay his execution, clearing the way for the Army to carry out his death sentence tomorrow. In a brief order, the justices rejected Hasan's application — referred to the full court by Justice Neil Gorsuch — to pause the sentence.\" — Brittany Miller, Fox News Digital, Dec. 4, 2026",
+  "source_url": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution",
+  "record_url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf",
+  "record_title": "Supreme Court of the United States, Order in Pending Case, No. 26A785, Hasan v. Sergent, Commandant, USDB (Order List, 610 U.S.), Dec. 4, 2026; with the Court's docket for No. 26A785",
+  "verdict": "Matches record",
+  "why": "The Supreme Court's Friday order list says Hasan's \"application for stay of execution of sentence of death presented to Justice Gorsuch and by him referred to the Court is denied,\" and the docket shows the application was filed Dec. 2, with the government's response and Hasan's reply on Dec. 3, so Fox's account matches. The order gives no reasons and notes no dissents. Fox also reports that Hasan's ACLU lawyers filed a new habeas petition and stay motion in federal court in Kansas on Friday night, a separate track the Supreme Court order doesn't address and that we did not check, so whether the execution goes ahead Saturday could still depend on that filing.",
+  "what_would_change": "A later Supreme Court order vacating or modifying Friday's denial, or a correction to the order list or docket, would move the verdict. A stay from the Kansas district court or the 10th Circuit would not change what the Supreme Court did Friday, but it would change whether the execution proceeds as Fox described.",
+  "outlet": "Fox News Digital (Brittany Miller), Dec. 4, 2026",
+  "outlet_url": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution",
+  "script": "Fox News reports the Supreme Court on Friday denied Fort Hood shooter Nidal Hasan's emergency request to stay his execution, in a brief order on an application Justice Neil Gorsuch referred to the full court. We checked the court's order list and docket. The order says the application for a stay of execution, presented to Justice Gorsuch and referred by him to the court, is denied. The docket shows Hasan filed it Wednesday, with the government's response and his reply on Thursday. The order gives no reasons and notes no dissents. Fox also reports that Hasan's lawyers filed a new challenge in federal court in Kansas Friday night, a separate track the Supreme Court order doesn't address. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "Fox News: Supreme Court denies Nidal Hasan's bid to stay execution, Dec. 4, 2026",
+      "url": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution"
+    },
+    {
+      "title": "Supreme Court of the United States: Order in Pending Case, No. 26A785, Hasan v. Sergent, Dec. 4, 2026 (PDF)",
+      "url": "https://www.supremecourt.gov/orders/courtorders/120426zr_c18e.pdf"
+    },
+    {
+      "title": "Supreme Court of the United States: Docket for No. 26A785 (capital case), Hasan v. Sergent",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26a785.html"
+    }
+  ],
+  "read": "Order List (610 U.S.), Friday, Dec. 4, 2026, Order in Pending Case: \"26A785 HASAN, NIDAL M. V. SERGENT, COMMANDANT, USDB. The application for stay of execution of sentence of death presented to Justice Gorsuch and by him referred to the Court is denied.\" Docket 26A785 (Nidal Malik Hasan, Applicant v. Colonel Andrew Sergent, Commandant, United States Disciplinary Barracks; lower court: 10th Circuit, No. 26-3250): Dec. 2 application submitted to Justice Gorsuch; Dec. 3 response from respondent filed; Dec. 3 reply of applicant filed; Dec. 4 application referred to the Court; Dec. 4 denied. Counsel: Anna Marie Arceneaux (ACLU Foundation) for Hasan; Solicitor General D. John Sauer for respondent. Fox's reports of the 10th Circuit ruling, the new Kansas habeas filing and the Saturday 1 p.m. execution time: not checked against court records.",
+  "corrections": []
+},
+{
+  "id": "20261204-late-cnn",
+  "slot": "Late Check",
+  "aired_at": "2026-12-04T23:00:00-06:00",
+  "headline": "CNN says Judge Christopher Cooper will let the Trump administration close the Kennedy Center for two years of renovations, finding its board 'reasonably concluded' it needed to 'stanch the bleeding'; Cooper's 47-page opinion matches, says a separate order will follow, and leaves the renaming fight to a pending appeal",
+  "video_url": "",
+  "claim": "\"The Trump administration will be able to close the Kennedy Center for two years for renovations, a federal judge has said... But on Friday, Cooper said in an opinion that the center's board had satisfied those conditions by planning a limited closure for renovations and repairs.\" — Katelyn Polantz, Sunlen Serfaty, Abigail Hatting and Tierney Sneed, CNN, Dec. 4, 2026",
+  "source_url": "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling",
+  "record_url": "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv4480-125",
+  "record_title": "U.S. District Court for the District of Columbia, Beatty v. Trump, No. 25-cv-4480 (CRC), Memorandum Opinion (Dkt. 125), Judge Christopher R. Cooper, Dec. 4, 2026",
+  "verdict": "Matches record",
+  "why": "Cooper's Dec. 4 memorandum opinion says the board, after commissioning two outside studies, \"reasonably concluded the Center needs to stanch the bleeding, and that a full closure of the main building would best accomplish that goal,\" and ends: \"In deciding to partially close the Center for two years of renovations and repairs, the Board has now satisfied those requirements. The Court will not stand in its way.\" CNN's quotes and its description of a limited closure match; the opinion adds that \"a separate Order will issue\" to carry out the ruling, that the REACH pavilion stays open for limited events, and that the naming issues remain on appeal. Cooper also quotes the president's Sept. 15 post saying the renovation \"will not take place\" if the naming ruling goes against him, and warns that stalling the project as a protest could breach the board's trust duties, with a court-appointed receiver among the possible remedies.",
+  "what_would_change": "If the separate order Cooper said would follow keeps part of the injunction against closure in place, or the D.C. Circuit stays or reverses the ruling, the verdict would need updating. A revised opinion that changes the quoted language would too.",
+  "outlet": "CNN (Katelyn Polantz, Sunlen Serfaty, Abigail Hatting, Tierney Sneed), Dec. 4, 2026",
+  "outlet_url": "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling",
+  "script": "CNN reports a federal judge will now let the Trump administration close the Kennedy Center for two years of renovations, after blocking the closure earlier this year. We read Judge Christopher Cooper's forty-seven-page opinion, filed Friday. He writes that the center's board, after two outside studies, reasonably concluded the center needs to stanch the bleeding, and that a full closure of the main building is the best way to do it. A smaller pavilion stays open for limited events. Quote: the court will not stand in its way. The opinion says a separate order will follow, and the fight over putting President Trump's name on the center stays on appeal. Cooper also warns that stalling the repairs as a protest could breach the board's duties. Our verdict: matches the record.",
+  "sources": [
+    {
+      "title": "CNN: Judge allows Trump administration to close Kennedy Center for repairs, Dec. 4, 2026",
+      "url": "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling"
+    },
+    {
+      "title": "U.S. District Court for D.C.: Beatty v. Trump, No. 25-cv-4480, Memorandum Opinion (Dkt. 125), Dec. 4, 2026 (PDF)",
+      "url": "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv4480-125"
+    },
+    {
+      "title": "U.S. District Court for D.C.: Opinions — 2026 (court listing)",
+      "url": "https://ecf.dcd.uscourts.gov/cgi-bin/Opinions.pl?2026"
+    }
+  ],
+  "read": "Beatty v. Trump, No. 25-cv-4480 (CRC), Memorandum Opinion, Dec. 4, 2026 (47 pp.): \"Earlier this year, this Court preliminarily enjoined the implementation of a vote by the Board of Trustees ... to close the Center entirely over two years for congressionally funded renovations.\" \"The naming issues remain pending on appeal.\" \"The Center's REACH pavilion would remain open for limited artistic and educational activities.\" \"The salient point is that, based on solid new evidence, the Board reasonably concluded the Center needs to stanch the bleeding, and that a full closure of the main building would best accomplish that goal.\" Trump, Truth Social, Sept. 15, 2026, as quoted: repairs \"cannot begin until such time as the D.C. Circuit rules on the Board's approved name. If the ruling is a negative one ... the Reconstruction and Renovation of the Kennedy Center will not take place.\" \"The remedies for such a breach could potentially include the appointment of a receiver over the Center, which Representative Beatty urges but the Court has thus far stopped short of ordering.\" Delta's cost estimates: two-year closure about $285 million, four-year phased closure about $560 million; congressional appropriation roughly $257 million. \"Whoever deserves blame for the Center's current condition, dragging out the bloodletting over four years would likely make the patient worse, not better. A hard two-year reset may well be the better medicine.\" \"In deciding to partially close the Center for two years of renovations and repairs, the Board has now satisfied those requirements. The Court will not stand in its way. A separate Order will issue.\" Trump's 'BIG WIN' post quoted by CNN: not checked.",
+  "corrections": []
+},
+{
   "id": "20261204-evening",
   "slot": "Evening Check",
   "aired_at": "2026-12-04T17:30:00-06:00",
