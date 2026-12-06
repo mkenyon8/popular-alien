@@ -1,5 +1,124 @@
 [
   {
+    "id": "20261206-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-06T17:30:00-06:00",
+    "headline": "Trump says 'there is no real inflation, there is deflation' as he demands a 'giant' Fed rate cut; the Labor Department's latest price reports show consumer prices rose 0.4% in October after 0.6% in September, and 3.7% over the 12 months to September",
+    "video_url": "",
+    "claim": "\"U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! ... THERE IS NO REAL INFLATION, THERE IS DEFLATION. ... WE DON'T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE\" — President Donald Trump, Truth Social post, Sunday morning, Dec. 6, 2026 (as reported by NBC News; full text archived by trump.fm)",
+    "source_url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+    "record_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "record_title": "U.S. Bureau of Labor Statistics, \"Consumer Price Index — October 2026\" (USDL-26-1685, released Nov. 10, 2026), with \"Consumer Price Index — September 2026\" (USDL-26-1574, released Oct. 14, 2026)",
+    "verdict": "Contradicted",
+    "why": "Deflation means the overall price level is falling, and the government's own price data show the opposite: BLS's October report says the Consumer Price Index rose 0.4% in October after rising 0.6% in September, with prices excluding food and energy up 0.3% in each of August, September and October. Its September report puts the 12-month increase at 3.7%, up from 3.4% in August, and the only monthly drop BLS shows for 2026 is June's 0.4% dip. BLS can't publish a 12-month figure for October because it collected no October 2025 data during the 2025 funding lapse, but none of its published figures show prices falling overall.",
+    "what_would_change": "The November CPI report, due Dec. 10, or a string of later reports showing the overall price index falling month after month would support a deflation claim; a single negative month like June's would not. Trump's other claims in the post, that U.S. rates are higher than those of countries that 'would be bankrupt' without U.S. trade and that the housing market is 'dead' because of the Fed, weren't checked against a primary record.",
+    "outlet": "NBC News (Steve Kopack), Dec. 6, 2026 (quoting Trump's Truth Social post)",
+    "outlet_url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091",
+    "script": "President Trump went after the Federal Reserve again on Sunday morning, writing on Truth Social that interest rates are far too high and that the Fed needs to make a giant cut. Along the way, he wrote: there is no real inflation, there is deflation. Deflation means prices are falling across the economy. So we went to the Bureau of Labor Statistics, the government agency that tracks consumer prices. Its latest report says the Consumer Price Index rose four-tenths of a percent in October, after rising six-tenths of a percent in September. Over the twelve months ending in September, prices were up three point seven percent, faster than the year before. In all of 2026, the agency shows just one month when prices fell overall, June. The agency can't publish a yearly figure for October because of missing data from last year's shutdown, but nothing it has published shows prices falling. The next inflation report comes out Thursday. For now, the record says prices are rising, not falling. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "NBC News: Trump demands 'giant' Fed rate cut, days before an expected hike, Dec. 6, 2026",
+        "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+      },
+      {
+        "title": "trump.fm archive of Trump's Truth Social post (full text), posted Dec. 6, 2026, 9:15 a.m. CT",
+        "url": "https://trump.fm/post/ts_117740018274005457"
+      },
+      {
+        "title": "BLS: Consumer Price Index — October 2026 (USDL-26-1685), Nov. 10, 2026",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "title": "BLS: Consumer Price Index — September 2026 (USDL-26-1574), Oct. 14, 2026",
+        "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm"
+      }
+    ],
+    "read": "BLS, CPI October 2026 (Nov. 10, 2026): \"The Consumer Price Index for All Urban Consumers (CPI-U) increased 0.4 percent on a seasonally adjusted basis in October after rising 0.6 percent in September.\" \"The index for all items less food and energy rose 0.3 percent in October, as it did in September and August.\" Table A, all items, seasonally adjusted monthly changes: Apr. 2026 0.6; May 0.5; Jun. -0.4; Jul. 0.1; Aug. 0.4; Sep. 0.6; Oct. 0.4. \"BLS did not collect survey data for October 2025 because of a lapse in appropriations ... BLS cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable.\" BLS, CPI September 2026 (Oct. 14, 2026): \"The all items index rose 3.7 percent for the 12 months ending September, a larger increase than the 3.4-percent increase reported for the 12 months ending in August.\" Rate comparisons with other countries and housing-market claims: not checked against a public record.",
+    "corrections": []
+  },
+  {
+    "id": "20261206-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-06T17:30:00-06:00",
+    "headline": "Fox News quotes Sen. John Fetterman saying 'I've been the only Democrat to vote against shutting the government down'; Senate roll calls show he was the lone Democrat backing the House funding bill in the 2026 standoff, but in the fall 2025 shutdown Sen. Catherine Cortez Masto cast the same vote 14 times",
+    "video_url": "",
+    "claim": "\"I've been the only Democrat to vote against shutting the government down.\" — Sen. John Fetterman, D-Pa., on 'My View with Lara Trump,' as reported by Max Bacall, Fox News Digital, Dec. 6, 2026",
+    "source_url": "https://www.foxnews.com/media/fetterman-warns-democrats-against-eliminating-filibuster-party-prepares-take-power",
+    "record_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00537.htm",
+    "record_title": "U.S. Senate roll call votes on H.R. 5371 (119th Congress, 1st session, Sept. 19 to Nov. 10, 2025, including Vote No. 537, Oct. 1, 2025) and on H.R. 7147 (2nd session, Feb. 12 to Mar. 26, 2026, Votes No. 38, 39, 47, 54, 59, 71 and 74)",
+    "verdict": "Missing context",
+    "why": "The Senate's roll calls back Fetterman for 2026: on all seven votes to take up the House-passed funding bill H.R. 7147 between Feb. 12 and March 26, he was the only Democrat voting yes, and he was also the lone Democrat for the House stopgap on Sept. 19, 2025. But during the fall 2025 shutdown, Nevada Democrat Catherine Cortez Masto voted yes on all 14 votes to pass or advance that stopgap from Sept. 30 through Nov. 9, including two Fetterman missed, along with independent Angus King. On Nov. 9, five more Democrats joined them to advance the bill that ended the shutdown, so 'the only Democrat' holds for the 2026 fight, not for his whole record.",
+    "what_would_change": "If Fetterman meant only the 2026 funding fight, the record matches him and the verdict would move to 'Matches record'; a roll call showing Cortez Masto voted no on any of the fall 2025 votes would also change it. Separately, he voted no on a Jan. 29, 2026, motion to take up an earlier version of the full-year funding package, which failed 45-55 with no Democratic votes before a revised version passed 71-29 the next day; that vote isn't counted against him here. His filibuster comments are opinion and weren't checked.",
+    "outlet": "Fox News Digital (Max Bacall), Dec. 6, 2026",
+    "outlet_url": "https://www.foxnews.com/media/fetterman-warns-democrats-against-eliminating-filibuster-party-prepares-take-power",
+    "script": "On Fox News, Pennsylvania Senator John Fetterman warned his fellow Democrats against getting rid of the filibuster, and said this about government shutdowns: I've been the only Democrat to vote against shutting the government down. We pulled the Senate's official roll call votes. For this year, he's right. In February and March of 2026, the Senate voted seven times on taking up the House-passed funding bill, and every time, Fetterman was the only Democrat to vote yes. But go back to the shutdown in the fall of 2025. From September thirtieth to November ninth, Nevada Democrat Catherine Cortez Masto voted yes on all fourteen votes to pass or advance the House stopgap, the same way Fetterman did, and independent Angus King voted with them. Cortez Masto even voted yes twice when Fetterman wasn't there. And on November ninth, five more Democrats joined them to end that shutdown. So Fetterman was alone this year, but not the only one. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Fox News: Fetterman warns Democrats against eliminating filibuster as party prepares to take power, Dec. 6, 2026",
+        "url": "https://www.foxnews.com/media/fetterman-warns-democrats-against-eliminating-filibuster-party-prepares-take-power"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 119th Congress, 1st Session, Vote No. 537 (cloture on motion to proceed to H.R. 5371), Oct. 1, 2025",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00537.htm"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 119th Congress, 1st Session, Vote No. 610 (cloture on motion to proceed to H.R. 5371, upon reconsideration), Nov. 9, 2025",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00610.htm"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 119th Congress, 2nd Session, Vote No. 38 (cloture on motion to proceed to H.R. 7147), Feb. 12, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00038.htm"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 119th Congress, 2nd Session, Vote No. 74 (cloture on motion to proceed to H.R. 7147), Mar. 26, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00074.htm"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 119th Congress, 2nd Session, Vote No. 13 (cloture on motion to proceed to H.R. 7148), Jan. 29, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00013.htm"
+      }
+    ],
+    "read": "Senate roll calls, H.R. 5371 (\"A bill making continuing appropriations and extensions for fiscal year 2026\"): Vote 528, Sept. 19, 2025 (passage, rejected 44-48): Democrats voting yea: Fetterman only. Votes 535 (Sept. 30), 537 (Oct. 1), 543 (Oct. 3), 545 (Oct. 6), 551 (Oct. 8), 558 (Oct. 9), 571 (Oct. 14), 572 (Oct. 15), 573 (Oct. 16), 576 (Oct. 20), 581 (Oct. 22), 590 (Oct. 28), 603 (Nov. 4), all rejected: Cortez Masto (D-NV) Yea on each, King (I-ME) Yea on each; Fetterman Yea except Votes 571 and 576 (Not Voting). Vote 610, Nov. 9, 2025 (agreed to 60-40): Democratic and independent yeas: Cortez Masto, Durbin, Fetterman, Hassan, Kaine, King, Rosen, Shaheen. H.R. 7147 (\"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026\"): Votes 38 (Feb. 12, 2026), 39 (Feb. 24), 47 (Mar. 5), 54 (Mar. 12), 59 (Mar. 20), 71 (Mar. 25), 74 (Mar. 26), all rejected: Fetterman the only Democratic yea on each. H.R. 7148, Vote 13 (Jan. 29, 2026, rejected 45-55): Fetterman Nay, no Democratic yeas; Vote 20 (Jan. 30, 2026): H.R. 7148 as amended passed 71-29.",
+    "corrections": []
+  },
+  {
+    "id": "20261206-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-06T17:30:00-06:00",
+    "headline": "CNN says the Supreme Court struck down Arizona's last proof-of-citizenship voting requirement in a lopsided 2013 ruling, with Clarence Thomas and Samuel Alito the only dissenters, as a new Arizona case comes up Tuesday; the 2013 opinion and the court's docket match",
+    "video_url": "",
+    "claim": "\"The last time the Supreme Court reviewed an Arizona requirement that residents show proof of citizenship to register to vote, the justices struck it down. And the decision wasn't even close. But the two dissenting justices — Clarence Thomas and Samuel Alito — remain on the bench ... Their sway will be tested when a new Arizona mandate for citizenship documents comes before the court on Tuesday.\" — Joan Biskupic, CNN, Dec. 6, 2026",
+    "source_url": "https://www.cnn.com/2026/12/06/politics/alito-and-thomas-voting-proof-of-citizenship",
+    "record_url": "https://www.law.cornell.edu/supremecourt/text/12-71",
+    "record_title": "Supreme Court of the United States, Arizona v. Inter Tribal Council of Arizona, Inc., No. 12-71, 570 U.S. 1 (June 17, 2013), opinion and dissents (Cornell LII text); with the Supreme Court docket for No. 25-1017, Republican National Committee v. Mi Familia Vota",
+    "verdict": "Matches record",
+    "why": "The 2013 decision was 7-2: Justice Antonin Scalia wrote for the Court, joined by five colleagues and in part by Justice Anthony Kennedy, and 'Thomas, J., and Alito, J., filed dissenting opinions.' Thomas's dissent contains, word for word, the line CNN quotes, 'Both text and history confirm that States have the exclusive authority to set voter qualifications and to determine whether those qualifications are satisfied,' and the Supreme Court's docket shows RNC v. Mi Familia Vota 'SET FOR ARGUMENT on Tuesday, December 8, 2026.' 'Struck it down' is shorthand: the Court held that federal law barred Arizona from requiring people who register with the federal form, which covers federal elections, to submit proof of citizenship beyond what that form asks, and CNN's article goes on to explain that narrower scope.",
+    "what_would_change": "A change to the Dec. 8 argument date on the Court's docket would change the timing detail. CNN's other claims, including that Thomas and Alito were the only dissenters when the Court rejected a Postal Service mail-ballot screening plan in September and the characterization of the Justice Department's brief, weren't checked here.",
+    "outlet": "CNN (Joan Biskupic), Dec. 6, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/06/politics/alito-and-thomas-voting-proof-of-citizenship",
+    "script": "CNN's Joan Biskupic reports that the last time the Supreme Court looked at an Arizona rule requiring proof of citizenship to register to vote, the justices struck it down, and it wasn't close. The only two dissenters, she writes, were Clarence Thomas and Samuel Alito, who are both still on the court, and a new Arizona case comes before the justices on Tuesday. We read the 2013 decision, Arizona versus Inter Tribal Council. It was seven to two. Justice Antonin Scalia wrote for the majority, and the opinion says Justices Thomas and Alito filed dissents. CNN quotes Thomas's dissent saying states have the exclusive authority to set voter qualifications, and that line is in the opinion word for word. The Supreme Court's own docket shows the new case, Republican National Committee versus Mi Familia Vota, set for argument on Tuesday, December eighth. One thing to know: the 2013 ruling was about the federal registration form for federal elections, and CNN explains that further down. Our verdict: matches record.",
+    "sources": [
+      {
+        "title": "CNN: Proof of citizenship case puts Thomas and Alito's influence to the test, Dec. 6, 2026",
+        "url": "https://www.cnn.com/2026/12/06/politics/alito-and-thomas-voting-proof-of-citizenship"
+      },
+      {
+        "title": "Arizona v. Inter Tribal Council of Arizona, Inc., No. 12-71 (2013), full text with dissents (Cornell LII)",
+        "url": "https://www.law.cornell.edu/supremecourt/text/12-71"
+      },
+      {
+        "title": "Arizona v. Inter Tribal Council of Arizona, Inc., No. 12-71 (2013), slip opinion PDF (Cornell LII)",
+        "url": "https://www.law.cornell.edu/supct/pdf/12-71.pdf"
+      },
+      {
+        "title": "Supreme Court of the United States: Docket for No. 25-1017, Republican National Committee v. Mi Familia Vota",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html"
+      }
+    ],
+    "read": "Arizona v. Inter Tribal Council of Arizona, Inc., 570 U.S. 1 (June 17, 2013), syllabus: \"Scalia, J., delivered the opinion of the Court, in which Roberts, C. J., and Ginsburg, Breyer, Sotomayor, and Kagan, JJ., joined, and in which Kennedy, J., joined in part. Kennedy, J., filed an opinion concurring in part and concurring in the judgment. Thomas, J., and Alito, J., filed dissenting opinions.\" Thomas, J., dissenting: \"Both text and history confirm that States have the exclusive authority to set voter qualifications and to determine whether those qualifications are satisfied.\" Thomas would leave Arizona \"free to request whatever additional information it determines is necessary to ensure that voters meet the qualifications it has the constitutional authority to establish.\" Opinion of the Court: \"The National Voter Registration Act requires States to 'accept and use' a uniform federal form to register voters for federal elections.\" Supreme Court docket, No. 25-1017 (Republican National Committee v. Mi Familia Vota): \"Petition GRANTED\" (June 29, 2026); \"SET FOR ARGUMENT on Tuesday, December 8, 2026.\" Thomas's and Alito's ages, the September Postal Service order and the Pennsylvania mail-ballot filing: not checked here.",
+    "corrections": []
+  },
+  {
     "id": "20261206-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-06T11:30:00-06:00",
