@@ -1,5 +1,120 @@
 [
   {
+    "id": "20261206-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-06T11:30:00-06:00",
+    "headline": "Trump says he won the 2020 election but 'just wasn't given credit for it,' and that he won 2024 with all seven swing states and 312 electoral votes to 226; the National Archives' certified count matches his 2024 numbers, but it shows Joe Biden won 2020, 306 to 232",
+    "video_url": "",
+    "claim": "\"she was right, I did win, but just wasn't given credit for it, but I also won in 2024, obtaining seven out of seven Swing States ... the first Republican in decades to win the Popular Vote, by a lot, the Electoral College, 312 to 226\" — President Donald Trump, Truth Social post attacking James Carville, Friday night, Dec. 4, 2026 (as reported by HuffPost; full text archived by trump.fm)",
+    "source_url": "https://www.huffpost.com/entry/donald-trump-james-carville-truth-social-rant_n_6b138b46e4b0a71739b21882",
+    "record_url": "https://www.archives.gov/electoral-college/2020",
+    "record_title": "National Archives (Office of the Federal Register), \"2020 Electoral College Results,\" with \"2024 Electoral College Results\" and the Federal Election Commission's official \"Federal Elections 2024\" presidential results",
+    "verdict": "Contradicted",
+    "why": "The National Archives' 2020 Electoral College results list Joseph R. Biden Jr. as the winner with 306 electoral votes to Donald J. Trump's 232, and note that objections to Arizona's and Pennsylvania's votes were not sustained, 'so all votes were counted.' Trump's 2024 numbers do hold up: the Archives and the FEC record 312 electoral votes to Kamala Harris's 226, including all of Arizona, Georgia, Michigan, Nevada, North Carolina, Pennsylvania and Wisconsin. He did win the 2024 popular vote, but the FEC's count puts it at 77,302,580 to 75,017,613, about 49.8% to 48.3% of all votes cast, which is a plurality, not a majority.",
+    "what_would_change": "A certified record showing a different 2020 Electoral College result would change the verdict; no such record exists in the Archives. Trump's claims about '86% of American Counties,' '2700 to 525' and every county shifting right, and his claim that he would have won the midterms, weren't checked here.",
+    "outlet": "HuffPost, Dec. 5, 2026 (quoting Trump's Truth Social post)",
+    "outlet_url": "https://www.huffpost.com/entry/donald-trump-james-carville-truth-social-rant_n_6b138b46e4b0a71739b21882",
+    "script": "In a late-night Truth Social post attacking James Carville, President Trump wrote that he did win the twenty twenty election but just wasn't given credit for it. He added that in twenty twenty-four he won seven of seven swing states, won the popular vote by a lot, and won the Electoral College three hundred twelve to two hundred twenty-six. We checked the National Archives, which keeps the official Electoral College record, and the Federal Election Commission. The twenty twenty-four numbers hold up: three hundred twelve to two hundred twenty-six, with all seven swing states. His popular vote win was about forty-nine point eight percent to forty-eight point three, a plurality. But the Archives' twenty twenty record shows Joe Biden won, three hundred six electoral votes to Trump's two hundred thirty-two, and says all the votes were counted. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "HuffPost: Trump Rages Against James Carville In Truly Unhinged Late-Night Social Media Rant, Dec. 5, 2026",
+        "url": "https://www.huffpost.com/entry/donald-trump-james-carville-truth-social-rant_n_6b138b46e4b0a71739b21882"
+      },
+      {
+        "title": "trump.fm archive of Trump's Truth Social post (full text), posted Dec. 4, 2026, 9:46 p.m. CT",
+        "url": "https://trump.fm/post/ts_117731648885154683"
+      },
+      {
+        "title": "National Archives: 2020 Electoral College Results",
+        "url": "https://www.archives.gov/electoral-college/2020"
+      },
+      {
+        "title": "National Archives: 2024 Electoral College Results",
+        "url": "https://www.archives.gov/electoral-college/2024"
+      },
+      {
+        "title": "Federal Election Commission: Federal Elections 2024, presidential general election results (PDF)",
+        "url": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.pdf"
+      }
+    ],
+    "read": "National Archives, 2020 Electoral College Results: \"President Joseph R. Biden Jr. [D] Main Opponent Donald J. Trump [R] Electoral Vote Winner: 306 Main Opponent: 232 Total/Majority: 538/270.\" \"During the electoral vote count, objections were filed with respect to the Arizona and Pennsylvania electoral votes, but neither House sustained the objection, so all votes were counted.\" National Archives, 2024 Electoral College Results: \"President Donald J. Trump [R] Main Opponent Kamala D. Harris [D] Electoral Vote Winner: 312 Main Opponent: 226.\" FEC, 2024 presidential general election results: electoral votes for Trump in AZ 11, GA 16, MI 15, NV 6, NC 16, PA 19, WI 10; \"Total: 538 312 226\"; popular vote totals: Trump 77,302,580; Harris 75,017,613; total votes 155,238,302 (Trump 49.80%, Harris 48.32%, computed).",
+    "corrections": []
+  },
+  {
+    "id": "20261206-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-06T11:30:00-06:00",
+    "headline": "Fox News says the Trump administration has pulled more than 35,000 truck drivers off the road for failing English checks, and that the White House announced Friday that it had canceled more than 31,000 improperly issued licenses, purged 10,000-plus training schools and made 5,000-plus arrests; the White House's Dec. 4 release matches every figure",
+    "video_url": "",
+    "claim": "\"The Trump administration has pumped the brakes on more than 35,000 truck drivers who failed English proficiency checks ... The White House announced Friday that the administration had also canceled more than 31,000 commercial driver's licenses (CDLs) it deemed improperly issued, removed more than 10,000 driver training schools it labeled fraudulent and made more than 5,000 CDL-related arrests in its immigration enforcement crackdown.\" — Elaine Mallon, Fox News Digital, Dec. 5, 2026",
+    "source_url": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown",
+    "record_url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/",
+    "record_title": "The White House, \"Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America's Highways,\" release dated Dec. 4, 2026",
+    "verdict": "Matches record",
+    "why": "The White House release, dated Friday, Dec. 4, says the administration 'has pulled more than 35,000 drivers out of service for failing basic English tests, canceled more than 31,000 illegally issued licenses, purged more than 10,000 sham driver training schools, and made more than 5,000 arrests tied to illegal aliens with commercial licenses.' It also backs Fox's details on more than 110 trucking schools removed and more than 200 electronic logging devices pulled, and the five states it names. Fox correctly describes the 35,000 as drivers placed out of service, which is different from losing a license, and notes the administration didn't say how many were in the country illegally.",
+    "what_would_change": "FMCSA roadside-inspection data or a DOT tally showing different totals would change this; these are the administration's own figures, and this check confirms that Fox reported them accurately, not the underlying counts. Fox's figures on California funding withheld ($40 million and $160 million) and Barrs's Thursday quotes weren't checked against a primary record.",
+    "outlet": "Fox News Digital (Elaine Mallon), Dec. 5, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown",
+    "script": "Fox News reports that the Trump administration has pumped the brakes on more than thirty-five thousand truck drivers who failed English proficiency checks. Fox says the White House announced Friday that it had also canceled more than thirty-one thousand commercial driver's licenses it considered improperly issued, removed more than ten thousand driver training schools and made more than five thousand arrests. We read the White House release, dated Friday, December fourth. It uses the same numbers: more than thirty-five thousand drivers pulled out of service for failing English tests, more than thirty-one thousand licenses canceled, more than ten thousand schools purged, and more than five thousand arrests. Fox gets one detail right that's easy to miss: being put out of service at a roadside stop isn't the same as losing a license. These are the administration's own figures, and Fox reports them accurately. Our verdict: matches record.",
+    "sources": [
+      {
+        "title": "Fox News: Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown, Dec. 5, 2026",
+        "url": "https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown"
+      },
+      {
+        "title": "The White House: Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America's Highways, Dec. 4, 2026",
+        "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/"
+      },
+      {
+        "title": "Overdrive: '31,000 illegal non-domiciled CDLs' canceled, 5K drivers arrested: DOT, DHS, Dec. 3, 2026 (updated Dec. 5)",
+        "url": "https://www.overdriveonline.com/regulations/article/16579893/31k-nondomiciled-cdls-canceled-5k-drivers-arrested-dot-dhs"
+      }
+    ],
+    "read": "White House release, Dec. 4, 2026: \"This Administration has pulled more than 35,000 drivers out of service for failing basic English tests, canceled more than 31,000 illegally issued licenses, purged more than 10,000 sham driver training schools, and made more than 5,000 arrests tied to illegal aliens with commercial licenses.\" \"The Trump Administration ordered the removal of more than 110 trucking schools tied to more than 5,000 drivers who failed basic English proficiency tests and removed more than 200 electronic logging devices from its registry.\" \"Gavin Newsom's California issued more than 20,000 commercial driver's licenses to foreign drivers in violation of federal rules\"; also names New York, Illinois, Minnesota and Massachusetts. \"President Trump's April 2025 executive order made English proficiency 'a non-negotiable safety requirement for professional drivers.'\"",
+    "corrections": []
+  },
+  {
+    "id": "20261206-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-06T11:30:00-06:00",
+    "headline": "CNN says Democrat Pat Moore raised $2.5 million from Oct. 15 to Nov. 22 for Louisiana's 5th District House runoff, nearly six times what Republican Gabe Firment raised; their pre-runoff FEC reports show $2,536,003 for Moore and $455,443 for Firment, about 5.6 times as much",
+    "video_url": "",
+    "claim": "\"Democrats also see upset potential in the 5th District, where Democratic state Rep. Pat Moore recently posted a massive fundraising haul. She raised $2.5 million from October 15 through November 22, nearly six times what GOP opponent Gabe Firment, another state representative, raised, according to campaign finance reports.\" — CNN, \"Louisiana House runoffs will be final test of the blue wave,\" Dec. 4, 2026",
+    "source_url": "https://www.cnn.com/2026/12/04/politics/louisiana-house-runoffs-final-test-blue-wave",
+    "record_url": "https://docquery.fec.gov/pdf/073/202611309945560073/202611309945560073.pdf",
+    "record_title": "Pat Moore For Congress (C00958702), FEC Form 3, 12-Day Pre-Election Report for the Dec. 12, 2026 Louisiana runoff, covering Oct. 15–Nov. 22, 2026, filed Nov. 30, 2026; with Firment for Congress (C00954875) report for the same period",
+    "verdict": "Matches record",
+    "why": "Moore's pre-runoff report to the Federal Election Commission covers Oct. 15 through Nov. 22, 2026, and shows $2,536,003.37 in total receipts, nearly all of it ($2,535,153.37) from individuals. Firment's report for the same period shows $455,442.77 in total receipts, so Moore raised about 5.6 times as much, or about 5.8 times by contributions alone. That fits CNN's 'nearly six times.'",
+    "what_would_change": "Amended FEC reports changing either total would change this. CNN's other figures, including the $1.2 million in Republican ad spending in the 6th District that it attributes to AdImpact, weren't checked.",
+    "outlet": "CNN, Dec. 4, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/04/politics/louisiana-house-runoffs-final-test-blue-wave",
+    "script": "CNN, previewing Louisiana's two House runoffs on December twelfth, reports that Democratic state Representative Pat Moore raised two and a half million dollars between October fifteenth and November twenty-second in the Fifth District, nearly six times what her Republican opponent, state Representative Gabe Firment, raised. We pulled both campaigns' pre-runoff reports from the Federal Election Commission, which cover that exact period. Moore's campaign reports two million, five hundred thirty-six thousand dollars in receipts, almost all of it from individual donors. Firment's campaign reports about four hundred fifty-five thousand dollars. That works out to about five and a half times as much, or close to six times if you count only contributions. The district would have backed President Trump by more than thirty points in twenty twenty-four, according to CNN, so money isn't everything. But the fundraising numbers check out. Our verdict: matches record.",
+    "sources": [
+      {
+        "title": "CNN: Louisiana House runoffs will be final test of the blue wave, Dec. 4, 2026",
+        "url": "https://www.cnn.com/2026/12/04/politics/louisiana-house-runoffs-final-test-blue-wave"
+      },
+      {
+        "title": "FEC: Pat Moore For Congress, 12-Day Pre-Runoff Report, Oct. 15–Nov. 22, 2026 (PDF)",
+        "url": "https://docquery.fec.gov/pdf/073/202611309945560073/202611309945560073.pdf"
+      },
+      {
+        "title": "FEC: Firment for Congress, 12-Day Pre-Runoff Report, Oct. 15–Nov. 22, 2026 (PDF)",
+        "url": "https://docquery.fec.gov/pdf/365/202611309945572365/202611309945572365.pdf"
+      },
+      {
+        "title": "FEC committee page: Pat Moore For Congress (C00958702)",
+        "url": "https://www.fec.gov/data/committee/C00958702/"
+      },
+      {
+        "title": "FEC committee page: Firment for Congress (C00954875)",
+        "url": "https://www.fec.gov/data/committee/C00954875/"
+      }
+    ],
+    "read": "Pat Moore For Congress, FEC Form 3 (12-Day Pre-Election, Runoff, Dec. 12, 2026, LA-05), \"Covering Period 10 15 2026 through 11 22 2026,\" filed 11/30/2026: total receipts this period $2,536,003.37; contributions from individuals $2,535,153.37; cash on hand at close $1,791,760.12. Firment for Congress, FEC Form 3, same covering period: total receipts this period $455,442.77; total contributions $433,588.50 (individuals $297,588.50; other political committees $136,000.00); cash on hand at close $282,855.67. Ratios (computed): receipts 5.57x; contributions 5.85x.",
+    "corrections": []
+  },
+  {
     "id": "20261205-reframe-cnbc-bolton-sentenced-six-months",
     "slot": "ReFrame",
     "lead": true,
