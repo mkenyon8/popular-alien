@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261205-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-05T23:00:00-06:00",
+    "headline": "Sen. Bernie Sanders says nearly 7,000 people have gotten measles, 15 have died including 7 children, the U.S. lost its elimination status and the CDC just issued its first measles health alert in over a year; CDC's records back the cases, the lost status and the alert, but the agency counts 12 deaths this year, not 15",
+    "video_url": "",
+    "claim": "\"Under Secretary Kennedy: - Nearly 7,000 people have gotten measles. - 15 people with measles have died, including 7 children. - The US lost its measles elimination status. Don't worry. The CDC finally issued its first health alert on measles in over a year. Unacceptable.\" — Sen. Bernie Sanders (I-Vt.), X post from his official @SenSanders account, Dec. 5, 2026 (about 164,000 views by late evening)",
+    "source_url": "https://x.com/SenSanders/status/2129325915973001502",
+    "record_url": "https://www.cdc.gov/han/php/notices/han00534.html",
+    "record_title": "Centers for Disease Control and Prevention, Health Alert Network Health Advisory CDCHAN-00534, \"Ongoing Measles Transmission in the United States: Guidance on Prevention, Case Identification, and Reporting\" (Dec. 4, 2026), with CDC's \"Measles Cases and Outbreaks\" page (updated Dec. 4, 2026) and the previous measles advisory, CDCHAN-00522 (March 7, 2025)",
+    "verdict": "Missing context",
+    "why": "CDC's Dec. 4 health advisory says 6,943 measles cases had been confirmed in 2026 as of Dec. 3, the most in a single year since 1991, and that the Pan American Health Organization ruled in November that the U.S. no longer holds elimination status; the previous measles advisory, CDCHAN-00522, came out March 7, 2025, so 'first in over a year' holds up (it was about 21 months). The death count is where it gets murky: CDC's measles page lists 12 deaths in 2026 and calls that number 'subject to change,' while 15 is the total state health departments have reported, a gap CDC says it is trying to close with a standard definition of a measles death. Sanders also frames all of this as 'under Secretary Kennedy,' but his case and death figures are 2026-only; counting 2025, when Kennedy was also in office, CDC adds 2,289 more cases and 3 more deaths.",
+    "what_would_change": "If CDC updated its count to recognize 15 or more 2026 measles deaths, the verdict would move to 'Matches record.' A CDC measles advisory issued between March 2025 and December 2026 would undercut the 'first in over a year' claim. The figure of 7 children comes from state reports and wasn't checked against each state's release, since CDC doesn't publish ages for measles deaths.",
+    "outlet": "X post by Sen. Bernie Sanders (@SenSanders), Dec. 5, 2026",
+    "outlet_url": "https://x.com/SenSanders/status/2129325915973001502",
+    "script": "Senator Bernie Sanders posted that under Health Secretary Kennedy, nearly seven thousand people have gotten measles, fifteen people with measles have died, including seven children, the U.S. lost its measles elimination status, and the CDC finally issued its first measles health alert in over a year. We checked the CDC's own records. Its new health advisory, sent December fourth, says six thousand nine hundred forty-three cases have been confirmed this year, the most since nineteen ninety-one, and that the Pan American Health Organization ruled in November that the U.S. is no longer measles-free. The CDC's last measles advisory went out in March twenty twenty-five, so 'over a year' is right. The death toll is murkier. Fifteen is what state health departments have reported, but the CDC's official count is twelve, and the agency says that number could change. And those figures cover only this year, even though Kennedy has been in charge since early twenty twenty-five, when there were more than two thousand cases and three deaths. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "X: Sen. Bernie Sanders (@SenSanders), post on measles, Dec. 5, 2026",
+        "url": "https://x.com/SenSanders/status/2129325915973001502"
+      },
+      {
+        "title": "CDC Health Alert Network: Ongoing Measles Transmission in the United States (CDCHAN-00534), Dec. 4, 2026",
+        "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+      },
+      {
+        "title": "CDC: Measles Cases and Outbreaks, updated Dec. 4, 2026",
+        "url": "https://www.cdc.gov/measles/data-research/index.html"
+      },
+      {
+        "title": "CDC Health Alert Network: Expanding Measles Outbreak in the United States and Guidance for the Upcoming Travel Season (CDCHAN-00522), March 7, 2025",
+        "url": "https://www.cdc.gov/han/php/notices/han00522.html"
+      }
+    ],
+    "read": "CDCHAN-00534 (Dec. 4, 2026): \"the Pan American Health Organization (PAHO) determined in November 2026 that the United States no longer holds measles elimination status. As of December 3, 2026, nearly 7,000 confirmed measles cases have been reported by 47 jurisdictions across the United States since the start of 2026; the highest number of cases reported in a single year since 1991.\" Also: \"In 2025, 2,289 confirmed measles cases were reported\"; \"As of December 3, 2026, 6,943 confirmed measles cases had been reported by 47 U.S. jurisdictions in 2026\"; \"Several measles-associated deaths have been reported in both 2025 and 2026.\" CDC Measles Cases and Outbreaks (updated Dec. 4, 2026): U.S. Deaths, 2026: \"12*\"; \"*This number is subject to change; CDC will update its reporting as additional information becomes available and relevant reviews are completed.\" \"CDC is also working with the Council of State and Territorial Epidemiologists (CSTE) to develop a standardized case definition for deaths due to measles.\" \"sustained measles spread (lasting at least 12 months) in the United States led to losing elimination status in 2026.\" Prior measles advisory: CDCHAN-00522, \"Expanding Measles Outbreak in the United States and Guidance for the Upcoming Travel Season,\" March 7, 2025. 2025 deaths: three (two children in Texas, one adult in New Mexico), per CDC's 2025 reporting. State-reported 2026 total of 15 deaths and 'at least seven' children: from state health department reports, not CDC; not checked state by state.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-05T23:00:00-06:00",
+    "headline": "Fox News says Trump's D.C. Safe and Beautiful Task Force has passed 20,000 arrests, including 46 homicide suspects, and seized more than 2,400 illegal guns; the U.S. Marshals Service's Nov. 30 release matches, counting 20,095 arrests since August 2025",
+    "video_url": "",
+    "claim": "\"The Christmas tradition comes as President Donald Trump's Safe and Beautiful Task Force has surpassed 20,000 arrests, seized thousands of illegal firearms and located 32 missing children, according to figures provided by the White House.\" Also: \"According to figures provided by the White House, authorities have arrested 46 homicide suspects, made more than 4,000 drug-related arrests and seized more than 2,400 illegal firearms as part of the effort.\" — Jasmine Baehr, Fox News Digital, Dec. 5, 2026",
+    "source_url": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
+    "record_url": "https://www.usmarshals.gov/news/press-release/dc-safe-and-beautiful-task-force-marks-another-milestone-20000-arrests",
+    "record_title": "U.S. Marshals Service, Office of Public Affairs, \"D.C. Safe and Beautiful Task Force Marks Another Milestone with 20,000 Arrests\" (press release, Nov. 30, 2026)",
+    "verdict": "Matches record",
+    "why": "The Marshals Service, which leads the task force, said Nov. 30 that it has made 20,095 arrests since the surge began in August 2025, including 46 for homicide, and seized 2,407 illegal firearms, matching Fox's 'surpassed 20,000,' '46 homicide suspects' and 'more than 2,400 illegal firearms.' The release also quotes the same White House statement from spokeswoman Lauren Bis that Fox runs. Two of Fox's White House figures, more than 4,000 drug arrests and 32 missing children found, aren't in the release, and the total counts every arrest by more than 20 federal and local agencies over about 16 months, not only violent crime.",
+    "what_would_change": "A Marshals Service or Justice Department revision putting cumulative task-force arrests below 20,000, or homicide arrests or gun seizures below Fox's figures, would change the verdict. The drug-arrest and missing-children numbers rest on White House figures we couldn't find in a public record, and the article's point about lower crime wasn't rated.",
+    "outlet": "Fox News Digital (Jasmine Baehr), Dec. 5, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
+    "script": "Fox News reports that President Trump's D.C. Safe and Beautiful Task Force has passed twenty thousand arrests, including forty-six homicide suspects, and has seized more than twenty-four hundred illegal firearms, citing figures from the White House. We checked the U.S. Marshals Service, which leads the task force. Its November thirtieth press release says the task force has made twenty thousand ninety-five arrests since the surge began in August twenty twenty-five, including forty-six for homicide, and has seized two thousand four hundred seven illegal guns. That matches Fox. Two other White House numbers in the story, more than four thousand drug arrests and thirty-two missing children found, aren't in the Marshals' release. And keep in mind that the twenty thousand covers every arrest by more than twenty agencies over about sixteen months. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests, Dec. 5, 2026",
+        "url": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests"
+      },
+      {
+        "title": "U.S. Marshals Service: D.C. Safe and Beautiful Task Force Marks Another Milestone with 20,000 Arrests, Nov. 30, 2026",
+        "url": "https://www.usmarshals.gov/news/press-release/dc-safe-and-beautiful-task-force-marks-another-milestone-20000-arrests"
+      }
+    ],
+    "read": "U.S. Marshals Service (Nov. 30, 2026): \"The Make D.C. Safe and Beautiful (DCSB) Task Force surge operation has reached another milestone with over 20,000 cumulative arrests since the operation began in August 2025.\" \"Since the launch of the D.C. Safe and Beautiful Task Force, law enforcement has made 20,095 arrests, including 46 for homicide, 2,074 for firearms violations and 56 for sex offenses. Of those arrested, 797 were juveniles and 97 were known gang members. The task force has seized 2,407 illegal firearms.\" Quotes White House spokesperson Lauren Bis: \"The President's Safe and Beautiful Task Force has now made more than 20,000 arrests including murderers, sex offenders, drug traffickers and other violent criminals.\" Fox's \"more than 4,000 drug-related arrests\" and \"32 missing children\": attributed to the White House; not in the USMS release; not checked.",
+    "corrections": []
+  },
+  {
+    "id": "20261205-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-05T23:00:00-06:00",
+    "headline": "CNN says the U.S. military is investigating the downing of an F-16 near the Strait of Hormuz as possible friendly fire, and that it announced Friday night that it rescued the pilot after an ejection near Oman; CENTCOM's post matches and says the cause is under investigation, but it doesn't mention friendly fire",
+    "video_url": "",
+    "claim": "\"The US military is investigating the downing of an American fighter jet in the Strait of Hormuz as a potential friendly fire incident, three US officials told CNN on Saturday.\" Also: \"The US military announced the incident Friday night in a post on social media: 'CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman.'\" — Natasha Bertrand, Zachary Cohen, Katie Bo Lillis and Aleena Fayaz, CNN, Dec. 4, 2026 (updated Dec. 5)",
+    "source_url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+    "record_url": "https://x.com/CENTCOM/status/2129056897227743381",
+    "record_title": "U.S. Central Command (@CENTCOM), official statement posted on X, Dec. 4, 2026, 9:34 p.m. CT (03:34 UTC Dec. 5)",
+    "verdict": "Matches record",
+    "why": "CENTCOM's official post, made at 9:34 p.m. CT Friday, reads word for word as CNN quotes it: 'CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman.' It adds that 'the exact cause of the incident is under investigation' and that the pilot 'remains in good condition,' which fits CNN's report of an investigation and Trump's 'good shape.' The statement doesn't say the jet was shot down or mention friendly fire; that part of CNN's report rests on three unnamed U.S. officials, and we can't check it against a public record.",
+    "what_would_change": "A CENTCOM or Air Force finding that rules out friendly fire, or a corrected statement that changes the date, location or the pilot's condition, would change the verdict. Iran's competing claims, from IRIB, Tasnim and Mehr, and the IRGC's claim to have seized a U.S. drone boat weren't verified.",
+    "outlet": "CNN (Natasha Bertrand, Zachary Cohen, Katie Bo Lillis, Aleena Fayaz), Dec. 4, 2026, updated Dec. 5",
+    "outlet_url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+    "script": "CNN reports that the U.S. military is investigating the loss of an F-16 fighter jet near the Strait of Hormuz as a possible friendly-fire incident, citing three U.S. officials, and that the military announced Friday night that it had rescued the pilot after an emergency ejection near the coast of Oman. We checked U.S. Central Command's official statement. Posted at nine thirty-four Friday night Central time, it says, word for word, that CENTCOM forces rescued a U.S. Air Force F-16 pilot on December fourth following an emergency ejection near the coast of Oman. It adds that the exact cause is under investigation and that the pilot is in good condition. What it doesn't say is anything about friendly fire or a shootdown. That part comes only from officials who spoke to CNN without being named, so we can't check it against the record. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident, Dec. 4, 2026 (updated Dec. 5)",
+        "url": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued"
+      },
+      {
+        "title": "X: U.S. Central Command (@CENTCOM), statement on F-16 pilot rescue, Dec. 4, 2026",
+        "url": "https://x.com/CENTCOM/status/2129056897227743381"
+      }
+    ],
+    "read": "CENTCOM on X (posted 2026-12-05T03:34:54Z = Dec. 4, 9:34 p.m. CT): \"CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman. The exact cause of the incident is under investigation. The pilot remains in good condition.\" CNN: \"The US military announced the incident Friday night in a post on social media: 'CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman.'\" Friendly-fire assessment: attributed to three unnamed U.S. officials; not in CENTCOM's statement. Iranian state media claims: not verified.",
+    "corrections": []
+  },
+  {
     "id": "20261205-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-05T17:30:00-06:00",
