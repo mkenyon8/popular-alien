@@ -1,5 +1,40 @@
 [
   {
+    "id": "20261205-reframe-cnbc-bolton-sentenced-six-months",
+    "slot": "ReFrame",
+    "lead": true,
+    "aired_at": "2026-12-06T09:03:12-06:00",
+    "label": "Story of the Day",
+    "claim": "John Bolton sentenced to six months in prison for retaining defense information; Trump calls him a 'total sleazebag'",
+    "outlet": "CNBC",
+    "outlet_url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "source_url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "record_url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "record_title": "CNBC, “John Bolton sentenced to six months in prison for retaining defense information; Trump calls him a 'total sleazebag',” Dec. 4, 2026",
+    "read": "CNBC reports that former national security adviser John Bolton, 78, was sentenced in federal court in Greenbelt, Maryland, to six months in prison and a $2.25 million fine for retaining national defense information after leaving the Trump White House in 2019. He pleaded guilty in June to one count out of 18 and forfeited his federal pension and health coverage. Bolton admitted it, apologized, and got six months, far below the five years prosecutors wanted. Trump's victory lap swaps a legal standard for a personal insult, and it's a standard his own classified-documents history makes awkward to apply. President Trump gets a D+: ad hominem. He posted that Bolton, \"a total sleazebag,\" got what he deserved because he \"did not serve our Country well.\" The facts in the post are right, but the sentence was for retaining classified information, not for being a bad person. Bolton and his lawyer, Abbe Lowell, get a C: the apology in court was direct and took ownership, which counts, but calling it a mistake softens what the Justice Department describes, Top Secret material sent over personal email to family, and a hack he reported without saying what the account held. CNBC earns an A-: it is accurate, balanced and well sourced, letting every side speak, but it doesn't note that Bolton had called the charges politically motivated, even though the investigation began under President Biden. Graded C across 3 arguments (President Trump D+; John Bolton and his lawyer, Abbe Lowell C; CNBC A-). Scorecard: 33% valid, 33% cogent, 33% supported, 80% fallacy-free.",
+    "grade": "C",
+    "scores": {
+      "valid": 33,
+      "cogent": 33,
+      "supported": 33,
+      "fallacy_free": 80
+    },
+    "why": "Bolton admitted it, apologized, and got six months, far below the five years prosecutors wanted. Trump's victory lap swaps a legal standard for a personal insult, and it's a standard his own classified-documents history makes awkward to apply. Key question: If keeping classified documents after leaving the White House means 'this is what should happen,' what standard applied to the boxes at Mar-a-Lago?",
+    "sources": [
+      {
+        "title": "CNBC, “John Bolton sentenced to six months in prison for retaining defense information; Trump calls him a 'total sleazebag',” Dec. 4, 2026",
+        "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261205-bolton-sentenced-six-months-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261205-bolton-sentenced-six-months-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... CNBC reports: John Bolton sentenced to six months in prison for retaining defense information; Trump calls him a 'total sleazebag'.\nLet's grade the headline.\nHere's the question worth asking. If keeping classified documents after leaving the White House means 'this is what should happen,' what standard applied to the boxes at Mar-a-Lago?\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261206-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-06T06:30:00-06:00",
