@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261207-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-07T11:30:00-06:00",
+    "headline": "New York Gov. Kathy Hochul says 706 of America's largest profitable corporations paid an effective federal income tax rate of just 10.4% in 2025, the lowest in four decades, that 114 owed no current federal income tax, and that Trump's 2017 rate cut saved them $263 billion; the Institute on Taxation and Economic Policy report she cites matches every figure",
+    "video_url": "",
+    "claim": "\"According to the Institute on Taxation and Economic Policy, 706 of America’s largest profitable corporations paid an effective federal income tax rate of just 10.4 percent in 2025, the lowest the institute has recorded in four decades. The 2017 rate reduction alone saved these companies an estimated $263 billion last year, and 114 of them reported owing no current federal income tax at all.\" — New York Gov. Kathy Hochul, op-ed in the New York Post, Dec. 7, 2026",
+    "source_url": "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/",
+    "record_url": "https://itep.org/wp-content/uploads/After-Two-Rounds-of-Trump-Tax-Cuts-Corporate-America-Paid-Less-Than-Ever-in-2025.pdf",
+    "record_title": "Institute on Taxation and Economic Policy, \"After Two Rounds of Trump Tax Cuts, Corporate America Paid Less Than Ever in 2025\" (Matthew Gardner, Steve Wamhoff, Joe Hughes and Spandan Marasini, policy report, October 2026)",
+    "verdict": "Matches record",
+    "why": "ITEP's October 2026 report says the 706 Fortune 1000 or S&P 500 companies it could analyze paid current federal income taxes equal to 10.4% of their $1.88 trillion in U.S. profits in 2025, calling it 'the lowest effective rate that ITEP has uncovered in over 40 years'; it also says 114 of them paid no current federal income tax and that they saved another $263 billion from the 2017 cut in the corporate rate from 35% to 21%, matching Hochul. These are ITEP's estimates, not IRS data: ITEP is a progressive-leaning think tank, it counts only 'current' taxes and leaves out deferred taxes companies can pay in later years, and its own report says 'nearly 40 years' in one place and 'over 40 years' in another.",
+    "what_would_change": "A correction to ITEP's report, or IRS or company filings showing a materially different effective rate, count of zero-tax companies or rate-cut savings, would change this. We checked the ITEP figures Hochul cites, not her estimates of what her proposed New York tax increases would raise or the child care cost figures in her op-ed.",
+    "outlet": "New York Post (op-ed by Gov. Kathy Hochul), Dec. 7, 2026",
+    "outlet_url": "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/",
+    "script": "New York Governor Kathy Hochul wants to raise taxes on big corporations and people earning at least two million dollars a year to pay for universal child care. In a New York Post op-ed Monday, she defended the plan by pointing to federal tax cuts under President Trump. Citing the Institute on Taxation and Economic Policy, Hochul says seven hundred six of America's largest profitable corporations paid an effective federal income tax rate of just ten point four percent in twenty twenty-five, the lowest the group has recorded in four decades. She says the twenty seventeen rate cut alone saved them about two hundred sixty-three billion dollars last year, and that a hundred fourteen of them owed no current federal income tax at all. We checked the institute's October report. It lists the same seven hundred six companies, the ten point four percent rate, the hundred fourteen that paid nothing and the two hundred sixty-three billion dollars in savings from cutting the corporate rate from thirty-five to twenty-one percent. It calls the rate the lowest it has found in its forty years of studies. Keep in mind that the institute is a progressive-leaning think tank and that it counts only taxes companies owe this year, not taxes they've deferred. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "New York Post: Gov. Hochul: Why I’m asking New York’s wealthiest to pay more for child care, Dec. 7, 2026",
+        "url": "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/"
+      },
+      {
+        "title": "Office of Gov. Kathy Hochul: ICYMI: Governor Hochul’s Op-Ed in the New York Post (full text), Dec. 7, 2026",
+        "url": "https://www.governor.ny.gov/news/icymi-governor-hochuls-op-ed-new-york-post-why-im-asking-new-yorks-wealthiest-pay-more-child"
+      },
+      {
+        "title": "ITEP: After Two Rounds of Trump Tax Cuts, Corporate America Paid Less Than Ever in 2025 (PDF, October 2026)",
+        "url": "https://itep.org/wp-content/uploads/After-Two-Rounds-of-Trump-Tax-Cuts-Corporate-America-Paid-Less-Than-Ever-in-2025.pdf"
+      },
+      {
+        "title": "ITEP: After Two Rounds of Trump Tax Cuts, Corporate America Paid Less Than Ever in 2025 (web version)",
+        "url": "https://itep.org/corporate-tax-avoidance-2025/"
+      }
+    ],
+    "read": "ITEP report, Key Findings: \"the 706 most significant and profitable American corporations (those belonging to either the Fortune 1000 or the S&P 500) that disclosed enough information to their shareholders in 2025\"; \"These 706 corporations collectively paid current federal corporate income taxes equal to just 10.4 percent of their $1.88 trillion in reported U.S. profits\"; \"This is the lowest effective rate that ITEP has uncovered in over 40 years of analyzing corporate income taxes\"; \"Of these 706 corporations, 114 paid no current federal income taxes in 2025\"; \"These corporations saved another $263 billion from the decision made by Trump and Congressional Republicans to slash the official corporate tax rate from 35 percent to 21 percent in 2017.\" Body text: \"the lowest nationwide corporate tax rate the Institute on Taxation and Economic Policy (ITEP) and Citizens for Tax Justice (CTJ) have found in nearly 40 years of compiling these data\"; earlier lows were 11.3% (2018) and 11.2% (mid-1980s). Methodology: current federal tax \"excludes 'deferred' income taxes that the company owes but is allowed to postpone paying until a later year.\" Hochul's proposed tax increases, revenue estimates and child care cost figures: not checked.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-07T11:30:00-06:00",
+    "headline": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; no charging document, court filing or Justice Department announcement was public as of late Monday morning",
+    "video_url": "",
+    "claim": "\"Federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fictitious people in federally subsidized health insurance, costing taxpayers roughly $730 million, according to a Trump administration official.\" — Preston Mizell, Fox News Digital, Dec. 7, 2026",
+    "source_url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
+    "record_url": "https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions",
+    "record_title": "Centers for Medicare & Medicaid Services, \"Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions\" fact sheet (Sept. 22, 2026), read with the Justice Department's press release feed as of 11:15 a.m. CT on Dec. 7, 2026",
+    "verdict": "Unverifiable",
+    "why": "Fox's figures come from one unnamed administration official, and Fox itself says the defendants' names, the court and the charges 'were not immediately available'; as of 11:15 a.m. CT Monday, the Justice Department's press release feed had no announcement of the case and we found no indictment or complaint, so the 31 defendants, the 536,000 fake enrollees, the $730 million cost and the wigs-and-dresses exam claims can't be checked against a record yet. The background Fox gives does match the record: a CMS fact sheet says that on Aug. 31, 2026, CMS canceled about 315,000 unauthorized enrollments covering over 760,000 people, which it expects will return about $2.2 billion in premium tax credits. These are allegations relayed by an official, not charges anyone has seen.",
+    "what_would_change": "A Justice Department announcement, indictment or criminal complaint naming the defendants and laying out the enrollment count and dollar loss would let us move this to Matches record, Missing context or Contradicted. We didn't check the White House Fraud Ledger totals or Vance's quotes in the story.",
+    "outlet": "Fox News Digital (Preston Mizell), Dec. 7, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
+    "script": "Fox News reports, first on Fox, that federal prosecutors are charging thirty Venezuelan nationals and one other person with enrolling more than five hundred thirty-six thousand people who don't exist in federally subsidized health insurance, costing taxpayers roughly seven hundred thirty million dollars. Fox says some of the men allegedly wore wigs, makeup and dresses to take Missouri's insurance broker exam under other people's names. All of that comes from one unnamed Trump administration official. Fox itself says the defendants' names, the court and the charges weren't available. We checked the Justice Department's press releases as of late Monday morning and found no announcement, and no indictment or complaint we could read. So for now, these numbers can't be checked. The background in Fox's story does hold up: a CMS fact sheet says the agency canceled about three hundred fifteen thousand unauthorized enrollments covering more than seven hundred sixty thousand people on August thirty-first, and expects to get back about two point two billion dollars in subsidies. Remember, these are allegations. Our verdict: unverifiable, for now.",
+    "sources": [
+      {
+        "title": "Fox News: Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says, Dec. 7, 2026",
+        "url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says"
+      },
+      {
+        "title": "CMS: Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions fact sheet, Sept. 22, 2026",
+        "url": "https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions"
+      },
+      {
+        "title": "CMS: CMS Cracks Down on Fraud, Waste, and Abuse in the Federal Health Insurance Marketplace, Sept. 22, 2026",
+        "url": "https://www.cms.gov/newsroom/press-releases/cms-cracks-down-fraud-waste-abuse-federal-health-insurance-marketplacer"
+      },
+      {
+        "title": "Justice Department: News",
+        "url": "https://www.justice.gov/news"
+      }
+    ],
+    "read": "Fox (published 7:01 a.m. ET Dec. 7): figures attributed to \"a Trump administration official\"; \"The names of the defendants, the federal court where the charges were filed and the specific counts they face were not immediately available. It was also not immediately clear when the alleged scheme began, how long it ran or whether any of the defendants are in custody.\" Justice Department press release feed checked about 11:15 a.m. CT Dec. 7: no release on this case. CMS fact sheet (Sept. 22, 2026): \"On August 31, 2026, CMS canceled approximately 315,000 enrollments covering over 760,000 individuals after confirmation that these enrollments were unauthorized... CMS expects this will result in a return of approximately $2.2 billion in advance payments of the premium tax credit (APTC).\" White House Fraud Ledger totals and Vance quotes: not checked.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-07T11:30:00-06:00",
+    "headline": "CNN says that in an emergency order earlier this year blocking a California school policy, the Supreme Court wrote that parents have a right 'not to be shut out of participation in decisions regarding their children's mental health,' and that Justice Elena Kagan's dissent warned of a 'strong sense of whiplash' after Roe's reversal; the court's March 2 order matches",
+    "video_url": "",
+    "claim": "\"Earlier this year, in an unusual emergency docket decision that blocked a California education policy, the court wrote that parents have a right “not to be shut out of participation in decisions regarding their children’s mental health.”\" — John Fritze, CNN, Dec. 7, 2026",
+    "source_url": "https://www.cnn.com/2026/12/07/politics/supreme-court-to-debate-parental-rights-in-transgender-runaways-case",
+    "record_url": "https://www.supremecourt.gov/opinions/25pdf/25a810_b97d.pdf",
+    "record_title": "Supreme Court of the United States, Mirabelli v. Bonta, No. 25A810, per curiam order on application to vacate interlocutory stay order, with Justice Barrett's concurrence and Justice Kagan's dissent (March 2, 2026)",
+    "verdict": "Matches record",
+    "why": "The court's unsigned March 2, 2026 order in Mirabelli v. Bonta says parents' rights under long-standing precedent include 'the right not to be shut out of participation in decisions regarding their children’s mental health,' and it lifted an appeals court's stay so a lower-court injunction against California's school gender-identity policies took effect again for the parents, matching CNN's wording. It also matches CNN on the dissent: Justice Kagan, joined by Justice Jackson, wrote that the ruling 'cannot but induce a strong sense of whiplash' when set beside Dobbs, which overturned Roe v. Wade. The order rested on the parents' free-exercise claims as well as their due process claims, and Justice Sotomayor separately would have denied the application.",
+    "what_would_change": "A different final ruling in the case after the Ninth Circuit's appeal, or a revised version of the order, would change this. We didn't check CNN's description of the Washington state law or the parents' claims in the case the court is hearing Monday.",
+    "outlet": "CNN (John Fritze), Dec. 7, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/07/politics/supreme-court-to-debate-parental-rights-in-transgender-runaways-case",
+    "script": "CNN reports that the Supreme Court is hearing a challenge Monday from parents fighting a Washington state law meant to protect transgender minors who run away from home. CNN notes that earlier this year, in an emergency decision that blocked a California education policy, the court wrote that parents have a right not to be shut out of participation in decisions regarding their children's mental health, and that Justice Elena Kagan, in dissent, said the ruling induced a strong sense of whiplash, since the court had overturned Roe v. Wade just a few years earlier. We checked the court's March second order in Mirabelli versus Bonta. It says parents' rights include the right not to be shut out of participation in decisions regarding their children's mental health, word for word. It lifted an appeals court's stay, putting back in place an injunction against California's policies for the parents. And Justice Kagan, joined by Justice Jackson, wrote that the decision cannot but induce a strong sense of whiplash, comparing it with the Dobbs ruling that ended Roe. One detail: the court also relied on the parents' religious freedom claims, not just due process. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Supreme Court to debate parental rights in transgender runaways case, Dec. 7, 2026",
+        "url": "https://www.cnn.com/2026/12/07/politics/supreme-court-to-debate-parental-rights-in-transgender-runaways-case"
+      },
+      {
+        "title": "Supreme Court: Mirabelli v. Bonta, No. 25A810, order and opinions, March 2, 2026 (PDF)",
+        "url": "https://www.supremecourt.gov/opinions/25pdf/25a810_b97d.pdf"
+      },
+      {
+        "title": "Supreme Court docket: No. 25A810, Mirabelli v. Bonta",
+        "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a810.html"
+      }
+    ],
+    "read": "Per curiam (March 2, 2026): \"We grant the application and vacate the stay with respect to the parents\"; parents \"who seek religious exemptions are likely to succeed on the merits of their Free Exercise Clause claim\"; \"The same is true for the subclass of parents who object to those policies on due process grounds... The right protected by these precedents includes the right not to be shut out of participation in decisions regarding their children’s mental health. Parham v. J. R., 442 U. S. 584, 602 (1979).\" Docket: Justices Thomas and Alito would grant in full; Justice Sotomayor would deny in full; Justice Barrett, joined by the Chief Justice and Justice Kavanaugh, concurring. Kagan, J., joined by Jackson, J., dissenting: the \"decision cannot but induce a strong sense of whiplash. Compare ante, at 5–6 (recognizing a parent’s right to make important decisions about her child’s health), with Dobbs, 597 U. S., at 231 (repudiating a woman’s right to make important decisions about her own health).\" Washington runaway-law case details and argument date: not checked.",
+    "corrections": []
+  },
+  {
     "id": "20261207-field-eisenkot-forms-government",
     "slot": "Midday Check",
     "label": "Field Report",
