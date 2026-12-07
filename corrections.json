@@ -1492,5 +1492,85 @@
     "new": "On Dec. 2, 2026, the explanation was updated: the Cook County case is now captioned Khaya v. Cook County, after the Supreme Court dismissed lead petitioner Cutberto Viramontes on Nov. 23, 2026, and the Court's revised Dec. 1 argument calendar lists it that way. The verdict is unchanged.",
     "reason": "Added the reader-facing correction note the Rectified page displays.",
     "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-238.html"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "headline",
+    "what_changed": "headline updated",
+    "old": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; no charging document, court filing or Justice Department announcement was public as of late Monday morning",
+    "new": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; the Justice Department's announcement, released later Monday, matches, naming a Colombian national as the 31st defendant and counting at least 536,000 fictitious enrollees",
+    "reason": "Outdated: the Justice Department announced the indictment later on Dec. 7, so the line that no announcement was public no longer holds.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "record_url",
+    "what_changed": "record_url updated",
+    "old": "https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions",
+    "new": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+    "reason": "The Justice Department's Dec. 7 press release is now the primary record for the case.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "record_title",
+    "what_changed": "record_title updated",
+    "old": "Centers for Medicare & Medicaid Services, \"Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions\" fact sheet (Sept. 22, 2026), read with the Justice Department's press release feed as of 11:15 a.m. CT on Dec. 7, 2026",
+    "new": "U.S. Department of Justice, Office of Public Affairs, \"31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme\" (press release, Dec. 7, 2026)",
+    "reason": "The Justice Department's Dec. 7 press release is now the primary record for the case.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "verdict",
+    "what_changed": "verdict updated",
+    "old": "Unverifiable",
+    "new": "Matches record",
+    "reason": "Outdated verdict: the Justice Department's Dec. 7 release confirms Fox's defendant count, the at least 536,000 fictitious enrollees and the roughly $730 million in premium payments.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "why",
+    "what_changed": "why updated",
+    "old": "Fox's figures come from one unnamed administration official, and Fox itself says the defendants' names, the court and the charges 'were not immediately available'; as of 11:15 a.m. CT Monday, the Justice Department's press release feed had no announcement of the case and we found no indictment or complaint, so the 31 defendants, the 536,000 fake enrollees, the $730 million cost and the wigs-and-dresses exam claims can't be checked against a record yet. The background Fox gives does match the record: a CMS fact sheet says that on Aug. 31, 2026, CMS canceled about 315,000 unauthorized enrollments covering over 760,000 people, which it expects will return about $2.2 billion in premium tax credits. These are allegations relayed by an official, not charges anyone has seen.",
+    "new": "The Justice Department announced Monday that a Kansas City grand jury indicted 31 South American nationals, 30 Venezuelan and one Colombian, in the Western District of Missouri, alleging they enrolled 'at least 536,000 fictitious people' in about 144,800 federally subsidized marketplace policies, for which the Treasury paid 'approximately $730 million'; that matches Fox's figures. The indictment was returned Nov. 19 and brings 92 counts, and these are allegations: the department notes the defendants are presumed innocent. When this story first ran late Monday morning, no announcement or charging document was public, so we first rated it Unverifiable.",
+    "reason": "Updated to reflect the Justice Department's Dec. 7 announcement of the indictment, which was not public when the story first ran.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "what_would_change",
+    "what_changed": "what_would_change updated",
+    "old": "A Justice Department announcement, indictment or criminal complaint naming the defendants and laying out the enrollment count and dollar loss would let us move this to Matches record, Missing context or Contradicted. We didn't check the White House Fraud Ledger totals or Vance's quotes in the story.",
+    "new": "Court filings showing a different number of defendants, enrollees or dollar losses, or the charges being dropped or reduced, would change this. We didn't check the wigs-and-dresses exam allegations, the White House Fraud Ledger totals or Vance's quotes in the story.",
+    "reason": "Updated now that a Justice Department announcement exists.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "sources",
+    "what_changed": "sources updated",
+    "old": "[{\"title\": \"Fox News: Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says, Dec. 7, 2026\", \"url\": \"https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says\"}, {\"title\": \"CMS: Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions fact sheet, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions\"}, {\"title\": \"CMS: CMS Cracks Down on Fraud, Waste, and Abuse in the Federal Health Insurance Marketplace, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/press-releases/cms-cracks-down-fraud-waste-abuse-federal-health-insurance-marketplacer\"}, {\"title\": \"Justice Department: News\", \"url\": \"https://www.justice.gov/news\"}]",
+    "new": "[{\"title\": \"Fox News: Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says, Dec. 7, 2026\", \"url\": \"https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says\"}, {\"title\": \"CMS: Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions fact sheet, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions\"}, {\"title\": \"CMS: CMS Cracks Down on Fraud, Waste, and Abuse in the Federal Health Insurance Marketplace, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/press-releases/cms-cracks-down-fraud-waste-abuse-federal-health-insurance-marketplacer\"}, {\"title\": \"Justice Department: News\", \"url\": \"https://www.justice.gov/news\"}, {\"title\": \"Justice Department: 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme, Dec. 7, 2026\", \"url\": \"https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme\"}]",
+    "reason": "Added the Justice Department's Dec. 7 press release.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261207-midday-fox",
+    "date": "2026-12-07",
+    "field": "correction",
+    "what_changed": "correction added",
+    "old": "",
+    "new": "On Dec. 7, 2026, this story was updated after the Justice Department announced the indictment later that day: the verdict changed from Unverifiable to Matches record, because the department's release confirms 31 defendants (30 Venezuelan nationals and one Colombian national), at least 536,000 fictitious enrollees and about $730 million in federal premium payments. The narration, recorded before the release, still says unverifiable.",
+    "reason": "Added the reader-facing correction note the Rectified page displays.",
+    "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
   }
 ]
