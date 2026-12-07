@@ -1,5 +1,120 @@
 [
   {
+    "id": "20261207-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-07T17:30:00-06:00",
+    "headline": "Trump says '100% of the Somalian population' entered the U.S. illegally and that '98%' of them are on taxpayer-funded welfare; the Census Bureau's newest survey shows about 91% of people of Somali descent in the U.S. are citizens, more than half of them born here, and about 37% of their households get food stamps",
+    "video_url": "",
+    "claim": "\"Likewise, no money will be available for Aid to people who have entered our Country illegally, including 100% of the Somalian population, 98% of whom are on Taxpayer funded Welfare.\" — President Donald Trump, Truth Social post, Dec. 7, 2026",
+    "source_url": "https://trump.fm/post/ts_117746419851110130",
+    "record_url": "https://data.census.gov/table/ACSSPP1Y2025.S0201?t=1325&g=010XX00US",
+    "record_title": "U.S. Census Bureau, American Community Survey 2025 1-Year Estimates, \"Selected Population Profile in the United States\" (Table S0201), Somali alone or in any combination, United States",
+    "verdict": "Contradicted",
+    "why": "The Census Bureau's 2025 American Community Survey counts about 275,229 people of Somali descent in the U.S.: 146,128 were born here and 103,616 are naturalized citizens, so about 91% are citizens, and the 25,485 non-citizens include green-card holders and refugees, since the survey doesn't record legal status at all. The same survey shows 36.9% of Somali households got food stamps (SNAP), 11.5% got cash public assistance and 10.1% got Supplemental Security Income, while 87.9% had earnings; it doesn't measure Medicaid, but none of its benefit figures comes close to 98%.",
+    "what_would_change": "Government data showing that nearly all U.S. residents of Somali descent get a taxpayer-funded benefit, or immigration records showing that most entered the country illegally, would change this. The survey figures are estimates with margins of error (plus or minus 5.4 points on food stamps and 3.4 on cash assistance). We didn't rate Trump's claims that a shutdown would force troop withdrawals or end foreign aid.",
+    "outlet": "Truth Social post by President Donald Trump (@realDonaldTrump), Dec. 7, 2026 (archived by trump.fm)",
+    "outlet_url": "https://trump.fm/post/ts_117746419851110130",
+    "script": "President Trump warned Monday that if Democrats force a government shutdown this week, troops would come home from around the world and foreign aid would stop. In the same Truth Social post, he said no money would be available for people who entered the country illegally, quote, including one hundred percent of the Somalian population, ninety-eight percent of whom are on taxpayer funded welfare. We checked the Census Bureau's newest American Community Survey. It counts about two hundred seventy-five thousand people of Somali descent in the United States. More than half, about one hundred forty-six thousand, were born here, and another hundred and four thousand are naturalized citizens. That's about ninety-one percent who are U.S. citizens. The survey doesn't track legal status, and the roughly twenty-five thousand non-citizens include green card holders and refugees. On welfare, the same survey shows about thirty-seven percent of Somali households got food stamps, about twelve percent got cash assistance, and about eighty-eight percent had earnings from work. The survey doesn't count Medicaid, but none of its benefit numbers comes close to ninety-eight percent. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "Truth Social post by @realDonaldTrump, Dec. 7, 2026, 1:23 p.m. ET (archived by trump.fm)",
+        "url": "https://trump.fm/post/ts_117746419851110130"
+      },
+      {
+        "title": "Trump's Truth archive: the same post, Truth Social status 117746419851110130",
+        "url": "https://www.trumpstruth.org/statuses/43891"
+      },
+      {
+        "title": "U.S. Census Bureau: ACS 2025 1-Year Selected Population Profile (S0201), Somali alone or in any combination, United States",
+        "url": "https://data.census.gov/table/ACSSPP1Y2025.S0201?t=1325&g=010XX00US"
+      },
+      {
+        "title": "U.S. Census Bureau: the same S0201 table as machine-readable data (data.census.gov)",
+        "url": "https://data.census.gov/api/access/data/table?id=ACSSPP1Y2025.S0201&t=1325&g=010XX00US"
+      },
+      {
+        "title": "Minnesota State Demographic Center: Immigrant Minnesotans, Background and Context for the Minnesota Truth Council (August 2026)",
+        "url": "https://mn.gov/governor/assets/Immigrant%20Minnesotans%20Background%20and%20Context%20for%20the%20Minnesota%20Truth%20Council_tcm1055-766223.pdf"
+      },
+      {
+        "title": "CNN: Trump threatens to cut off Ukraine if government shuts down, Dec. 7, 2026",
+        "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
+      }
+    ],
+    "read": "Truth Social, Dec. 7, 2026, 1:23 p.m. ET: \"Likewise, no money will be available for Aid to people who have entered our Country illegally, including 100% of the Somalian population, 98% of whom are on Taxpayer funded Welfare.\" Census ACS 2025 1-year, S0201, POPGROUP 1325 (Somali alone or in any combination), United States: total population 275,229; native 146,128; foreign-born 129,101, of whom naturalized U.S. citizens 103,616 and not U.S. citizens 25,485. Households 67,887: with earnings 87.9%; with Supplemental Security Income 10.1%; with cash public assistance income 11.5% (margin of error 3.4); with Food Stamp/SNAP benefits 36.9% (margin of error 5.4). The narrower 'Somali' ancestry group (185,832 people) shows 39.0% SNAP and 11.3% cash assistance. Minnesota State Demographic Center (Aug. 2026): \"an estimated 95% of Somali Minnesotans ... are U.S. citizens.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261207-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-07T17:30:00-06:00",
+    "headline": "Kevin McCarthy and Michael Faulkender, writing for Fox News, say the GAO estimates the federal government loses $233 billion to $521 billion a year to fraud, 3% to 7% of obligations, and that agencies reported $186 billion in improper payments in fiscal 2025; GAO's reports match, though the fraud range rests on 2018-2022 data",
+    "video_url": "",
+    "claim": "\"The Government Accountability Office estimates the federal government loses between $233 billion and $521 billion a year to fraud, 3% to 7% of average annual obligations. Federal agencies reported $186 billion in improper payments in fiscal 2025, and cumulative estimates since 2003 come to roughly $3 trillion.\" — Former House Speaker Kevin McCarthy and former Deputy Treasury Secretary Michael Faulkender, Fox News opinion, Dec. 7, 2026",
+    "source_url": "https://www.foxnews.com/opinion/uncle-sam-5-trillion-loan-portfolio-cant-pass-lending-test",
+    "record_url": "https://www.gao.gov/products/gao-24-105833",
+    "record_title": "U.S. Government Accountability Office, \"Fraud Risk Management: 2018-2022 Data Show Federal Government Loses an Estimated $233 Billion to $521 Billion Annually to Fraud, Based on Various Risk Environments\" (GAO-24-105833, April 16, 2024), read with GAO-26-108694, \"Payment Integrity: Agencies' Estimated Improper Payments Increased to $186 Billion in Fiscal Year 2025\" (April 27, 2026)",
+    "verdict": "Matches record",
+    "why": "GAO's April 2024 report estimates the government's direct annual fraud losses at $233 billion to $521 billion, a range that 'represents 3 to 7 percent of average federal obligations,' and its April 2026 report says 15 agencies estimated about $186 billion in improper payments in fiscal 2025, up $24 billion, with estimates since fiscal 2003 totaling about $3 trillion. One piece of context: the fraud range is built on fiscal 2018-2022 data that include pandemic spending, and GAO says it isn't a predictive model and isn't comparable to improper payment estimates, which aren't all fraud.",
+    "what_would_change": "A newer GAO fraud estimate based on more recent data, or revised fiscal 2025 improper payment figures, would change this. We checked the GAO figures, not the op-ed's other numbers, such as Do Not Pay's $11.7 billion, student loan delinquencies or the Small Business Administration's pandemic-loan referrals, or its case for the Federal Loan Systems Modernization Act.",
+    "outlet": "Fox News Opinion (op-ed by Kevin McCarthy and Michael Faulkender), Dec. 7, 2026",
+    "outlet_url": "https://www.foxnews.com/opinion/uncle-sam-5-trillion-loan-portfolio-cant-pass-lending-test",
+    "script": "In a Fox News op-ed Monday, former House Speaker Kevin McCarthy and former Deputy Treasury Secretary Michael Faulkender argue the federal government's five trillion dollar loan portfolio runs on outdated systems that invite fraud. To make the case, they say the Government Accountability Office estimates the government loses between two hundred thirty-three and five hundred twenty-one billion dollars a year to fraud, three to seven percent of its average yearly spending commitments. They add that agencies reported one hundred eighty-six billion dollars in improper payments in fiscal twenty twenty-five, and about three trillion dollars since twenty oh three. We checked GAO's reports. Its April twenty twenty-four fraud study gives that exact range and says it equals three to seven percent of average federal obligations. And its April twenty twenty-six report puts fiscal twenty twenty-five improper payments at about one hundred eighty-six billion dollars, with about three trillion since twenty oh three. Keep in mind that GAO's fraud range is based on twenty eighteen to twenty twenty-two data, including pandemic spending, and that improper payments aren't all fraud. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: Uncle Sam has $5 trillion in its loan portfolio and can't even pass its own lending test (Kevin McCarthy and Michael Faulkender), Dec. 7, 2026",
+        "url": "https://www.foxnews.com/opinion/uncle-sam-5-trillion-loan-portfolio-cant-pass-lending-test"
+      },
+      {
+        "title": "GAO-24-105833: Fraud Risk Management: 2018-2022 Data Show Federal Government Loses an Estimated $233 Billion to $521 Billion Annually to Fraud (April 16, 2024)",
+        "url": "https://www.gao.gov/products/gao-24-105833"
+      },
+      {
+        "title": "GAO-26-108694: Payment Integrity: Agencies' Estimated Improper Payments Increased to $186 Billion in Fiscal Year 2025 (April 27, 2026)",
+        "url": "https://www.gao.gov/products/gao-26-108694"
+      },
+      {
+        "title": "GAO-26-108694 full report (PDF)",
+        "url": "https://www.gao.gov/assets/gao-26-108694.pdf"
+      }
+    ],
+    "read": "GAO-24-105833 (Apr. 16, 2024): \"GAO estimated total direct annual financial losses to the government from fraud to be between $233 billion and $521 billion, based on data from fiscal years 2018 through 2022\"; \"The fraud estimate's range represents 3 to 7 percent of average federal obligations\"; \"GAO's estimate is not based on a predictive model\"; \"GAO's estimate is not comparable to improper payment estimates.\" GAO-26-108694 (Apr. 27, 2026): \"For fiscal year 2025, 15 agencies' estimated improper payments totaled about $186 billion across 64 programs. This represented about $24 billion more in improper payment estimates in fiscal year 2025 than in the prior fiscal year\"; \"Since fiscal year 2003, cumulative improper payment estimates by executive branch agencies have totaled about $3 trillion.\"",
+    "corrections": []
+  },
+  {
+    "id": "20261207-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-07T17:30:00-06:00",
+    "headline": "CNN says that if Congress doesn't pass the annual defense policy bill by year's end, it will be the first time in more than six decades that the NDAA has failed to pass; the Congressional Research Service says fiscal 2026 was the 65th straight year a defense authorization became law",
+    "video_url": "",
+    "claim": "\"If lawmakers do not pass that policy bill – the National Defense Authorization Act – it will be the first time the typically bipartisan bill fails to pass by the end of the year in more than six decades.\" — Alejandra Jaramillo, Lauren Fox and Sarah Ferris, CNN, Dec. 7, 2026",
+    "source_url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
+    "record_url": "https://www.congress.gov/crs-product/IF10515",
+    "record_title": "Congressional Research Service, \"Defense Primer: The NDAA Process\" (In Focus IF10515, Daniel M. Gettinger and Valerie Heitshusen, updated Dec. 3, 2026)",
+    "verdict": "Matches record",
+    "why": "The Congressional Research Service's primer, updated Dec. 3, says 'FY2026 was the 65th consecutive fiscal year for which a defense authorization was enacted,' calling it 'regular enactment of legislation for more than six decades,' and lists the fiscal 2026 law as P.L. 119-60. CRS counts the streak by fiscal year rather than by a Dec. 31 deadline, but a failure this year would end that run, as CNN says.",
+    "what_would_change": "Congressional records showing a year in the past six decades when no defense authorization was enacted would change this, as would Congress passing this year's NDAA, which would keep the streak alive. We didn't check Trump's claim that a shutdown would force troop withdrawals, the Pentagon official's comments or the state of the spending talks.",
+    "outlet": "CNN (Alejandra Jaramillo, Lauren Fox and Sarah Ferris), Dec. 7, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
+    "script": "With a government funding deadline on Friday, CNN reports that Congress may pass only a bare-bones short-term spending bill, leaving behind the annual defense policy bill, known as the National Defense Authorization Act. CNN says that if lawmakers don't pass it, it will be the first time the typically bipartisan bill fails to pass by the end of the year in more than six decades. We checked the Congressional Research Service's primer on the bill, updated last Thursday. It says fiscal twenty twenty-six was the sixty-fifth consecutive year that a defense authorization was enacted, a streak of more than six decades, and it lists last year's law by number. One note: the research service counts the streak by fiscal year, not by a December thirty-first deadline. But if this year's bill fails, that sixty-five year run would end, just as CNN says. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Trump threatens to cut off Ukraine if government shuts down, Dec. 7, 2026",
+        "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
+      },
+      {
+        "title": "Congressional Research Service: Defense Primer: The NDAA Process (IF10515), updated Dec. 3, 2026",
+        "url": "https://www.congress.gov/crs-product/IF10515"
+      },
+      {
+        "title": "Congressional Research Service: IF10515, version 25 (PDF)",
+        "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10515/IF10515.25.pdf"
+      }
+    ],
+    "read": "CNN (Dec. 7, 2026): \"If lawmakers do not pass that policy bill – the National Defense Authorization Act – it will be the first time the typically bipartisan bill fails to pass by the end of the year in more than six decades.\" CRS IF10515 (updated Dec. 3, 2026): \"FY2026 was the 65th consecutive fiscal year for which a defense authorization was enacted. This regular enactment of legislation for more than six decades depends upon adherence to process and consistency in procedures, schedules, and protocols\"; \"The enrolled version of the FY2026 NDAA (P.L. 119-60) included 1,259 pages of bill text and discretionary authorizations totaling $890.6 billion.\"",
+    "corrections": []
+  },
+  {
     "id": "20261207-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-07T11:30:00-06:00",
@@ -40,15 +155,15 @@
     "id": "20261207-midday-fox",
     "slot": "Midday Check",
     "aired_at": "2026-12-07T11:30:00-06:00",
-    "headline": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; no charging document, court filing or Justice Department announcement was public as of late Monday morning",
+    "headline": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; the Justice Department's announcement, released later Monday, matches, naming a Colombian national as the 31st defendant and counting at least 536,000 fictitious enrollees",
     "video_url": "",
     "claim": "\"Federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fictitious people in federally subsidized health insurance, costing taxpayers roughly $730 million, according to a Trump administration official.\" — Preston Mizell, Fox News Digital, Dec. 7, 2026",
     "source_url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
-    "record_url": "https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions",
-    "record_title": "Centers for Medicare & Medicaid Services, \"Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions\" fact sheet (Sept. 22, 2026), read with the Justice Department's press release feed as of 11:15 a.m. CT on Dec. 7, 2026",
-    "verdict": "Unverifiable",
-    "why": "Fox's figures come from one unnamed administration official, and Fox itself says the defendants' names, the court and the charges 'were not immediately available'; as of 11:15 a.m. CT Monday, the Justice Department's press release feed had no announcement of the case and we found no indictment or complaint, so the 31 defendants, the 536,000 fake enrollees, the $730 million cost and the wigs-and-dresses exam claims can't be checked against a record yet. The background Fox gives does match the record: a CMS fact sheet says that on Aug. 31, 2026, CMS canceled about 315,000 unauthorized enrollments covering over 760,000 people, which it expects will return about $2.2 billion in premium tax credits. These are allegations relayed by an official, not charges anyone has seen.",
-    "what_would_change": "A Justice Department announcement, indictment or criminal complaint naming the defendants and laying out the enrollment count and dollar loss would let us move this to Matches record, Missing context or Contradicted. We didn't check the White House Fraud Ledger totals or Vance's quotes in the story.",
+    "record_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+    "record_title": "U.S. Department of Justice, Office of Public Affairs, \"31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme\" (press release, Dec. 7, 2026)",
+    "verdict": "Matches record",
+    "why": "The Justice Department announced Monday that a Kansas City grand jury indicted 31 South American nationals, 30 Venezuelan and one Colombian, in the Western District of Missouri, alleging they enrolled 'at least 536,000 fictitious people' in about 144,800 federally subsidized marketplace policies, for which the Treasury paid 'approximately $730 million'; that matches Fox's figures. The indictment was returned Nov. 19 and brings 92 counts, and these are allegations: the department notes the defendants are presumed innocent. When this story first ran late Monday morning, no announcement or charging document was public, so we first rated it Unverifiable.",
+    "what_would_change": "Court filings showing a different number of defendants, enrollees or dollar losses, or the charges being dropped or reduced, would change this. We didn't check the wigs-and-dresses exam allegations, the White House Fraud Ledger totals or Vance's quotes in the story.",
     "outlet": "Fox News Digital (Preston Mizell), Dec. 7, 2026",
     "outlet_url": "https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says",
     "script": "Fox News reports, first on Fox, that federal prosecutors are charging thirty Venezuelan nationals and one other person with enrolling more than five hundred thirty-six thousand people who don't exist in federally subsidized health insurance, costing taxpayers roughly seven hundred thirty million dollars. Fox says some of the men allegedly wore wigs, makeup and dresses to take Missouri's insurance broker exam under other people's names. All of that comes from one unnamed Trump administration official. Fox itself says the defendants' names, the court and the charges weren't available. We checked the Justice Department's press releases as of late Monday morning and found no announcement, and no indictment or complaint we could read. So for now, these numbers can't be checked. The background in Fox's story does hold up: a CMS fact sheet says the agency canceled about three hundred fifteen thousand unauthorized enrollments covering more than seven hundred sixty thousand people on August thirty-first, and expects to get back about two point two billion dollars in subsidies. Remember, these are allegations. Our verdict: unverifiable, for now.",
@@ -68,10 +183,80 @@
       {
         "title": "Justice Department: News",
         "url": "https://www.justice.gov/news"
+      },
+      {
+        "title": "Justice Department: 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme, Dec. 7, 2026",
+        "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
       }
     ],
     "read": "Fox (published 7:01 a.m. ET Dec. 7): figures attributed to \"a Trump administration official\"; \"The names of the defendants, the federal court where the charges were filed and the specific counts they face were not immediately available. It was also not immediately clear when the alleged scheme began, how long it ran or whether any of the defendants are in custody.\" Justice Department press release feed checked about 11:15 a.m. CT Dec. 7: no release on this case. CMS fact sheet (Sept. 22, 2026): \"On August 31, 2026, CMS canceled approximately 315,000 enrollments covering over 760,000 individuals after confirmation that these enrollments were unauthorized... CMS expects this will result in a return of approximately $2.2 billion in advance payments of the premium tax credit (APTC).\" White House Fraud Ledger totals and Vance quotes: not checked.",
-    "corrections": []
+    "corrections": [
+      {
+        "date": "2026-12-07",
+        "field": "headline",
+        "old": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; no charging document, court filing or Justice Department announcement was public as of late Monday morning",
+        "new": "Fox News says, citing a Trump administration official, that federal prosecutors are charging 30 Venezuelan nationals and one other person with enrolling more than 536,000 fake people in subsidized health plans at a cost of about $730 million; the Justice Department's announcement, released later Monday, matches, naming a Colombian national as the 31st defendant and counting at least 536,000 fictitious enrollees",
+        "reason": "Outdated: the Justice Department announced the indictment later on Dec. 7, so the line that no announcement was public no longer holds.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "record_url",
+        "old": "https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions",
+        "new": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+        "reason": "The Justice Department's Dec. 7 press release is now the primary record for the case.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "record_title",
+        "old": "Centers for Medicare & Medicaid Services, \"Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions\" fact sheet (Sept. 22, 2026), read with the Justice Department's press release feed as of 11:15 a.m. CT on Dec. 7, 2026",
+        "new": "U.S. Department of Justice, Office of Public Affairs, \"31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme\" (press release, Dec. 7, 2026)",
+        "reason": "The Justice Department's Dec. 7 press release is now the primary record for the case.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "verdict",
+        "old": "Unverifiable",
+        "new": "Matches record",
+        "reason": "Outdated verdict: the Justice Department's Dec. 7 release confirms Fox's defendant count, the at least 536,000 fictitious enrollees and the roughly $730 million in premium payments.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "why",
+        "old": "Fox's figures come from one unnamed administration official, and Fox itself says the defendants' names, the court and the charges 'were not immediately available'; as of 11:15 a.m. CT Monday, the Justice Department's press release feed had no announcement of the case and we found no indictment or complaint, so the 31 defendants, the 536,000 fake enrollees, the $730 million cost and the wigs-and-dresses exam claims can't be checked against a record yet. The background Fox gives does match the record: a CMS fact sheet says that on Aug. 31, 2026, CMS canceled about 315,000 unauthorized enrollments covering over 760,000 people, which it expects will return about $2.2 billion in premium tax credits. These are allegations relayed by an official, not charges anyone has seen.",
+        "new": "The Justice Department announced Monday that a Kansas City grand jury indicted 31 South American nationals, 30 Venezuelan and one Colombian, in the Western District of Missouri, alleging they enrolled 'at least 536,000 fictitious people' in about 144,800 federally subsidized marketplace policies, for which the Treasury paid 'approximately $730 million'; that matches Fox's figures. The indictment was returned Nov. 19 and brings 92 counts, and these are allegations: the department notes the defendants are presumed innocent. When this story first ran late Monday morning, no announcement or charging document was public, so we first rated it Unverifiable.",
+        "reason": "Updated to reflect the Justice Department's Dec. 7 announcement of the indictment, which was not public when the story first ran.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "what_would_change",
+        "old": "A Justice Department announcement, indictment or criminal complaint naming the defendants and laying out the enrollment count and dollar loss would let us move this to Matches record, Missing context or Contradicted. We didn't check the White House Fraud Ledger totals or Vance's quotes in the story.",
+        "new": "Court filings showing a different number of defendants, enrollees or dollar losses, or the charges being dropped or reduced, would change this. We didn't check the wigs-and-dresses exam allegations, the White House Fraud Ledger totals or Vance's quotes in the story.",
+        "reason": "Updated now that a Justice Department announcement exists.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "sources",
+        "old": "[{\"title\": \"Fox News: Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says, Dec. 7, 2026\", \"url\": \"https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says\"}, {\"title\": \"CMS: Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions fact sheet, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions\"}, {\"title\": \"CMS: CMS Cracks Down on Fraud, Waste, and Abuse in the Federal Health Insurance Marketplace, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/press-releases/cms-cracks-down-fraud-waste-abuse-federal-health-insurance-marketplacer\"}, {\"title\": \"Justice Department: News\", \"url\": \"https://www.justice.gov/news\"}]",
+        "new": "[{\"title\": \"Fox News: Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says, Dec. 7, 2026\", \"url\": \"https://www.foxnews.com/politics/venezuelan-nationals-accused-using-wigs-dresses-730m-healthcare-fraud-scheme-official-says\"}, {\"title\": \"CMS: Federal Marketplace (FFE and SBE-FP) Anti-Fraud Actions fact sheet, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/fact-sheets/federal-marketplace-ffe-sbe-fp-anti-fraud-actions\"}, {\"title\": \"CMS: CMS Cracks Down on Fraud, Waste, and Abuse in the Federal Health Insurance Marketplace, Sept. 22, 2026\", \"url\": \"https://www.cms.gov/newsroom/press-releases/cms-cracks-down-fraud-waste-abuse-federal-health-insurance-marketplacer\"}, {\"title\": \"Justice Department: News\", \"url\": \"https://www.justice.gov/news\"}, {\"title\": \"Justice Department: 31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme, Dec. 7, 2026\", \"url\": \"https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme\"}]",
+        "reason": "Added the Justice Department's Dec. 7 press release.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      },
+      {
+        "date": "2026-12-07",
+        "field": "correction",
+        "old": "",
+        "new": "On Dec. 7, 2026, this story was updated after the Justice Department announced the indictment later that day: the verdict changed from Unverifiable to Matches record, because the department's release confirms 31 defendants (30 Venezuelan nationals and one Colombian national), at least 536,000 fictitious enrollees and about $730 million in federal premium payments. The narration, recorded before the release, still says unverifiable.",
+        "reason": "Added the reader-facing correction note the Rectified page displays.",
+        "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+      }
+    ],
+    "correction": "On Dec. 7, 2026, this story was updated after the Justice Department announced the indictment later that day: the verdict changed from Unverifiable to Matches record, because the department's release confirms 31 defendants (30 Venezuelan nationals and one Colombian national), at least 536,000 fictitious enrollees and about $730 million in federal premium payments. The narration, recorded before the release, still says unverifiable."
   },
   {
     "id": "20261207-midday-cnn",
