@@ -1,5 +1,90 @@
 [
   {
+    "id": "20261207-field-eisenkot-forms-government",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-07T16:30:00-06:00",
+    "headline": "Eisenkot Says He Has Formed a Government to Replace Netanyahu; Coverage Differs on the Vote Deadline and His Seat Count",
+    "claim": "“Winning this vote - which must be held by next Sunday - would require the support of Israel's Arab parties or several of the far-right or ultra-Orthodox parties that have previously supported Netanyahu.” — BBC News, Dec. 6, 2026",
+    "outlet": "BBC News, “Eisenkot says he has formed a government to replace Netanyahu as Israeli PM,” Dec. 6, 2026",
+    "outlet_url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno",
+    "source_url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno",
+    "record_url": "https://main.knesset.gov.il/EN/activity/Documents/BasicLawsPDF/BasicLawTheGovernment.pdf",
+    "record_title": "Knesset, Basic Law: The Government, Sec. 13 (official English translation)",
+    "verdict": "Missing context",
+    "read": "Gadi Eisenkot, the former Israeli military chief who leads the centrist Yashar party, told President Isaac Herzog on Sunday, Dec. 6, 2026, less than three hours before the 28-day mandate Herzog granted him on Nov. 8 expired, that he had formed a government. “Mr. President, I am honored to inform you that I have decided to present the 38th government of the State of Israel to the Knesset for its confidence,” his office said. In an address, Eisenkot said, “We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength.” He did not name ministers or a cabinet lineup; talks with ultra-Orthodox United Torah Judaism over military conscription continue. Herzog told him, “I wish you every success.” Under Basic Law: The Government, Sec. 13(b), the Knesset speaker notifies the Knesset and sets a sitting to form the government “within seven days from the day of the notification of the Knesset,” and under Sec. 13(d) the government is formed once the Knesset expresses confidence in it — which requires more votes for than against, not 61 of 120. The Times of Israel reports Eisenkot formally notified Speaker Matan Kahana on Monday, Dec. 7, and Anadolu, citing Channel 12 and Yedioth Ahronoth, reports the vote is not expected before Thursday, Dec. 10. Israel's Arab-led parties, Ra'am (8 seats) and the Joint List (11), are expected to back or abstain. Netanyahu's Likud urged lawmakers: “Do not resign, do not abstain, do not flee the battlefield. Vote no.” Netanyahu remains caretaker prime minister until a new government wins confidence.",
+    "why": "The coverage agreed on the basics but not on two presentation details. First, the deadline: the BBC wrote that the confidence vote “must be held by next Sunday,” and Al Jazeera English posted, citing Israeli media, that the swearing-in was set for Wednesday. The Basic Law ties the seven-day window to the speaker's notification of the Knesset, not to Eisenkot's call to Herzog; the Times of Israel noted the law sets no explicit deadline for that notification, reported that Eisenkot notified the speaker on Monday, Dec. 7, and Israeli media cited by Anadolu now say the vote will come no earlier than Thursday. Second, the seat count: Reuters, the Times of Israel, the Washington Post and Anadolu put Eisenkot's bloc at 47 seats, while the BBC says “Yashar and three other opposition parties won 48 seats in October's general election.” None of the reports reviewed explains the one-seat difference.",
+    "what_would_change": "A Knesset announcement of the confidence-vote date, a published cabinet list or coalition agreements, or official Central Elections Committee seat totals for Eisenkot's four-party bloc would change this record. A correction from the BBC, Reuters or the Times of Israel on the seat count would too.",
+    "sources": [
+      {
+        "title": "Knesset, Basic Law: The Government (official English translation), Sec. 13",
+        "url": "https://main.knesset.gov.il/EN/activity/Documents/BasicLawsPDF/BasicLawTheGovernment.pdf"
+      },
+      {
+        "title": "BBC News, “Eisenkot says he has formed a government to replace Netanyahu as Israeli PM,” Dec. 6, 2026",
+        "url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno"
+      },
+      {
+        "title": "BBC News live, “Gadi Eisenkot tells Israel's president he is ready to form a government,” Dec. 6, 2026",
+        "url": "https://www.bbc.com/news/live/ckq6e0vd7469t"
+      },
+      {
+        "title": "BBC News (World) (@BBCWorld) on X, Dec. 6, 2026",
+        "url": "https://x.com/BBCWorld/status/2129680246400070081"
+      },
+      {
+        "title": "Reuters, “Israel's Eisenkot announces new government, set to unseat Netanyahu,” Dec. 6, 2026 (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441"
+      },
+      {
+        "title": "Reuters (@Reuters) on X, Dec. 7, 2026",
+        "url": "https://x.com/Reuters/status/2129806861285114207"
+      },
+      {
+        "title": "AP, “Israel's Eisenkot says he has formed a new government for parliament approval,” Dec. 6, 2026",
+        "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+      },
+      {
+        "title": "The Times of Israel, “With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu,” Dec. 6, 2026",
+        "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/"
+      },
+      {
+        "title": "The Times of Israel, “Eisenkot formally notifies Knesset speaker he has formed government, paving way for swearing-in within a week,” Dec. 7, 2026",
+        "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/"
+      },
+      {
+        "title": "Al Jazeera English (@AJEnglish) on X, Dec. 7, 2026",
+        "url": "https://x.com/AJEnglish/status/2129799330810962039"
+      },
+      {
+        "title": "Anadolu, “Eisenkot tells Israeli president he has formed new government,” Dec. 6, 2026",
+        "url": "https://www.aa.com.tr/en/middle-east/eisenkot-tells-israeli-president-he-has-formed-new-government/4149842"
+      },
+      {
+        "title": "Anadolu, “Israeli Premier-designate Eisenkot may present government Thursday or Sunday: Reports,” Dec. 7, 2026",
+        "url": "https://aa.com.tr/en/middle-east/israeli-premier-designate-eisenkot-may-present-government-thursday-or-sunday-reports/4150322"
+      },
+      {
+        "title": "The Washington Post, “Israel's Eisenkot says he has votes to oust Netanyahu and form government,” Dec. 6, 2026",
+        "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+      },
+      {
+        "title": "Ynetnews, “Eisenkot is set to announce a new Israeli government: what happens next?”",
+        "url": "https://www.ynetnews.com/article/sk85epfgqg"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261207-eisenkot-forms-government.mp4",
+    "script": "Coming to you virtually from Jerusalem. I'm Priya Nair. Gadi Eisenkot says he has formed a government that would replace Benjamin Netanyahu. Here's the record.\nEisenkot told President Isaac Herzog on Sunday, hours before his mandate expired, that he would bring Israel's 38th government to parliament. He called it an emergency government.\nHe has not named his ministers. Under Israeli law, the government needs more votes for than against, not 61 of 120. Israel's Arab-led parties, with 19 seats, are expected to back it.\nNetanyahu's Likud party urged lawmakers to vote no. Netanyahu stays on as caretaker prime minister until a new government wins that vote.\nHow it was told.\nOne. When is the vote? The BBC says it must be held by next Sunday. Al Jazeera posted that the swearing-in was set for Wednesday. The law gives seven days from the speaker's notice to parliament. Israeli media now say not before Thursday.\nTwo. Forty-seven seats, or forty-eight? Reuters and the Times of Israel put his bloc at 47. The BBC says 48. None of the reports we read explains the gap.\nFull report at popularalien.com. From Jerusalem, I'm Priya Nair.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Priya Nair",
+      "dateline": "Jerusalem",
+      "video_url": "https://show.popularalien.com/talk/fr-20261207-eisenkot-forms-government.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261207-eisenkot-forms-government.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261207-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-07T06:30:00-06:00",
