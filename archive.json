@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261207-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-07T06:30:00-06:00",
+    "headline": "Trump says Washington, D.C., where violent crime and murders were 'running rampant,' is now 'down to the Lowest Levels Ever Recorded'; D.C. police data show violent crime up 11% this year, and 90 homicides through Dec. 3, already more than the 88 recorded in all of 2012",
+    "video_url": "",
+    "claim": "\"Two years ago I did this in Washington, D.C., where Violent Crime and Murders were running rampant and completely out of control. Now it’s down to the Lowest Levels Ever Recorded, and we have a Free, Open, and Wonderful Capital once again.\" — President Donald Trump, Truth Social post, Dec. 6, 2026, 5:40 p.m. CT",
+    "source_url": "https://trump.fm/post/ts_117742003906964537",
+    "record_url": "https://mpdc.dc.gov/page/district-crime-data-glance",
+    "record_title": "Metropolitan Police Department (Washington, D.C.), \"District Crime Data at a Glance\": 2026 Year-to-Date Crime Comparison (as of Dec. 4, 2026), 2025 Year End Crime Data and 20-Year Homicide Trend",
+    "verdict": "Contradicted",
+    "why": "D.C. police's own year-to-date comparison, as of Dec. 4, counts 2,598 violent crimes in 2026 against 2,349 at the same point in 2025, an 11% increase driven by assaults with a dangerous weapon (1,181, up 36%), and this year's total has already passed the 2,475 violent crimes recorded in all of 2025. Homicides are down 26%, to 90, but the department's 20-year homicide trend lists 88 for all of 2012, so 2026 is already above that low. Crime did fall sharply in 2025, when violent crime dropped 29% and homicides went from 187 to 127, but neither measure is at the lowest level on record.",
+    "what_would_change": "Year-end figures from D.C. police or the FBI showing 2026 violent crime and homicides below every earlier year would move this toward 'Matches record.' The police figures are preliminary, use D.C. Code offense categories rather than the FBI's national reporting standard, and could shift with reclassifications. We didn't rate Trump's offer of federal help to New York or the 'two years ago' timing.",
+    "outlet": "Truth Social post by President Donald Trump (@realDonaldTrump), Dec. 6, 2026 (archived by trump.fm)",
+    "outlet_url": "https://trump.fm/post/ts_117742003906964537",
+    "script": "On Sunday evening, President Trump offered federal help to fight crime in New York City and pointed to Washington, D.C., as proof it works. He wrote that violent crime and murders in the capital were running rampant, and that now, quote, it's down to the lowest levels ever recorded. We checked the D.C. police department's own crime data. Through December third, the city has recorded two thousand five hundred ninety-eight violent crimes this year. That's up eleven percent from the same point last year, mostly because assaults with a dangerous weapon jumped thirty-six percent. This year's violent crime count has already passed the total for all of twenty twenty-five. Homicides are down twenty-six percent, to ninety. But the department's twenty-year homicide chart shows eighty-eight killings in all of twenty twelve, so this year has already passed that low. To be fair, D.C. crime did fall sharply last year, when violent crime dropped twenty-nine percent and homicides fell from one hundred eighty-seven to one hundred twenty-seven. But by the department's own numbers, neither violent crime nor murders are at the lowest level ever recorded. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "trump.fm archive: Donald Trump Truth Social post offering federal help on New York City crime, Dec. 6, 2026, 5:40 p.m. CT",
+        "url": "https://trump.fm/post/ts_117742003906964537"
+      },
+      {
+        "title": "Metropolitan Police Department: District Crime Data at a Glance (2026 year-to-date comparison as of Dec. 4, 2026; 2025 year-end data; 20-year homicide trend)",
+        "url": "https://mpdc.dc.gov/page/district-crime-data-glance"
+      }
+    ],
+    "read": "MPD \"2026 Year-to-Date Crime Comparison, As of December 4, 2026\" (data \"as of 12 am on the date above\"; \"should be considered 'preliminary'\"; based on D.C. Code offense definitions, not NIBRS): Homicide 2025 121, 2026 90, -26%; Sex Abuse 99 / 90, -9%; Assault w/ a Dangerous Weapon 871 / 1,181, +36%; Robbery 1,258 / 1,237, -2%; Violent Crime - Total 2,349 / 2,598, +11%; Property Crime - Total 20,334 / 17,856, -12%; All Crime - Total 22,683 / 20,454, -10%. \"2025 Year End Crime Data\": Homicide 2024 187, 2025 127, -32%; Violent Crime - Total 3,475 / 2,475, -29%. \"20-Year Homicide Trend\": 2025 127; 2024 187; 2023 274; 2022 203; 2021 226; 2020 198; 2019 166; 2018 160; 2017 116; 2016 135; 2015 162; 2014 105; 2013 104*; 2012 88; 2011 108; 2010 132; 2009 144; 2008 186; 2007 181; 2006 169. Trump's New York offer and the 'two years ago' timing: not checked.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-07T06:30:00-06:00",
+    "headline": "Fox News says the CDC's new antimicrobial resistance report finds 19 drug-resistant germs cause 9.7 million infections and over 50,000 U.S. deaths a year, with just over 2,000 of those deaths tied to the four 'urgent' threats; the CDC's figures match, but that 2,000 covers only two of the four, because the CDC has no death estimates for C. auris or drug-resistant gonorrhea",
+    "video_url": "",
+    "claim": "\"Overall, the 19 drug-resistant pathogens tracked in the report cause an estimated 9.7 million infections and over 50,000 deaths in the U.S. each year — with just over 2,000 of those annual deaths directly attributed to the four urgent threats.\" — Sadie Chafe, Fox News Digital, Dec. 6, 2026",
+    "source_url": "https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year",
+    "record_url": "https://arpsp.cdc.gov/resources/artr/ARTR_Hero_Stat_Flyer_508.pdf",
+    "record_title": "Centers for Disease Control and Prevention, \"Antimicrobial Resistance Threats: U.S. Burden Estimates, 2023\" (AR Threats Report data table, revised October 2026), with CDC's \"Antimicrobial Resistance Threats Reports\" overview page",
+    "verdict": "Missing context",
+    "why": "The CDC's burden table says the germs in its AR Threats Report cause 9.7 million infections and 50,800 deaths in the U.S. each year, based on 2023 data, and its overview page confirms the list has 19 pathogens, matching Fox. But the 'just over 2,000' deaths for the four urgent threats comes only from carbapenem-resistant Acinetobacter (817) and carbapenem-resistant Enterobacterales (1,252), which add up to 2,069; for the other two urgent threats, C. auris and drug-resistant gonorrhea, the CDC lists deaths as 'Not available.' The CDC also says its new methods mean the 2026 numbers shouldn't be directly compared with earlier reports, except for C. auris, so they don't show how much the toll has changed.",
+    "what_would_change": "CDC death estimates for C. auris and drug-resistant gonorrhea that kept the four urgent threats at about 2,000 deaths a year would move this to 'Matches record.' We didn't rate the outside expert Fox quotes, and the 'first report since before the pandemic' line holds only for the full report: the CDC also put out a 2022 special report on COVID-19's impact and a 2024 update on seven pathogens.",
+    "outlet": "Fox News Digital (Sadie Chafe), Dec. 6, 2026",
+    "outlet_url": "https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year",
+    "script": "Fox News reports that the CDC has labeled four superbugs urgent threats in its first full antimicrobial resistance threats report since before the pandemic. Fox says the nineteen drug-resistant germs in the report cause an estimated nine point seven million infections and more than fifty thousand deaths in the U.S. each year, and that just over two thousand of those deaths are directly attributed to the four urgent threats. We checked the CDC's own burden table, based on twenty twenty-three data. It does say nine point seven million infections and fifty thousand eight hundred deaths a year, and the CDC's report page lists nineteen pathogens. But the two thousand figure only covers two of the four urgent threats: eight hundred seventeen deaths from carbapenem-resistant Acinetobacter and twelve hundred fifty-two from CRE. For the other two, the fungus Candida auris and drug-resistant gonorrhea, the CDC's table says death estimates are not available. So the real toll from the four urgent threats isn't known. The CDC also warns that its new methods mean these numbers can't be directly compared with older reports. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Fox News: CDC issues urgent warning over 4 superbugs killing thousands of Americans each year, Dec. 6, 2026",
+        "url": "https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year"
+      },
+      {
+        "title": "CDC: Antimicrobial Resistance Threats, U.S. Burden Estimates, 2023 (PDF, revised October 2026)",
+        "url": "https://arpsp.cdc.gov/resources/artr/ARTR_Hero_Stat_Flyer_508.pdf"
+      },
+      {
+        "title": "CDC: Antimicrobial Resistance Threats Reports (updated Oct. 26, 2026)",
+        "url": "https://www.cdc.gov/antimicrobial-resistance/data-research/threats/index.html"
+      },
+      {
+        "title": "CDC AR Threats Report: Antimicrobial Resistance Threats (threat list)",
+        "url": "https://arpsp.cdc.gov/artr/antimicrobial-resistance-threats"
+      }
+    ],
+    "read": "CDC burden table (revised October 2026): \"In the United States each year, the bacteria and fungi included in the AR Threats Report result in 9.7 million infections (95% CI*: 8.2 million–11.7 million) and 50,800 deaths (95% CI*: 39,400–65,100).\" Candida auris: 4,523 cases; deaths \"Not available.\" Carbapenem-resistant Acinetobacter: 9,497 infections; 817 deaths (581–1,078). Carbapenem-resistant Enterobacterales (CRE): 14,878 infections; 1,252 deaths (903–1,627). Drug-resistant Neisseria gonorrhoeae: 787,000 infections; deaths \"Not available\"; costs $214,508,000. CDC overview page: \"the 2026 update to the AR Threats Report includes a list of 19 bacterial and fungal pathogens\"; \"direct comparisons to previous AR Threats Reports for all pathogens except C. auris should not be made\"; previous reports listed: 2013, 2019, \"2022 Special Report: COVID-19's Impact,\" \"2024 Update on AR in Health Care.\" CDC threat list: urgent threats are C. auris, carbapenem-resistant Acinetobacter, CRE and drug-resistant Neisseria gonorrhoeae. Helen Boucher quote in Fox: not rated.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-07T06:30:00-06:00",
+    "headline": "CNN says Army Master Sgt. Gannon Van Dyke, whose prediction-market trial begins this week, spent $33,934 on 13 Polymarket trades tied to the Maduro raid and made more than $400,000; the grand jury indictment matches, putting the bets at about $33,934 over 13 trades and his profit at about $409,881",
+    "video_url": "",
+    "claim": "\"In all, authorities allege, Van Dyke spent $33,934 in 13 trades predicting Maduro’s ouster and US operations in Venezuela. The trades were settled and Van Dyke made more than $400,000 in profits.\" — Kara Scannell and Lauren del Valle, CNN, Dec. 7, 2026",
+    "source_url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket",
+    "record_url": "https://www.justice.gov/usao-sdny/media/1437781/dl",
+    "record_title": "U.S. District Court for the Southern District of New York, United States v. Gannon Ken Van Dyke, Indictment, 26 Cr. 156 (MMG) (unsealed April 23, 2026; posted by the U.S. Attorney's Office), with the Justice Department's April 23, 2026 press release",
+    "verdict": "Matches record",
+    "why": "The indictment says that between about Dec. 27, 2025, and Jan. 2, 2026, Van Dyke 'purchased approximately $33,934 worth of \"YES\" shares on Maduro- and Venezuela-related markets' and that he 'traded on Maduro- and Venezuela-related contracts on 13 separate occasions,' then says 'in total, VAN DYKE profited approximately $409,881,' matching CNN. It also matches CNN's date for his nondisclosure agreement, Dec. 8, 2025, and the Justice Department's release confirms the five charges and the 20-year maximum for wire fraud. These are allegations: Van Dyke has pleaded not guilty, and the Justice Department's own press release gives the total bet as $33,034, which doesn't match its indictment.",
+    "what_would_change": "Trial evidence or a superseding indictment showing a different bet total, trade count or profit would change this. We checked the totals, not every trade-by-trade share count and price CNN lists, and we didn't check the trial schedule.",
+    "outlet": "CNN (Kara Scannell and Lauren del Valle), Dec. 7, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket",
+    "script": "CNN reports that this week a U.S. special forces soldier goes on trial in the first criminal case involving prediction markets. Army Master Sergeant Gannon Van Dyke is accused of using classified information about the January raid that captured Nicolas Maduro to bet on Polymarket. CNN says prosecutors allege he spent thirty-three thousand nine hundred thirty-four dollars on thirteen trades predicting Maduro's ouster and U.S. operations in Venezuela, and made more than four hundred thousand dollars in profit. We checked the grand jury indictment filed in Manhattan federal court. It says Van Dyke bought about thirty-three thousand nine hundred thirty-four dollars' worth of yes shares between December twenty-seventh and January second, on thirteen separate occasions, and that in total he profited about four hundred nine thousand eight hundred eighty-one dollars. It also matches CNN's date for the nondisclosure agreement he signed, December eighth, twenty twenty-five. One oddity: the Justice Department's own press release lists the bets as thirty-three thousand thirty-four dollars, which doesn't match its indictment. Remember, these are allegations, and Van Dyke has pleaded not guilty. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week, Dec. 7, 2026",
+        "url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket"
+      },
+      {
+        "title": "U.S. Attorney's Office, S.D.N.Y.: United States v. Gannon Ken Van Dyke, Indictment (PDF)",
+        "url": "https://www.justice.gov/usao-sdny/media/1437781/dl"
+      },
+      {
+        "title": "CourtListener: United States v. Van Dyke, 1:26-cr-00156 (S.D.N.Y.), Document 2, sealed indictment filed 04/23/26",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.662484/gov.uscourts.nysd.662484.2.0_9.pdf"
+      },
+      {
+        "title": "Justice Department: U.S. Soldier Charged With Using Classified Information To Profit From Prediction Market Bets, April 23, 2026",
+        "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets"
+      }
+    ],
+    "read": "Indictment, para. 1: Van Dyke \"misappropriated classified, nonpublic U.S. Government information about a U.S. military operation to capture Nicolas Maduro and his wife, Cilia Flores, called 'Operation Absolute Resolve,' to make more than $400,000 in illegal profits.\" Para. 4: \"On or about December 8, 2025, GANNON KEN VAN DYKE, the defendant, signed a nondisclosure agreement regarding Western Hemisphere Operations.\" Para. 10: \"between on or about December 27, 2025, and on or about January 2, 2026, at approximately 9:58 PM EST, VAN DYKE purchased approximately $33,934 worth of 'YES' shares on Maduro- and Venezuela-related markets.\" Para. 11: \"traded on Maduro- and Venezuela-related contracts on 13 separate occasions.\" Para. 15: \"In total, VAN DYKE profited approximately $409,881.\" DOJ release (April 23, 2026): \"Van Dyke made approximately 13 bets from Dec. 27, 2025, through the evening of Jan. 26\"; \"Van Dyke bet a total of approximately $33,034\"; \"allegedly profited approximately $409,881\"; charged with three Commodity Exchange Act counts (10-year maximum each), one count of wire fraud (20-year maximum) and one unlawful monetary transaction count (10-year maximum). Trial start date and individual share counts quoted by CNN: not checked.",
+    "corrections": []
+  },
+  {
     "id": "20261206-late",
     "slot": "Late Check",
     "aired_at": "2026-12-06T23:00:00-06:00",
