@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261207-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-07T23:00:00-06:00",
+    "headline": "Trump says Congress is 'willing to give unlimited amounts of money, munitions, and the most sophisticated weapons' to Ukraine; the Congressional Research Service says Congress hasn't made significant new Ukraine funding available since April 2024, and this Congress approved $400 million a year",
+    "video_url": "",
+    "claim": "\"Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the design and building of our Best and Most Sophisticated Munitions and Military Equipment, and for the protection of our Country? Their priorities are totally misguided!\" — President Donald Trump, Truth Social post, Dec. 7, 2026, 12:42 p.m. CT",
+    "source_url": "https://trump.fm/post/ts_117746495643766092",
+    "record_url": "https://www.congress.gov/crs-product/IF12040",
+    "record_title": "Congressional Research Service, \"U.S. Security Assistance to Ukraine Since 2022\" (In Focus IF12040, updated Aug. 31, 2026), citing the Special Inspector General for Operation Atlantic Resolve, P.L. 119-60 §1243 and P.L. 119-75",
+    "verdict": "Contradicted",
+    "why": "The Congressional Research Service's Aug. 31, 2026, update quotes the Pentagon-overseeing inspector general saying 'Congress has not made significant new funding available for ... the Ukraine response since April 2024,' and says the current Congress authorized $400 million a year for fiscal 2026 and 2027 and appropriated $400 million for fiscal 2026, while the president's drawdown cap for Ukraine went back to $100 million. Every Ukraine package Congress has passed came with a set dollar amount, so nothing in the record is 'unlimited.' Democrats are now pushing for new Ukraine aid in this week's shutdown talks, but none of it has passed, and lawmakers have spent the fall pressing the Pentagon to speed up the $400 million already approved.",
+    "what_would_change": "An enacted law, or a bill that has actually passed either chamber, giving Ukraine open-ended money or weapons with no dollar cap would move this toward 'Missing context.' A final year-end deal with a large new Ukraine package would also change the picture, though it would still have a set amount.",
+    "outlet": "Truth Social post by President Donald Trump (@realDonaldTrump), Dec. 7, 2026 (archived by trump.fm)",
+    "outlet_url": "https://trump.fm/post/ts_117746495643766092",
+    "script": "On Monday, with a government shutdown deadline days away, President Trump posted that it's ironic Congress is willing to give unlimited amounts of money, munitions and the most sophisticated weapons in the world to Ukraine, but not the money our own troops need. We checked the Congressional Research Service's latest rundown of U.S. aid to Ukraine, updated at the end of August. It quotes the inspector general who tracks that aid: Congress has not made significant new funding available for Ukraine since April 2024. The current Congress did approve Ukraine help, but it was $400 million a year, and the president's emergency authority to send weapons from U.S. stockpiles is back to a $100 million cap. Every Ukraine package Congress has ever passed came with a price tag. Democrats are pushing for new Ukraine aid in this week's budget talks, but nothing has passed, and members of both parties have been pressing the Pentagon to speed up the $400 million it already has. So the record doesn't show unlimited money for Ukraine. Our verdict: contradicted.",
+    "sources": [
+      {
+        "title": "trump.fm archive: Donald Trump Truth Social post on Congress and Ukraine aid, Dec. 7, 2026, 12:42 p.m. CT",
+        "url": "https://trump.fm/post/ts_117746495643766092"
+      },
+      {
+        "title": "Congressional Research Service: U.S. Security Assistance to Ukraine Since 2022 (IF12040, updated Aug. 31, 2026)",
+        "url": "https://www.congress.gov/crs-product/IF12040"
+      },
+      {
+        "title": "Kyiv Post (citing Politico): US Democrats Push for New Ukraine Aid in Budget Talks, Dec. 7, 2026",
+        "url": "https://www.kyivpost.com/post/92274"
+      },
+      {
+        "title": "Politico: Dems angle for Ukraine aid in shutdown talks, Dec. 6, 2026",
+        "url": "https://www.politico.com/news/2026/12/06/congress-ukraine-funding-shutdown-01195210"
+      }
+    ],
+    "read": "CRS IF12040 (updated Aug. 31, 2026): \"According to SIG-OAR, 'Congress has not made significant new funding available for … the Ukraine response since April 2024.' The 119th Congress authorized $400 million a year for FY2026 and FY2027 in security assistance for Ukraine (P.L. 119-60, §1243) and appropriated $400 million for FY2026 in European capacity building, including Ukraine (P.L. 119-75, Division A).\" Also: \"Congress expanded PDA and provided most USAI and FMF funding for Ukraine through a series of supplemental appropriations acts from FY2022 to FY2024\"; \"The PDA funding cap returned to $100 million for FY2025 and FY2026.\" Kyiv Post, citing Politico (Dec. 7): Democrats are seeking new Ukraine aid in year-end talks; a Nov. 9 bipartisan letter pressed Hegseth and Vought to speed delivery of the $400 million, with final deliveries projected in fiscal 2029. Not checked: the Politico article itself (fetch timed out); any year-end deal text, since none has been released.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-07T23:00:00-06:00",
+    "headline": "Fox News quotes CMS chief Dr. Mehmet Oz saying Medicare's Part A 'goes bankrupt in about six years'; the 2026 Medicare Trustees Report puts the hospital trust fund's depletion in the second quarter of 2033, but says Medicare could still pay 89% of Part A benefits after that",
+    "video_url": "",
+    "claim": "\"Medicare, which I'm in charge of running, has an expiration date. ... The Part A part goes bankrupt in about six years, so it doesn't really have the flexibility of expanding and covering everybody else.\" — Dr. Mehmet Oz, administrator of the Centers for Medicare & Medicaid Services, to Fox News Digital, as reported by Jasmine Baehr, Fox News, Dec. 7, 2026 (Fox's headline: 'Key Medicare fund could run dry in just six years without reform')",
+    "source_url": "https://www.foxnews.com/us/dr-oz-sounds-alarm-key-medicare-fund-could-run-dry-six-years-reform",
+    "record_url": "https://www.cms.gov/oact/tr/2026",
+    "record_title": "Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds, \"2026 Annual Report\" (transmitted June 9, 2026), with the Social Security and Medicare Trustees' summary (ssa.gov/oact/trsum)",
+    "verdict": "Missing context",
+    "why": "The 2026 Medicare Trustees Report projects that the Part A hospital trust fund will be depleted in the second quarter of 2033, about six and a half years from now, so Oz's timeline is about right. But 'goes bankrupt' and 'run dry' leave out what the same report says happens next: payroll taxes and other income would still cover 89% of scheduled Part A benefits in 2033, rising to 93% by 2100, so the program wouldn't shut off. The report also notes that Congress has never let this fund run out, and its range runs from 2030 under pessimistic assumptions to never running out under optimistic ones.",
+    "what_would_change": "A newer Trustees report or a CMS actuary estimate moving depletion to 2032 or earlier, or showing Part A could pay far less than 89% of benefits after depletion, would move this toward 'Matches record.' We didn't check Oz's other figures in the story, including his $47 trillion cost for Medicare for All and his $650 billion drug-pricing savings estimate.",
+    "outlet": "Fox News (Jasmine Baehr), Dec. 7, 2026",
+    "outlet_url": "https://www.foxnews.com/us/dr-oz-sounds-alarm-key-medicare-fund-could-run-dry-six-years-reform",
+    "script": "Fox News reports that Dr. Mehmet Oz, who runs Medicare and Medicaid for the Trump administration, warned Monday night at the Kennedy Center Honors that Medicare has an expiration date. Oz told Fox that the Part A part goes bankrupt in about six years, and Fox's headline says a key Medicare fund could run dry. We went to the 2026 Medicare Trustees Report, released in June. It says the Part A hospital insurance trust fund will be depleted in the second quarter of 2033. That's about six and a half years away, so Oz's timeline holds up. But the same report says what depleted means. Medicare wouldn't stop paying hospital bills. Payroll taxes and other income would still cover 89 percent of Part A benefits that year, rising to 93 percent by 2100. The trustees also note Congress has never let this fund run out. So the clock is real, but bankrupt overstates what happens when it hits zero. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "Fox News: Dr. Oz sounds alarm: Key Medicare fund could run dry in just six years without reform, Dec. 7, 2026",
+        "url": "https://www.foxnews.com/us/dr-oz-sounds-alarm-key-medicare-fund-could-run-dry-six-years-reform"
+      },
+      {
+        "title": "2026 Annual Report of the Boards of Trustees of the Federal Hospital Insurance and Federal Supplementary Medical Insurance Trust Funds (CMS)",
+        "url": "https://www.cms.gov/oact/tr/2026"
+      },
+      {
+        "title": "Social Security Administration: A Summary of the 2026 Social Security and Medicare Trustees Reports",
+        "url": "https://www.ssa.gov/oact/trsum/index.html"
+      },
+      {
+        "title": "KFF: Key Facts About Medicare Spending Trends and Projections from the 2026 Medicare Trustees Report",
+        "url": "https://www.kff.org/medicare/key-facts-about-medicare-spending-trends-and-projections-from-the-2026-medicare-trustees-report/"
+      }
+    ],
+    "read": "2026 Medicare Trustees Report: \"Trust fund reserves for the HI program, along with projected program income, are sufficient to cover the projected costs of the program over the next 7 years under the intermediate (best estimate) assumptions. The HI trust fund is projected to become depleted in the second quarter of 2033, which is one quarter earlier than projected in last year's report. Upon reserve depletion in 2033, projected income is sufficient to pay 89 percent of scheduled benefits. This percentage increases gradually to 93 percent by 2100.\" Also: \"To date, Congress has never allowed the HI trust fund to become depleted\"; \"trust fund assets would increase throughout the entire projection period under the low-cost assumptions. However, under the high-cost assumptions, asset depletion would occur in 2030.\" Letter of transmittal dated June 9, 2026. Not checked: Oz's $47 trillion Medicare for All estimate, his $650 billion drug-pricing estimate, or his 20% coinsurance remark.",
+    "corrections": []
+  },
+  {
+    "id": "20261207-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-07T23:00:00-06:00",
+    "headline": "CNN says Trump told Kennedy Center Honors guests the renovation will have '$258 million,' which CNN describes as funding previously passed by Congress; the 2025 tax-and-spending law set aside $256,657,000 for Kennedy Center repairs, about $1.3 million less",
+    "video_url": "",
+    "claim": "\"'We're fully financed, and many of you have put up money, but in addition to that, we're going to have $258 million and I'll tell you who led that charge; a man named Sen. Lindsey Graham,' he said, referring to funding previously passed by Congress for the renovation, according to an audio recording obtained by CNN.\" — Betsy Klein, CNN, Dec. 7, 2026",
+    "source_url": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
+    "record_url": "https://www.congress.gov/119/bills/hr1/BILLS-119hr1enr.htm",
+    "record_title": "H.R. 1 (One Big Beautiful Bill Act), enrolled bill, Section 60025, \"John F. Kennedy Center for the Performing Arts\" (signed into law July 4, 2025, as Public Law 119-21; text at congress.gov and govinfo.gov)",
+    "verdict": "Matches record",
+    "why": "Section 60025 of the 2025 reconciliation law, Public Law 119-21, appropriates '$256,657,000, to remain available until September 30, 2029,' for 'capital repair, restoration, maintenance backlog, and security structures' at the Kennedy Center, so CNN is right that this is money Congress already passed for the building. Trump's '$258 million' rounds the figure up by about $1.3 million, close enough that it doesn't change the point. The law also caps administrative costs at 3%, and it doesn't say who led the push for it, so we didn't check Trump's credit to Sen. Lindsey Graham.",
+    "what_would_change": "A later law adding Kennedy Center money, or rescinding or redirecting part of the $256.7 million, would change how much Congress has actually provided. A Kennedy Center or Interior Department spending plan showing different totals would also change the picture. Committee records showing who wrote Section 60025 would let us check the Graham credit.",
+    "outlet": "CNN (Betsy Klein), Dec. 7, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump",
+    "script": "The Kennedy Center Honors moved to a sports arena this year, Capital One Arena in Washington, because President Trump has closed the Kennedy Center for renovations. CNN reports that Trump told the crowd the project is fully financed, and that in addition, we're going to have 258 million dollars. CNN says he was talking about money Congress had already passed for the renovation. We pulled up the law. Section 60025 of the One Big Beautiful Bill Act, signed in July 2025, sets aside 256 million, 657 thousand dollars for capital repair, restoration, the maintenance backlog and security at the Kennedy Center, available through September 2029. So the money is real and it came from Congress. Trump's number is about 1.3 million dollars high, a rounding gap that doesn't change the story. The law doesn't say who led the push for it, so we didn't check his credit to Senator Lindsey Graham. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Kennedy Center Honors trades opera house for DC sports arena amid Trump renovation plans, Dec. 7, 2026",
+        "url": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump"
+      },
+      {
+        "title": "Congress.gov: H.R. 1 (119th Congress), enrolled bill text, Sec. 60025",
+        "url": "https://www.congress.gov/119/bills/hr1/BILLS-119hr1enr.htm"
+      },
+      {
+        "title": "GovInfo: Public Law 119-21",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+      }
+    ],
+    "read": "H.R. 1 enrolled, Sec. 60025(a): \"In addition to amounts otherwise available, there is appropriated for fiscal year 2025, out of any money in the Treasury not otherwise appropriated, $256,657,000, to remain available until September 30, 2029, for necessary expenses for capital repair, restoration, maintenance backlog, and security structures of the building and site of the John F. Kennedy Center for the Performing Arts.\" (b): \"not more than 3 percent may be used for administrative costs.\" The same $256,657,000 figure appears in the Public Law 119-21 text on govinfo.gov. Not checked: Trump's 'fully financed' claim, private donations, or who in Congress led the provision.",
+    "corrections": []
+  },
+  {
     "id": "20261207-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-07T17:30:00-06:00",
