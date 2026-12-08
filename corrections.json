@@ -1572,5 +1572,25 @@
     "new": "On Dec. 7, 2026, this story was updated after the Justice Department announced the indictment later that day: the verdict changed from Unverifiable to Matches record, because the department's release confirms 31 defendants (30 Venezuelan nationals and one Colombian national), at least 536,000 fictitious enrollees and about $730 million in federal premium payments. The narration, recorded before the release, still says unverifiable.",
     "reason": "Added the reader-facing correction note the Rectified page displays.",
     "source_url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme"
+  },
+  {
+    "story_id": "20261205-late-cnn",
+    "date": "2026-12-08",
+    "field": "why",
+    "what_changed": "why updated",
+    "old": "CENTCOM's official post, made at 9:34 p.m. CT Friday, reads word for word as CNN quotes it: 'CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman.' It adds that 'the exact cause of the incident is under investigation' and that the pilot 'remains in good condition,' which fits CNN's report of an investigation and Trump's 'good shape.' The statement doesn't say the jet was shot down or mention friendly fire; that part of CNN's report rests on three unnamed U.S. officials, and we can't check it against a public record.",
+    "new": "CENTCOM's official post, made at 9:34 p.m. CT Friday, reads word for word as CNN quotes it: 'CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman.' It adds that 'the exact cause of the incident is under investigation' and that the pilot 'remains in good condition,' which fits CNN's report of an investigation and Trump's 'good shape.' The statement doesn't say the jet was shot down or mention friendly fire; that part of CNN's report rested on three unnamed U.S. officials when we checked it. On Dec. 6, CENTCOM said its preliminary assessment found the pilot ejected 'due to incorrect targeting by another U.S. aircraft,' which confirms CNN's friendly-fire report.",
+    "reason": "Outdated: CENTCOM's Dec. 6 statement now puts the friendly-fire finding on the public record, so the line that it couldn't be checked no longer holds.",
+    "source_url": "https://x.com/CENTCOM/status/2129674865745523185"
+  },
+  {
+    "story_id": "20261205-late-cnn",
+    "date": "2026-12-08",
+    "field": "correction",
+    "what_changed": "correction added",
+    "old": "",
+    "new": "On Dec. 8, 2026, this story was updated: on Dec. 6, U.S. Central Command said its preliminary assessment found the F-16 pilot ejected 'due to incorrect targeting by another U.S. aircraft,' confirming the friendly-fire account CNN attributed to unnamed officials. The verdict, Matches record, is unchanged; the narration, recorded earlier, still says that part couldn't be checked.",
+    "reason": "Added the reader-facing correction note the Rectified page displays.",
+    "source_url": "https://x.com/CENTCOM/status/2129674865745523185"
   }
 ]
