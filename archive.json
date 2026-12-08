@@ -115,6 +115,97 @@
     "corrections": []
   },
   {
+    "id": "20261207-field-nyc-subway-chef-killing",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-07T16:30:00-06:00",
+    "headline": "Teen Indicted for Murder in Brooklyn Subway Killing of Chef; Coverage Differs on Trump's Offer and the Time of the Attack",
+    "claim": "“Trump ‘ready’ to deploy troops to NYC after chef is stomped to death by teens on subway” — The Independent (headline), Dec. 7, 2026",
+    "outlet": "The Independent, “Trump ‘ready’ to deploy troops to NYC after chef is stomped to death by teens on subway,” Dec. 7, 2026",
+    "outlet_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-national-guard-nyc-subway-attack-b3098162.html",
+    "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-national-guard-nyc-subway-attack-b3098162.html",
+    "record_url": "https://truthsocial.com/@realDonaldTrump/117742003906964537",
+    "record_title": "Donald J. Trump on Truth Social, Dec. 6, 2026, 6:40 p.m. EST (status 117742003906964537)",
+    "verdict": "Missing context",
+    "read": "Liang Jie Cai, 42, a Chinese immigrant who worked 11-hour days as a chef at a Cantonese restaurant in Brooklyn and went by Jacky, was attacked on Nov. 25, 2026, on a D train and then on the platform of the Fort Hamilton Parkway station in Brooklyn while commuting home from work, police said. He died Dec. 4. The New York City Office of Chief Medical Examiner ruled the death a homicide caused by “complications of blunt force injuries of head,” according to CBC News. Police arrested a 17-year-old boy, a 15-year-old girl and a boy who was 12 at the time and has since turned 13; their names have not been released because they are minors. On Dec. 4 the Brooklyn District Attorney's Office announced a grand jury indictment of the 17-year-old on a top count of second-degree attempted murder and said it would seek a murder charge after the medical examiner's report; on Monday, Dec. 7, District Attorney Eric Gonzalez said a grand jury had indicted him on murder, manslaughter and assault charges and that he faces “a maximum 25 to life imprisonment,” NBC News reported. The cases of the two younger defendants remain in family court. Gonzalez said “the evidence that we have now does not reveal that this crime started because of bias.” On Sunday, Dec. 6, President Donald Trump posted on Truth Social: “The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME! It will disappear, almost overnight. If Mayor Mamdani would call, we will act, IMMEDIATELY.” Mayor Zohran Mamdani posted later that evening that he had asked Trump to grant visas to Liang's family and son and to the families of the Flatbush building collapse victims, and that “the President granted both requests.” China's Foreign Ministry said its New York consulate had filed a protest and urged U.S. authorities to prevent “discriminatory” violence, CBC News reported.",
+    "why": "The coverage agreed on the basics but differed on two presentation details. First, Trump's offer: The Independent's headline said Trump was “‘ready’ to deploy troops to NYC,” and its story said he “offered to send the National Guard into New York City.” Trump's Truth Social post says the federal government “stands ready, willing, and able to help” and “If Mayor Mamdani would call, we will act, IMMEDIATELY,” and cites his 2025 Washington, D.C., effort, but it does not mention troops or the National Guard; Fox News and Mediaite described it as an offer of federal help. Second, the time of the attack: the AP and NBC News, citing police, put it at about 11:20 p.m.; CBC News, citing NYPD records it obtained, put it at about 9:20 p.m.; and the BBC put it at around 21:30 EST. None of the reports reviewed explains the difference.",
+    "what_would_change": "A Trump statement or White House announcement specifying troops or a National Guard deployment to New York City would change the first point. A public NYPD complaint report or court filing giving the time of the attack, or a correction from the AP, NBC News, CBC or the BBC, would change the second.",
+    "sources": [
+      {
+        "title": "Donald J. Trump on Truth Social, Dec. 6, 2026",
+        "url": "https://truthsocial.com/@realDonaldTrump/117742003906964537"
+      },
+      {
+        "title": "Trump's Truth archive of the Dec. 6, 2026, post (status 117742003906964537)",
+        "url": "https://www.trumpstruth.org/statuses/43865"
+      },
+      {
+        "title": "Mayor Zohran Mamdani (@NYCMayor) on X, Dec. 6, 2026",
+        "url": "https://x.com/NYCMayor/status/2129774219688812555"
+      },
+      {
+        "title": "Brooklyn District Attorney's Office, “Statement by Brooklyn DA Eric Gonzalez Following Today's Death of Jacky Jie Cai Liang,” Dec. 4, 2026",
+        "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+      },
+      {
+        "title": "The Independent, “Trump ‘ready’ to deploy troops to NYC after chef is stomped to death by teens on subway,” Dec. 7, 2026",
+        "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-national-guard-nyc-subway-attack-b3098162.html"
+      },
+      {
+        "title": "AP, “A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death,” Dec. 7, 2026",
+        "url": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
+      },
+      {
+        "title": "NBC News, “Charges against 17-year-old in subway attack of Brooklyn chef upgraded to murder,” Dec. 7, 2026",
+        "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+      },
+      {
+        "title": "NBC New York, “Murder charges filed in Brooklyn subway beating of Jacky Liang,” Dec. 7, 2026",
+        "url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+      },
+      {
+        "title": "BBC News, “What we know about New York subway killing of chef Liang Jie Cai,” Dec. 7, 2026",
+        "url": "https://www.bbc.com/news/articles/cj5y175vxe9ko"
+      },
+      {
+        "title": "CBC News, “'Horrific' NYC subway attack that left Chinese man dead sparks global outcry,” Dec. 7, 2026",
+        "url": "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727"
+      },
+      {
+        "title": "Fox News, “Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating,” Dec. 6, 2026",
+        "url": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating"
+      },
+      {
+        "title": "Fox News (@FoxNews) on X, Dec. 5, 2026",
+        "url": "https://x.com/FoxNews/status/2129284857410847185"
+      },
+      {
+        "title": "Fox News (@FoxNews) on X, Dec. 7, 2026 (Gonzalez on bias evidence)",
+        "url": "https://x.com/FoxNews/status/2130026975716643226"
+      },
+      {
+        "title": "Mediaite, “Trump Vows to Help Mamdani With Crime After Subway Killing,” Dec. 6, 2026",
+        "url": "https://www.mediaite.com/politics/trump-vows-to-help-mamdani-with-subway-crime-after-latest-killing-if-hell-call/"
+      },
+      {
+        "title": "Field Report with Marcus Okafor (video)",
+        "url": "https://show.popularalien.com/talk/fr-20261207-nyc-subway-chef-killing.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261207-nyc-subway-chef-killing.mp4",
+    "script": "Coming to you virtually from Brooklyn, New York. I'm Marcus Okafor. A chef riding the subway home was beaten, and later died. Here's the record.\nLiang Jie Cai, a 42-year-old immigrant chef, was attacked on a Brooklyn train and platform on Nov. 25. He died Dec. 4. The medical examiner ruled it a homicide.\nOn Monday, a grand jury indicted a 17-year-old on a murder charge. A 15-year-old girl and a boy who was 12 at the time face charges in family court. The district attorney says the evidence so far does not show bias.\nPresident Trump posted that the federal government would act if Mayor Zohran Mamdani called. Mamdani says he asked Trump for visas for Liang's family, and Trump granted them.\nHow it was told.\nOne. Troops? The Independent's headline says Trump is ready to deploy troops to New York. His post never mentions troops or the National Guard. It offers help if the mayor calls.\nTwo. What time was the attack? The AP, citing police, says about 11:20 p.m. CBC, citing police records, says 9:20. The BBC says 9:30. No report we read explains the gap.\nFull report at popularalien.com. From Brooklyn, I'm Marcus Okafor.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Marcus Okafor",
+      "dateline": "Brooklyn",
+      "video_url": "https://show.popularalien.com/talk/fr-20261207-nyc-subway-chef-killing.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261207-nyc-subway-chef-killing.jpg",
+      "duration_s": 85.9,
+      "published_at": "2026-12-07T21:47:00-06:00",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261207-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-07T11:30:00-06:00",
