@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261208-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-08T11:30:00-06:00",
+    "headline": "Trump shares a headline saying a 'bombshell declassified memo puts Obama inside Crossfire Hurricane probe'; the declassified NSA emails do say a Sept. 26, 2016, meeting 'involved POTUS' and the FBI, CIA and intelligence chiefs, but they tie it to a CIA task force on election interference and don't say what was discussed or decided",
+    "video_url": "",
+    "claim": "\"Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election\" — President Donald Trump, Truth Social, Dec. 8, 2026, sharing a Just the News story. The story says the memo suggests Obama \"was directly involved in the FBI's Russia collusion probe\" and that the email thread shows \"the task force had met a few days earlier at the White House and that Obama attended.\"",
+    "source_url": "https://trump.fm/post/ts_117750593870113515",
+    "record_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Obama-Crossfire-Hurricane.pdf",
+    "record_title": "National Security Agency email thread, \"Possible Small Group Task Force meeting Monday\" (Oct. 2-3, 2016), declassified by Counsel to the President Scharf on Dec. 3, 2026, posted by the White House",
+    "verdict": "Missing context",
+    "why": "The declassified emails do support part of the headline: an NSA analyst wrote on Oct. 3, 2016, that 'the previous meeting (last Monday 9/26) involved POTUS and several advisors, D/FBI, DNI, and D/CIA,' and an Oct. 2 email refers to 'the CROSSFIRE HURRICANE Task Force effort.' But the same thread describes the group as the '8 -10 people who would receive the CIA TF's reporting on election interference,' a task force run out of CIA spaces, and nothing in the unredacted text says what was discussed at the Sept. 26 meeting or shows Obama directing the FBI's investigation. 'Inside the probe' goes beyond what the four pages show.",
+    "what_would_change": "Notes, minutes or the redacted portions of the thread showing the Sept. 26 meeting discussed or steered the FBI's investigation of the Trump campaign would move this toward 'Matches record'; records showing the meeting dealt only with the CIA's intelligence reporting on Russian election interference would push it toward 'Contradicted.' We didn't check Just the News' other claims, including that later investigations found the allegations were 'cooked up by Hillary Clinton's campaign.'",
+    "outlet": "Truth Social post by President Donald Trump (@realDonaldTrump), Dec. 8, 2026, sharing Just the News (archived by trump.fm)",
+    "outlet_url": "https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+    "script": "President Trump on Tuesday morning shared a headline that reads: bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election. Crossfire Hurricane was the FBI's code name for its 2016 investigation of the Trump campaign and Russia. We read the memo itself, a four-page NSA email chain from October 2016 that the White House declassified last week. It does say that a meeting on Monday, September 26, 2016, involved POTUS and several advisors, along with the heads of the FBI, the CIA and national intelligence. And one email does use the phrase Crossfire Hurricane Task Force. But the same emails describe the group as the eight to ten people who would receive the CIA task force's reporting on election interference. Nothing in the unredacted text says what was discussed at that meeting, or shows President Obama directing the FBI's investigation. So the memo puts Obama in the room, but it doesn't show he was inside the probe. Our verdict: missing context.",
+    "sources": [
+      {
+        "title": "trump.fm archive: Donald Trump Truth Social post sharing Just the News on the declassified memo, Dec. 8, 2026, 6:04 a.m. CT",
+        "url": "https://trump.fm/post/ts_117750593870113515"
+      },
+      {
+        "title": "Just the News: Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election, Dec. 5, 2026",
+        "url": "https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during"
+      },
+      {
+        "title": "The White House: declassified NSA email thread, 'Possible Small Group Task Force meeting Monday,' Oct. 2-3, 2016 (PDF)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Obama-Crossfire-Hurricane.pdf"
+      },
+      {
+        "title": "Justice Department Office of the Inspector General: Review of Four FISA Applications and Other Aspects of the FBI's Crossfire Hurricane Investigation, Dec. 2019",
+        "url": "https://www.justice.gov/storage/120919-examination.pdf"
+      }
+    ],
+    "read": "Declassified NSA thread, every page stamped \"DECLASSIFIED BY COUNSEL TO THE PRESIDENT SCHARF ON 3 DECEMBER 2026\". Sun., Oct. 2, 2016, 5:32 p.m.: \"Quick heads up that the very small group that would meet concerning the CROSSFIRE HURRICANE Task Force effort may be called together on Monday at 1300. The analysts working on the Task Force at CIA are under the impression that a VTC connection might be possible. ... This is the small group who would have access to the reporting that is anticipated to come out of the Task Force on the election influence issue.\" Mon., Oct. 3, 9:32 a.m.: \"This would be for the DIRNSA and the 8 -10 people who would receive the CIA TF's reporting on election interference.\" Mon., Oct. 3, 9:57 a.m.: \"I'm the NSA analyst currently supporting this project from CIA spaces. The previous meeting (last Monday 9/26) involved POTUS and several advisors, D/FBI, DNI, and D/CIA. D/CIA was able to VTC. ... meeting is today 1330-1500 at the White House. The meeting is listed as 'restricted PC on sensitive topics'.\" Mon., Oct. 3, 6:03 p.m.: \"D/CIA and DD/CIA determined that their office would handle providing the Task Force products to the principal recipients.\" Names and most other text are redacted; no unredacted line describes what was discussed or decided. Not checked: Just the News' account of other declassified records, or its claim about what later investigations concluded.",
+    "corrections": []
+  },
+  {
+    "id": "20261208-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-08T11:30:00-06:00",
+    "headline": "Fox News says New York has the nation's highest combined top income tax rate at 51.8%, followed by Oregon at 50.9% and California at 50.3%, while eight no-income-tax states sit at the 37% federal rate; the Tax Foundation's 2026 table matches, though it also puts Washington at 37% and the rates reach only income above $640,600",
+    "video_url": "",
+    "claim": "\"New York leads the nation with a combined top rate of 51.8%, driven by the state's 10.9% top rate stacked on top of New York City's local income tax. Oregon ranks second at 50.9%, followed closely by California at 50.3%, meaning top earners in all three states see more than half of their top-bracket pay go straight to income taxes.\" Also: \"eight states impose zero state or no local taxes on wages, leaving their maximum combined rate anchored at the 37% federal ceiling.\" — Amanda Macias, Fox News Digital, Dec. 8, 2026",
+    "source_url": "https://www.foxnews.com/politics/how-much-paycheck-goes-taxes-new-map-reveals-states-bleed-wallet",
+    "record_url": "https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/",
+    "record_title": "Tax Foundation, \"Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026\" (Alex Durante, Dec. 3, 2026)",
+    "verdict": "Matches record",
+    "why": "The Tax Foundation's 2026 table lists New York at 51.8%, Oregon at 50.9%, California at 50.3% and Hawaii at 48.0%, and names the same eight states with no income tax at the 37% federal rate, all as Fox reports. Fox leaves out that the table also puts Washington at 37%, because its income tax hits only capital gains. And despite the 'paycheck' framing, these are top marginal rates: the 37% federal rate applies only to ordinary income above $640,600 for single filers, and the figures exclude payroll taxes.",
+    "what_would_change": "A revised Tax Foundation table, or state or city rate changes taking effect that shift the rankings, would change this. We didn't check Fox's claims about migration to Texas, Florida and Nevada, or Alex Durante's view that a New York wealth tax would push out top taxpayers.",
+    "outlet": "Fox News Digital (Amanda Macias), Dec. 8, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/how-much-paycheck-goes-taxes-new-map-reveals-states-bleed-wallet",
+    "script": "Fox News asks how much of your paycheck goes to taxes, and reports on a new Tax Foundation map. Fox says New York has the highest combined top income tax rate in the country, 51.8 percent, once you stack the federal, state and New York City rates. Oregon is second at 50.9 percent, and California third at 50.3 percent. And Fox says eight states with no income tax top out at the federal rate of 37 percent. We checked the Tax Foundation's 2026 table, and every one of those numbers matches. Two pieces of context. The table also puts Washington state at 37 percent, since its income tax only covers capital gains. And these are top marginal rates, the tax on the last dollar earned by the highest earners. The 37 percent federal bracket starts at about 640 thousand dollars for a single filer, and the figures leave out payroll taxes. So this isn't what a typical paycheck loses. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "Fox News: New York tops nation with 51.8% combined income tax rate for high earners, Dec. 8, 2026",
+        "url": "https://www.foxnews.com/politics/how-much-paycheck-goes-taxes-new-map-reveals-states-bleed-wallet"
+      },
+      {
+        "title": "Tax Foundation: Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026, Dec. 3, 2026",
+        "url": "https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/"
+      }
+    ],
+    "read": "Tax Foundation (Dec. 3, 2026): \"Combined federal, state, and local top marginal individual income tax rates exceed 50 percent in three states: New York, Oregon, and California.\" \"Eight states do not impose any income tax.\" \"Ordinary income (excluding long-term capital gains and qualified dividends) exceeding $640,600 for single filers in 2026 ($768,700 for married couples filing jointly) faces the top 37 percent marginal tax rate.\" \"Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, and Wyoming impose no income tax, while Washington's income tax applies to capital gains income only.\" \"Taxpayers living in New York City, for example, could face a rate as high as 51.8 percent.\" Table: New York 51.8% (1), Oregon 50.9% (2), California 50.3% (3), Hawaii 48.0% (4), New Jersey 47.8% (5), District of Columbia 47.8%, Minnesota 46.9% (6), Massachusetts 46.0% (9); Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming 37.0% (42). \"They exclude payroll taxes and the 3.8 percent net investment income tax.\" Not checked: New York's 10.9% state rate on its own, or Fox's migration claims.",
+    "corrections": []
+  },
+  {
+    "id": "20261208-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-08T11:30:00-06:00",
+    "headline": "CNN says Microsoft President Brad Smith wrote that it's 'imperative that governments and countries put dangerous AI capabilities off limits' and that Microsoft wants bipartisan AI safety legislation in the first half of next year, including limits on AI designed to break encryption; Microsoft's blog post and white paper match",
+    "video_url": "",
+    "claim": "\"'It's imperative that governments and countries put dangerous AI capabilities off limits,' wrote Microsoft President Brad Smith in a blog post Tuesday.\" Also: Microsoft is \"calling for bipartisan legislation in the first half of next year,\" and \"Among Microsoft's proposed restrictions are AI applications designed to break encryption.\" — David Goldman, CNN, Dec. 8, 2026",
+    "source_url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law",
+    "record_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "record_title": "Microsoft On the Issues, Brad Smith, \"AI safety can't wait\" (blog post, Dec. 8, 2026), with Microsoft's white paper \"AI Safety Can't Wait: A framework for bold action to protect the public\"",
+    "verdict": "Matches record",
+    "why": "Smith's Dec. 8 post contains the quote word for word, asks Congress to pass AI safety legislation 'on a bipartisan basis in the first half of 2027,' and lays out five steps, as CNN reports. It calls for 'clear limits' on private parties deploying AI 'designed to break encryption,' for putting autonomous recursive self-improvement 'without meaningful human primacy or oversight' off limits, and for cloud providers to 'know the customers' using AI models. The white paper's line 'We should not wait for a crisis to establish the rules' also matches CNN's quote.",
+    "what_would_change": "A revised Microsoft post or white paper that drops or softens these proposals would change this. We didn't check CNN's comparisons with Anthropic's and OpenAI's earlier proposals, the NSA encryption warning it cites, or its description of Smith's meetings on Capitol Hill.",
+    "outlet": "CNN (David Goldman), Dec. 8, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law",
+    "script": "CNN reports that Microsoft issued the most urgent plea yet from a Big Tech company to rein in artificial intelligence. CNN quotes Microsoft President Brad Smith writing that it's imperative that governments and countries put dangerous AI capabilities off limits, and says Microsoft wants bipartisan legislation in the first half of next year, including restrictions on AI designed to break encryption. We read Smith's blog post, published Tuesday, and Microsoft's white paper. The quote is there word for word. The post asks Congress to pass AI safety legislation on a bipartisan basis in the first half of 2027, and lays out five steps. It calls for clear limits on private parties using AI built to break encryption, for putting runaway AI self-improvement without human oversight off limits, and for cloud companies to know the customers using their AI models. Our verdict: matches the record.",
+    "sources": [
+      {
+        "title": "CNN: Microsoft calls for urgent action to legally restrict AI before a 'crisis', Dec. 8, 2026",
+        "url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law"
+      },
+      {
+        "title": "Microsoft On the Issues: Brad Smith, AI safety can't wait, Dec. 8, 2026",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "title": "Microsoft: AI Safety Can't Wait, white paper (PDF)",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf"
+      }
+    ],
+    "read": "Microsoft blog (Brad Smith, Dec. 8, 2026): \"Our aim is to support recent steps by the US Administration, encourage more international cooperation and ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027. We propose five steps.\" \"1. Place legal limits on the development and use of the most dangerous AI capabilities.\" \"there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.\" \"Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?\" \"It's imperative that governments and countries put dangerous AI capabilities off limits.\" \"autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits.\" \"3. Mobilize the broader tech ecosystem to prevent misuse by requiring that cloud service providers know the customers who are accessing AI models.\" \"we all know that the best time to act is before an accident, not the day after.\" White paper: \"We should not wait for a crisis to establish the rules, authorities, and capacities that governing increasingly powerful AI requires.\" Not checked: CNN's statements about Anthropic, OpenAI, the NSA warning, or Smith's Capitol Hill schedule.",
+    "corrections": []
+  },
+  {
     "id": "20261208-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-08T06:30:00-06:00",
