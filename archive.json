@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261209-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-09T17:30:00-06:00",
+    "headline": "Trump says the Fed is raising rates instead of lowering them and that it says, 'The Economy is really strong, let's kill it'; the Fed's Dec. 9 statement confirms a quarter-point hike and calls growth strong, but it ties the move to elevated inflation, and the 'kill it' line isn't in it",
+    "video_url": "",
+    "claim": "\"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them ... Instead, the Fed says, 'The Economy is really strong, let's kill it.' They've got the Inflation 'yips' ...\" — President Donald Trump, post on Truth Social, Dec. 9, 2026, 4:21 p.m. ET",
+    "source_url": "https://trump.fm/post/ts_117758446023682177",
+    "record_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "record_title": "Board of Governors of the Federal Reserve System, \"Federal Reserve issues FOMC statement\" (press release, Dec. 9, 2026, 2:00 p.m. ET)",
+    "verdict": "Missing context",
+    "why": "The Fed's statement confirms the part about raising rates: the committee voted 12-0 on Dec. 9 to 'raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent,' and it does call the economy strong, saying 'Economic activity is expanding at a strong pace.' But the words Trump puts in quotation marks, 'let's kill it,' aren't in the statement. The Fed gives a different reason: 'Inflation remains elevated,' and it says the hike 'will help support a timely return of inflation to the Committee's 2 percent goal.' So what Trump describes as the Fed's motive is his own reading, not what the statement says.",
+    "what_would_change": "A Fed statement, meeting minutes or a transcript of Chair Kevin Warsh's Dec. 9 news conference showing a Fed official saying something like 'let's kill it,' or saying the goal is to slow a strong economy for its own sake, would move this toward 'Matches record.' Trump's argument that lower rates would cut the government's interest costs and help the economy is a policy view that the Fed's statement doesn't settle.",
+    "outlet": "President Donald Trump, post on Truth Social, Dec. 9, 2026",
+    "outlet_url": "https://trump.fm/post/ts_117758446023682177",
+    "script": "President Trump posted this afternoon that the Federal Reserve is doing everything possible to kill what he calls the potentially greatest economy in history. He says that rather than raising rates, the Fed should lower them, and that the Fed is saying, quote, the economy is really strong, let's kill it. The post has more than 13 thousand likes. We checked the Fed's own statement from today. The rate hike is real. The committee voted 12 to 0 to raise its benchmark rate by a quarter point, to a range of 4 to 4 and a quarter percent. And the statement does call the economy strong. It says economic activity is expanding at a strong pace. But the words let's kill it aren't there. The Fed's stated reason is that inflation remains elevated, and it says the hike will help bring inflation back to its 2 percent goal. So the motive Trump puts in the Fed's mouth is his own reading, not what the Fed said. Our verdict: Missing context.",
+    "read": "FOMC statement, Dec. 9, 2026: \"The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. ... Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.\"",
+    "sources": [
+      {
+        "title": "President Donald Trump on Truth Social, Dec. 9, 2026 (archived at trump.fm)",
+        "url": "https://trump.fm/post/ts_117758446023682177"
+      },
+      {
+        "title": "Federal Reserve: Federal Reserve issues FOMC statement, Dec. 9, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-09T17:30:00-06:00",
+    "headline": "Fox News says the House-passed stopgap funds the government through March 19, 2027, with full-year bills for Congress and military construction-VA, and 'could contradict' the Senate's version; the House bill matches, but Senate appropriators call their own bills 'consistent' with the House's",
+    "video_url": "",
+    "claim": "\"The legislation, known as a continuing resolution (CR), would extend federal funding through March 19, 2027. If approved by the Senate ahead of the Dec. 11 deadline, it would extend government funding largely at current levels, while attaching full-year appropriations measures for the legislative branch, military construction and Veterans Affairs, and related agencies. ... The measure being considered by the House Wednesday afternoon could contradict the Senate's own version released on Tuesday.\" — Fox News (Pedro B Rodriguez-Aparicio), \"GOP spending bill clears House as government barrels toward shutdown before Christmas,\" Dec. 9, 2026",
+    "source_url": "https://www.foxnews.com/politics/gop-spending-bill-clears-house-government-barrels-toward-shutdown-before-christmas",
+    "record_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+    "record_title": "House Appropriations Committee, section-by-section summary of the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, checked with the committee's Dec. 9, 2026, release on House passage and the Senate Appropriations Committee's Dec. 8, 2026, release on its own text",
+    "verdict": "Missing context",
+    "why": "The House committee's summary matches Fox's description: Section 101 'extends government funding through March 19, 2027,' and Divisions B and C provide full-year fiscal 2027 funding for the Legislative Branch and for Military Construction, Veterans Affairs and Related Agencies; the committee's Dec. 9 release says the House passed it 344 to 74. But Fox's suggestion that the House bill 'could contradict' the Senate's version leaves out what the Senate Appropriations Committee itself said on Dec. 8: its stopgap and two full-year bills 'are consistent with the legislation released by the House Appropriations Committee, with minor technical adjustments and a new CR anomaly, Section 176.' We didn't find Fox's $173.2 billion and $8.3 billion Senate totals in the documents we checked, so we can't confirm those figures.",
+    "what_would_change": "A side-by-side of the House and Senate texts showing major differences in the stopgap or the two full-year bills, beyond the minor changes and Section 176 the Senate committee describes, would move this toward 'Matches record.' Senate or Congressional Budget Office tables showing the $173.2 billion and $8.3 billion figures would confirm those numbers. This check doesn't cover the wider Senate package of defense, Iran and other add-ons that Senate leaders are negotiating.",
+    "outlet": "Fox News (Pedro B Rodriguez-Aparicio), Dec. 9, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/gop-spending-bill-clears-house-government-barrels-toward-shutdown-before-christmas",
+    "script": "Fox News reports that the House passed a stopgap spending bill today to avoid a shutdown when funding runs out Friday. Fox says it would fund the government through March 19th, 2027, and attach full-year funding bills for Congress itself and for military construction and Veterans Affairs. Fox also says the House bill could contradict the Senate's own version, released Tuesday. We checked the House Appropriations Committee's summary of the bill. Section 101 extends funding through March 19th, and two divisions give full-year funding to the legislative branch and to military construction and the VA. The committee says the House passed it 344 to 74. But on the Senate side, the Appropriations Committee's own release says its stopgap and its two full-year bills are consistent with the House's, with minor technical changes and one new provision, Section 176. We also couldn't find Fox's Senate dollar totals in the documents we checked. The House bill matches, but the contrast with the Senate is overstated. Our verdict: Missing context.",
+    "read": "House Appropriations Committee section-by-section: \"Section 101 extends government funding through March 19, 2027, under the terms and conditions set forth in the Continuing Appropriations and Extensions Act, 2027 (Public Law 119–103).\" \"Division B provides full year appropriations for fiscal year 2027 for the Legislative Branch.\" \"Division C provides full year appropriations for fiscal year 2027 for Military Construction, Veterans Affairs, and Related Agencies.\" House Appropriations Committee release, Dec. 9, 2026: \"Today, the House of Representatives passed the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, with a vote of 344 to 74.\" Senate Appropriations Committee release, Dec. 8, 2026: \"Today, the Senate Appropriations Committee released the text of a Continuing Resolution (CR) and two full-year funding bills: Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2027, and Legislative Branch Appropriations Act, 2027. These bills are consistent with the legislation released by the House Appropriations Committee, with minor technical adjustments and a new CR anomaly, Section 176.\"",
+    "sources": [
+      {
+        "title": "Fox News: GOP spending bill clears House as government barrels toward shutdown before Christmas, Dec. 9, 2026",
+        "url": "https://www.foxnews.com/politics/gop-spending-bill-clears-house-government-barrels-toward-shutdown-before-christmas"
+      },
+      {
+        "title": "House Appropriations Committee: Section-by-section summary, Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+        "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf"
+      },
+      {
+        "title": "House Appropriations Committee: House Passes Bill to Keep Government Open, Enact MilCon-VA and Leg Branch Appropriations, Dec. 9, 2026",
+        "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+      },
+      {
+        "title": "Senate Appropriations Committee: Senate Appropriations Committee Releases Continuing Resolution, Two Full-Year Funding Bills, Dec. 8, 2026",
+        "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-continuing-resolution-two-full-year-funding-bills"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-09T17:30:00-06:00",
+    "headline": "CNN quotes Justice Gorsuch asking a lawyer for an Ohio city, 'If duh, then how do you defend your clients actions,' and says Justice Barrett asked Orthodox Jewish petitioner Daniel Grand's side no questions; the official argument transcript matches, with small wording differences",
+    "video_url": "",
+    "claim": "\"Attorney Lisa Blatt, representing University Heights, asked that the justices uphold the lower court's decision, glibly noting that 'no one needs a permit to pray in America, duh.' 'If 'duh,'' Justice Neil Gorsuch quickly refuted, 'then how do you defend your clients actions in this case? You seemed to throw them right under the bus.'\" Also: \"Justice Amy Coney Barrett did not have any questions for Grand's attorneys but pushed back when arguments about mootness reached a head. 'We may not agree the case is moot,' Barrett challenged.\" — CNN (Caitlin McCormack and Tess Phillips), Dec. 9, 2026",
+    "source_url": "https://www.cnn.com/2026/12/09/politics/supreme-court-ohio-orthodox-jew-minyan",
+    "record_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_8m59.pdf",
+    "record_title": "Supreme Court of the United States, official transcript of oral argument, Grand v. City of University Heights, Ohio, No. 25-965 (Dec. 9, 2026; Heritage Reporting Corporation, subject to final review)",
+    "verdict": "Matches record",
+    "why": "The official transcript has Blatt saying 'no one needs a permit to pray in America. Duh,' and Gorsuch replying, 'if \"Duh,\" then how do you defend your client's actions in this case?' then, 'You seem to have thrown them right under the bus,' close to CNN's wording. All eight of Barrett's turns come during Blatt's argument for the city, none while Grand's lawyer E. Joshua Rosenkranz or the government lawyer backing Grand was at the lectern, and she says, 'But we may not agree the case is moot.' CNN's quotes from Justice Sotomayor ('An injunction can only go insofar as letting him host a meeting in a home he doesn't have') and Justice Jackson also match the transcript.",
+    "what_would_change": "The court's final, reviewed transcript or the argument audio showing different words, or a question from Barrett to Grand's side, would change this verdict. This check covers CNN's quotes from the argument, not its account of the 2021 dispute or the lower-court rulings, which would need the district court and 6th Circuit opinions.",
+    "outlet": "CNN (Caitlin McCormack and Tess Phillips), Dec. 9, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/09/politics/supreme-court-ohio-orthodox-jew-minyan",
+    "script": "CNN reports on today's Supreme Court argument over Daniel Grand, an Orthodox Jewish man who says the Ohio suburb of University Heights blocked him from hosting prayer groups at his home. CNN says the city's lawyer, Lisa Blatt, told the justices no one needs a permit to pray in America, duh, and that Justice Neil Gorsuch shot back: if duh, then how do you defend your clients' actions? You seemed to throw them right under the bus. CNN also says Justice Amy Coney Barrett had no questions for Grand's lawyers. We checked the court's official transcript. Blatt did say it, duh and all. Gorsuch's reply is there too, though the transcript reads, you seem to have thrown them right under the bus. And every time Barrett spoke came during Blatt's argument for the city, including her line, we may not agree the case is moot. CNN's quotes from Justices Sotomayor and Jackson also check out. Our verdict: Matches record.",
+    "read": "Transcript, Grand v. City of University Heights, No. 25-965 (Dec. 9, 2026). Ms. Blatt: \"...the mantra of the blue brief that is pulling at all of us that no one needs a permit to pray in America. Duh.\" Justice Gorsuch: \"You say, 'Duh,' but -- but --\" ... \"Well, yeah, if you can. But, you know, if 'Duh,' then how do you defend your client's actions in this case?\" Ms. Blatt: \"So let's -- so the cease-and-desist letter, which I think --\" Justice Gorsuch: \"You seem to have thrown them right under the bus.\" Justice Barrett: \"But we may not agree the case is moot. I mean --\" Justice Sotomayor: \"An injunction can only go insofar as letting him host a meeting in a home he doesn't have. It doesn't make any sense to me.\" Justice Jackson (to Mr. Roper): \"Why is he injured -- why is he injured from having been prevented to do something that the law does not allow him to do?\" Appearances: E. Joshua Rosenkranz for the petitioner; Aaron Z. Roper, Assistant to the Solicitor General, for the United States as amicus supporting the petitioner; Lisa S. Blatt for the respondents.",
+    "sources": [
+      {
+        "title": "CNN: Supreme Court questions how to resolve challenge from Orthodox Jew who says he was discriminated against, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-ohio-orthodox-jew-minyan"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Grand v. City of University Heights, No. 25-965, Dec. 9, 2026",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_8m59.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261209-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-09T11:30:00-06:00",
