@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261209-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-09T11:30:00-06:00",
+    "headline": "Bernie Sanders says UnitedHealth raised its third-quarter profit 75% to $4.1 billion and paid its CEO $60 million in 2025; the company's SEC filings match both figures, though the CEO's pay was almost all a one-time stock option grant",
+    "video_url": "",
+    "claim": "\"UnitedHealth increased its 3rd-quarter profits by 75% to $4.1 billion. How? By raising premiums, cutting benefits & denying healthcare while paying its CEO $60 million in 2025. Unacceptable.\" — Sen. Bernie Sanders (I-Vt.), post on X, Dec. 9, 2026",
+    "source_url": "https://x.com/BernieSanders/status/2130680765386199352",
+    "record_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
+    "record_title": "UnitedHealth Group, \"UnitedHealth Group Reports Third Quarter 2026 Results\" (Exhibit 99.1 to Form 8-K filed with the SEC, Oct. 13, 2026), checked with the company's 2026 proxy statement (Schedule 14A, filed April 21, 2026), Summary Compensation Table",
+    "verdict": "Matches record",
+    "why": "UnitedHealth's third-quarter release reports net earnings attributable to shareholders of $4.110 billion, up from $2.348 billion a year earlier, a 75% increase, and the company's 2026 proxy lists CEO Stephen Hemsley's 2025 total pay at $60.9 million, $60 million of it a stock option grant. Two points of context: the comparison starts from a weak quarter, since UnitedHealth's 2025 release shows third-quarter earnings had fallen to $2.348 billion from $6.055 billion in 2024, so this year's quarter is still about a third below 2024's; and the proxy calls Hemsley's grant a one-time award that vests after three years, so it isn't cash paid in 2025. The release credits the results partly to 'pricing discipline' and 'benefit design changes,' which fits Sanders' point about premiums and benefits, but the filings don't measure claim denials, so we didn't check that part.",
+    "what_would_change": "A restatement of UnitedHealth's third-quarter results or an amended proxy showing different pay figures would change this verdict. Claims data showing whether UnitedHealth denied more care in 2026 would be needed to check the 'denying healthcare' part, which these filings don't cover.",
+    "outlet": "Sen. Bernie Sanders (I-Vt.), post on X, Dec. 9, 2026",
+    "outlet_url": "https://x.com/BernieSanders/status/2130680765386199352",
+    "script": "Senator Bernie Sanders posted this morning that UnitedHealth increased its third quarter profits by 75 percent to 4.1 billion dollars, while paying its CEO 60 million dollars in 2025. The post has been seen more than a hundred thousand times. We checked UnitedHealth's own filings with the Securities and Exchange Commission. The third quarter earnings release shows net earnings for shareholders of 4.11 billion dollars, up from 2.35 billion a year earlier. That's a 75 percent jump. And the company's proxy statement lists CEO Stephen Hemsley's total pay for 2025 at 60.9 million dollars. Two things to know. The comparison starts low. A year earlier, third quarter profit had dropped to 2.35 billion from more than 6 billion in 2024, so this quarter is still about a third below 2024. And almost all of Hemsley's pay was a one-time stock option grant that vests after three years, not cash. The filings don't measure claim denials, so we didn't check that part. On the numbers, our verdict: Matches record.",
+    "read": "UnitedHealth Group third-quarter 2026 release (Oct. 13, 2026), consolidated statements of operations, three months ended Sept. 30: \"Net earnings attributable to UnitedHealth Group common shareholders ...... $4,110 $2,348\" (2026, 2025, in millions). Release text: the medical cost ratio of 88.4% reflected \"both medical cost management and pricing discipline, as well as benefit design changes and care delivery enhancements focused on affordability and integrated value-based care.\" 2026 proxy statement, Summary Compensation Table: \"Stephen Hemsley Chief Executive Officer 2025 596,154 — — 60,000,024 — 341,884 60,938,062\" (salary, bonus, stock awards, option awards, non-equity incentive, all other, total). UnitedHealth third-quarter 2025 release (Oct. 28, 2025): \"Net earnings attributable to UnitedHealth Group common shareholders $2,348 $6,055\" (2025, 2024). Proxy, CEO pay ratio: \"a significant portion of Mr. Hemsley's compensation is due to his one-time stock option grant at time of his appointment to his role as CEO\"; letter to shareholders: \"a one-time stock option grant with a three-year cliff vesting schedule.\"",
+    "sources": [
+      {
+        "title": "Sen. Bernie Sanders on X, Dec. 9, 2026",
+        "url": "https://x.com/BernieSanders/status/2130680765386199352"
+      },
+      {
+        "title": "UnitedHealth Group: Third Quarter 2026 Results (Form 8-K Exhibit 99.1, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm"
+      },
+      {
+        "title": "UnitedHealth Group: Third Quarter 2025 Results (Form 8-K Exhibit 99.1, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000301/a2025q3exhibit991.htm"
+      },
+      {
+        "title": "UnitedHealth Group: 2026 Proxy Statement (Schedule 14A, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-09T11:30:00-06:00",
+    "headline": "Fox News says Justice Clarence Thomas wrote his dissent in the 2020 Mazars case 'joined by Justice Samuel Alito'; the Supreme Court's opinion shows Thomas and Alito each wrote his own dissent, and Alito's opens by declining to adopt Thomas's view",
+    "video_url": "",
+    "claim": "\"In a 7-2 decision in which all nine justices agreed that Mehta's order could not stand, Chief Justice John Roberts remanded the case to lower courts ... Two conservative justices dissented, arguing not that Roberts was wrong, but that the majority did not go far enough: 'Congress' legislative powers do not authorize it to engage in a nationwide inquisition with whatever resources it chooses to appropriate for itself,' Justice Clarence Thomas, a George H.W. Bush appointee, wrote in a dissent joined by Justice Samuel Alito, a George W. Bush appointee.\" — Fox News (Charles Creitz), \"Obama judge with long history of Trump rulings halts release of more USAID files,\" Dec. 8, 2026",
+    "source_url": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
+    "record_url": "https://www.supremecourt.gov/opinions/19pdf/19-715_febh.pdf",
+    "record_title": "Supreme Court of the United States, Trump v. Mazars USA, LLP, Nos. 19-715 and 19-760, 591 U.S. 848 (decided July 9, 2020), slip opinion with dissenting opinions of Justice Thomas and Justice Alito",
+    "verdict": "Contradicted",
+    "why": "The Supreme Court's opinion matches most of the passage: the vote was 7-2, Roberts wrote for the majority, the judgments were vacated and remanded, the subpoena covered Trump's records from 2011 through 2018, and the 'nationwide inquisition' line is in Thomas's dissent. But the opinion says 'THOMAS, J., and ALITO, J., filed dissenting opinions'; no one joined Thomas's dissent, and Alito's separate dissent begins by saying that while Thomas 'makes a valuable argument,' he 'would assume for the sake of argument that such subpoenas are not categorically barred.' The court also vacated the D.C. Circuit's judgment, which had upheld Judge Mehta's ruling, rather than ruling on Mehta's order directly.",
+    "what_would_change": "A version of the Mazars opinion showing Alito joining Thomas's dissent would move this to 'Matches record'; none of the court's published versions we checked shows that. A Fox News correction removing 'joined by Justice Samuel Alito' would resolve the error. This check covers only the Mazars passage, not Fox's account of Judge Mehta's Dec. 6 order on the USAID files.",
+    "outlet": "Fox News (Charles Creitz), Dec. 8, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
+    "script": "Fox News reported on a federal judge, Amit Mehta, who temporarily blocked the release of more USAID files. To show his history with President Trump, the story looks back at the 2020 Supreme Court case over Trump's financial records at the accounting firm Mazars. It says the court ruled 7 to 2, and that Justice Clarence Thomas wrote a dissent joined by Justice Samuel Alito. We checked the Supreme Court's opinion. The vote was 7 to 2, Chief Justice Roberts wrote for the majority, and the line Fox quotes, about a nationwide inquisition, is from Thomas's dissent. But nobody joined that dissent. The opinion says Thomas and Alito each filed his own dissent, and Alito's begins by saying he would not go as far as Thomas. He'd assume, for the sake of argument, that such subpoenas aren't barred outright. The court also technically vacated the appeals court's ruling, which had upheld Mehta. Our verdict: Contradicted.",
+    "read": "Trump v. Mazars USA, LLP, syllabus: \"No. 19–715, 940 F. 3d 710; No. 19–760, 943 F. 3d 627, vacated and remanded. ROBERTS, C. J., delivered the opinion of the Court, in which GINSBURG, BREYER, SOTOMAYOR, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., and ALITO, J., filed dissenting opinions.\" Majority: subpoena sought records of Trump and \"affiliated business entities from 2011 through 2018.\" Thomas dissent: \"Congress' legislative powers do not authorize it to engage in a nationwide inquisition with whatever resources it chooses to appropriate for itself. ... I would reverse in full.\" Alito dissent: \"JUSTICE THOMAS makes a valuable argument about the constitutionality of congressional subpoenas for a President's personal documents. In these cases, however, I would assume for the sake of argument that such subpoenas are not categorically barred. ... Because I find the terms of the Court's remand inadequate, I must respectfully dissent.\"",
+    "sources": [
+      {
+        "title": "Fox News: Obama judge with long history of Trump rulings halts release of more USAID files, Dec. 8, 2026",
+        "url": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files"
+      },
+      {
+        "title": "Supreme Court: Trump v. Mazars USA, LLP, 591 U.S. 848 (2020), slip opinion",
+        "url": "https://www.supremecourt.gov/opinions/19pdf/19-715_febh.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-09T11:30:00-06:00",
+    "headline": "CNN says the Justice Department's $400 million TikTok children's privacy settlement had TikTok paying $300 million up front and $100 million more if a judge lifted court-ordered restrictions, and that DOJ's announcement didn't mention Trump's DC projects; DOJ's Aug. 21 release matches",
+    "video_url": "",
+    "claim": "\"Under the deal as described to Wu, TikTok would pay the US government $300 million almost immediately, and promise to pay another $100 million if the judge agreed to lift court-ordered privacy restrictions that were still in place over the company.\" Also: \"When the Justice Department announced the settlement in August, public statements by two top political appointees, Associate Attorney General Stanley Woodward and then-civil division chief Brett Shumate made no mention of Trump's DC projects.\" — CNN (Katelyn Polantz, Kristen Holmes and Alayna Treene), Dec. 9, 2026",
+    "source_url": "https://www.cnn.com/2026/12/09/politics/inside-tiktok-settlement-trump-arch-funding",
+    "record_url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy",
+    "record_title": "U.S. Department of Justice, Office of Public Affairs, \"Justice Department Secures $400M Settlement with TikTok and ByteDance to Resolve Children's Privacy Litigation\" (Aug. 21, 2026; page updated Oct. 20, 2026)",
+    "verdict": "Matches record",
+    "why": "The Justice Department's Aug. 21 release says TikTok 'will pay $300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree' against its predecessor Musical.ly, which matches CNN's description. CNN's quotes from Woodward ('a substantial recovery while reinforcing the protections that families expect and deserve') and Shumate ('a significant monetary recovery') appear word for word, and the release says nothing about where the money would go, including Trump's Washington projects. CNN also calls the $400 million the largest federal children's privacy settlement ever; DOJ's release is more cautious, calling it 'one of the largest recoveries ever obtained in a COPPA case.'",
+    "what_would_change": "A settlement agreement or court filing showing different payment terms, or an earlier DOJ statement that tied the money to Trump's DC projects, would move this away from 'Matches record.' This check doesn't cover CNN's anonymously sourced account of internal administration talks or the plan to spend $300 million on the arch, which would need documents such as an Interior Department or National Park Service funding record.",
+    "outlet": "CNN (Katelyn Polantz, Kristen Holmes and Alayna Treene), Dec. 9, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/09/politics/inside-tiktok-settlement-trump-arch-funding",
+    "script": "CNN reports this morning on how money from TikTok's children's privacy settlement ended up slated for President Trump's projects in Washington, including a triumphal arch. CNN says that under the deal, TikTok would pay 300 million dollars almost immediately and another 100 million if a judge lifted court-ordered privacy restrictions, and that when the Justice Department announced the settlement in August, its top officials made no mention of Trump's DC projects. We checked the Justice Department's August 21st announcement. It says TikTok will pay 300 million immediately and another 100 million once a court vacates a prior consent decree against its predecessor, Musical.ly. The quotes CNN uses from Associate Attorney General Stanley Woodward and Brett Shumate are there word for word, and there's nothing in the release about where the money would go. One note: CNN calls it the largest such settlement ever, while the department calls it one of the largest. Our verdict: Matches record.",
+    "read": "DOJ Office of Public Affairs, Aug. 21, 2026: \"Today, the Department of Justice announced a $400 million settlement with TikTok, ByteDance, and affiliated entities (TikTok) resolving litigation concerning compliance with the Children's Online Privacy Protection Act and its implementing regulations (COPPA). Under the settlement, TikTok will pay $300 million immediately and an additional $100 million upon entry of an order vacating a prior consent decree entered against TikTok's predecessor, Musical.ly. The settlement represents one of the largest recoveries ever obtained in a COPPA case.\" Woodward: \"This resolution secures a substantial recovery while reinforcing the protections that families expect and deserve.\" Shumate: \"This resolution secures a significant monetary recovery and reflects the Department's commitment to ensuring children receive the full protections that Congress mandated.\" \"The Justice Department's lawsuit was filed in the U.S. District Court for the Central District of California.\"",
+    "sources": [
+      {
+        "title": "CNN: Inside the push to steer TikTok's child privacy settlement money to Trump's DC projects, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/inside-tiktok-settlement-trump-arch-funding"
+      },
+      {
+        "title": "U.S. Department of Justice: Justice Department Secures $400M Settlement with TikTok and ByteDance to Resolve Children's Privacy Litigation, Aug. 21, 2026",
+        "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261209-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-09T06:30:00-06:00",
