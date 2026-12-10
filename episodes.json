@@ -1,5 +1,128 @@
 [
   {
+    "id": "20261210-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-10T06:30:00-06:00",
+    "headline": "Bill Gates says his foundation 'has never gotten [any] taxpayer money' as Elon Musk calls USAID a 'slush fund for Bill Gates'; federal award records show no grants, contracts or subawards to the foundation since 2007, while USAID's billions went to Gavi, the vaccine alliance the foundation helped launch",
+    "video_url": "",
+    "claim": "\"Our foundation has never gotten [any] taxpayer money.\" — Microsoft co-founder Bill Gates, to Fox News Digital on Capitol Hill on Dec. 8, 2026, responding to Elon Musk's posts on X, as reported by Fox News, Dec. 10, 2026",
+    "source_url": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question",
+    "record_url": "https://www.usaspending.gov/search",
+    "record_title": "USAspending.gov (U.S. Department of the Treasury), federal award search for recipient \"Gates Foundation\" across grants, contracts, loans, direct payments, other assistance, IDVs and subawards, Oct. 1, 2007 – Dec. 9, 2026, with USAID's awards to the Gavi Alliance (AIDGHG1000001 and 7200GH22IO00006)",
+    "verdict": "Matches record",
+    "why": "USAspending.gov, the federal government's award database, returns no recipient profile and no grants, contracts, loans, direct payments or subawards to the Gates Foundation or its Gates Medical Research Institute from October 2007, the earliest date the database covers, through Dec. 9, 2026. The big federal sums Musk's side points to went to other organizations the foundation also funds, such as the Gavi vaccine alliance, which USAID awarded $2.48 billion under one 2010-2022 award and $880 million under another for 2022-2025. Gates's 'never' reaches back before 2007, which this database can't check, and the foundation's tax exemption is forgone revenue, not a payment.",
+    "what_would_change": "A federal award record, grant agreement or audit showing a U.S. agency paid money directly to the Gates Foundation would move this toward 'Contradicted.' Records from before October 2007, or from state or foreign governments, would be needed to fully confirm 'never.' This check doesn't assess Musk's broader argument that USAID money flowed to groups the foundation also funds, or his claim about emails between Gates and the agency.",
+    "outlet": "Bill Gates, remarks to Fox News Digital, Dec. 8, 2026, as reported by Fox News (Hannah Brennan), Dec. 10, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question",
+    "script": "Elon Musk has been hammering Bill Gates on X, calling the aid agency USAID a slush fund for Bill Gates and asking why Gates needs all this taxpayer money. Gates fired back on Capitol Hill. Our foundation, he told Fox News, has never gotten any taxpayer money. We checked USAspending, the federal government's database of grants and contracts. It goes back to October 2007, and it shows nothing paid to the Gates Foundation or its medical research institute. No grants, no contracts, no subawards. Where Musk's argument comes from is groups the foundation also funds. The Gavi vaccine alliance, which Gates helped launch, got more than 3 billion dollars from USAID under just two awards. But that money went to Gavi, not to the foundation. One caveat: the database can't check years before 2007, and the foundation's tax break isn't a payment. Our verdict: Matches record.",
+    "read": "USAspending API (api.usaspending.gov), queried Dec. 10, 2026: recipient keyword search for \"Gates Foundation,\" \"Bill & Melinda Gates\" and \"Bill and Melinda Gates\" returned no recipient profile (total 0); spending_by_award with recipient_search_text \"Gates Foundation\" for grants (02-05), contracts (A-D), direct payments (06, 10), loans (07, 08), other (09, 11) and IDVs, Oct. 1, 2007 – Dec. 9, 2026, returned 0 awards; the same search for \"Gates Medical Research\" returned 0; a subaward search for \"Gates Foundation\" returned 0. A control search for \"GAVI\" returned USAID award AIDGHG1000001 to GAVI ALLIANCE, $2,480,798,655, Sept. 30, 2010 – Sept. 30, 2022, and award 7200GH22IO00006 to GAVI ALLIANCE, $880,000,000, Sept. 30, 2022 – Sept. 30, 2025, described as support for \"THE 2021-2025 STRATEGY (GAVI 5.0).\" Fox News, Dec. 10, 2026: \"'Our foundation has never gotten [any] taxpayer money,' Gates told Fox News Digital on Tuesday\"; Musk: \"The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this.\"",
+    "sources": [
+      {
+        "title": "Fox News: Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today', Dec. 10, 2026",
+        "url": "https://www.foxnews.com/politics/bill-gates-pushes-back-musk-taxpayer-money-claims-wont-answer-question"
+      },
+      {
+        "title": "USAspending.gov: Advanced award search",
+        "url": "https://www.usaspending.gov/search"
+      },
+      {
+        "title": "USAspending.gov: USAID award AIDGHG1000001 to Gavi Alliance ($2.48 billion, 2010-2022)",
+        "url": "https://www.usaspending.gov/award/ASST_NON_AIDGHG1000001_072"
+      },
+      {
+        "title": "USAspending.gov: USAID award 7200GH22IO00006 to Gavi Alliance ($880 million, 2022-2025)",
+        "url": "https://www.usaspending.gov/award/ASST_NON_7200GH22IO00006_072"
+      },
+      {
+        "title": "Gates Foundation: Committed Grants Database",
+        "url": "https://www.gatesfoundation.org/about/committed-grants"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261210-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-10T06:30:00-06:00",
+    "headline": "Fox News says BLS data show food prices rose 0.5% in October and stand 2.9% higher than in September 2025; the October CPI report matches, though that 2.9% spans 13 months because the 2025 shutdown left no October 2025 reading, and the 12 months through September show 2.5%",
+    "video_url": "",
+    "claim": "\"U.S. food inflation remains elevated, with the Bureau of Labor Statistics' Consumer Price Index showing overall food prices up 0.5% in October 2026 and 2.9% higher than in September 2025.\" — Fox News (Eric Mack), in a Dec. 9, 2026, story on Missouri's antitrust lawsuit against fertilizer makers",
+    "source_url": "https://www.foxnews.com/politics/missouri-ag-places-blame-nationwide-food-price-hikes-new-lawsuit",
+    "record_url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+    "record_title": "U.S. Bureau of Labor Statistics, \"Consumer Price Index — October 2026\" (USDL-26-1685, Nov. 10, 2026), with BLS CPI-U food index series CUSR0000SAF1 (seasonally adjusted) and CUUR0000SAF1 (not seasonally adjusted)",
+    "verdict": "Matches record",
+    "why": "BLS's October report says 'the food index increased 0.5 percent in October,' seasonally adjusted, matching Fox's first figure. The unadjusted food index stood at 352.359 in October 2026 against 342.405 in September 2025, a rise of 2.9%, so Fox's second figure checks out too. Because BLS 'did not collect survey data for October 2025' during the lapse in appropriations, it published no 12-month change for October, so Fox's comparison covers 13 months; over the 12 months through September 2026, food prices rose 2.5%.",
+    "what_would_change": "A BLS revision to the October 2026 or September 2025 food index would change the figures; seasonally adjusted monthly changes are routinely revised each February. BLS's November CPI, due at 8:30 a.m. Eastern on Dec. 10, will give a newer reading but doesn't change October's numbers. 'Remains elevated' is a judgment this check doesn't score, and it doesn't assess Missouri's allegations against the fertilizer companies.",
+    "outlet": "Fox News (Eric Mack), Dec. 9, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/missouri-ag-places-blame-nationwide-food-price-hikes-new-lawsuit",
+    "script": "In a story on Missouri suing five fertilizer makers, Fox News says food inflation remains elevated, with the government's Consumer Price Index showing food prices up half a percent in October and 2.9 percent higher than in September of last year. We checked the Labor Department's October inflation report. Food prices did rise half a percent in October, after adjusting for the season. And the food index is 2.9 percent above September 2025. One wrinkle. That's a 13-month comparison, not the usual year over year, because last fall's government shutdown left the Labor Department with no October 2025 prices. Over the 12 months through September, food prices were up 2.5 percent. The November numbers come out later this morning. Our verdict: Matches record.",
+    "read": "BLS, Consumer Price Index — October 2026 (USDL-26-1685, Nov. 10, 2026): \"The food index increased 0.5 percent in October, as the food at home index rose 0.4 percent and the food away from home index increased 0.5 percent\"; \"BLS did not collect survey data for October 2025 because of a lapse in appropriations. For most CPI series, BLS could not publish October 2025 indexes. As a result, BLS cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable.\" Table A, food, seasonally adjusted monthly change: Oct. 2026 0.5; 12-month change: \"-\". BLS series CUUR0000SAF1 (food, not seasonally adjusted): October 2026 352.359; September 2026 350.905; October 2025 \"-\" (\"Data unavailable due to the 2025 lapse in appropriations\"); September 2025 342.405. BLS series CUSR0000SAF1 (food, seasonally adjusted): October 2026 352.134; September 2026 350.477. Computed: 352.359 / 342.405 = +2.9%; 350.905 / 342.405 = +2.5%. BLS release schedule: November 2026 CPI, Dec. 10, 2026, 8:30 a.m.",
+    "sources": [
+      {
+        "title": "Fox News: Missouri sues 5 fertilizer makers over alleged price-fixing cartel, Dec. 9, 2026",
+        "url": "https://www.foxnews.com/politics/missouri-ag-places-blame-nationwide-food-price-hikes-new-lawsuit"
+      },
+      {
+        "title": "U.S. Bureau of Labor Statistics: Consumer Price Index — October 2026 (USDL-26-1685, Nov. 10, 2026)",
+        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+      },
+      {
+        "title": "BLS Public Data API: CPI-U food, not seasonally adjusted, series CUUR0000SAF1",
+        "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SAF1"
+      },
+      {
+        "title": "BLS Public Data API: CPI-U food, seasonally adjusted, series CUSR0000SAF1",
+        "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUSR0000SAF1"
+      },
+      {
+        "title": "BLS: Schedule of releases for the Consumer Price Index",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261210-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-10T06:30:00-06:00",
+    "headline": "CNN says the House-passed stock bill would bar officials in all three branches from 'future purchasing and selling' of individual stocks; the bill bans new purchases but lets sales go ahead after 7 to 14 days' public notice, and it covers only Congress, the president, the vice president and Supreme Court justices",
+    "video_url": "",
+    "claim": "\"The bill, passed Wednesday and sent to the Senate for consideration, would prohibit government officials across all three branches of government from future purchasing and selling of individual stocks for publicly traded companies.\" CNN adds that the bill sets reporting requirements and penalties for \"lawmakers, President Donald Trump, Vice President JD Vance, federal judicial officers and senior executive branch officials.\" — CNN (Annie Grayer), Dec. 9, 2026",
+    "source_url": "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11235ih/html/BILLS-119hr11235ih.htm",
+    "record_title": "H.R. 11235, Stop Insider Trading Act (119th Congress), text as introduced Dec. 4, 2026 (GPO), the version listed for House floor consideration, with House Clerk Roll Call 346, Dec. 9, 2026",
+    "verdict": "Missing context",
+    "why": "The House passed H.R. 11235 296-126 on Dec. 9 on a motion to suspend the rules and pass the bill as introduced, and that text does bar the covered officials and their spouses and dependent children from buying stocks of publicly traded companies without forcing them to sell what they already own, as CNN reports. But it doesn't bar sales: a covered person may sell after a notice is publicly filed 7 to 14 days ahead, with fines for violations. The bill's list of covered individuals is members of Congress, the president, the vice president and Supreme Court justices and their families; it doesn't name other federal judges or senior executive branch officials.",
+    "what_would_change": "House text showing the passed version bans sales or reaches lower-court judges and senior executive officials would move this toward 'Matches record'; the floor record lists only the introduced text and a plain motion to pass. A Senate-amended version could change who's covered before anything becomes law. This check doesn't assess CNN's other points, such as Democrats' plans for a broader ban in January.",
+    "outlet": "CNN (Annie Grayer), Dec. 9, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill",
+    "script": "The House passed a bill Wednesday to restrict stock trading by members of Congress, the president, the vice president and Supreme Court justices. CNN reports it would prohibit officials across all three branches from future purchasing and selling of individual stocks, and lists federal judicial officers and senior executive branch officials among those covered. We read the bill, the Stop Insider Trading Act, and checked the House roll call. It passed 296 to 126. CNN's right that it bans new stock purchases, covers spouses and dependent kids, and doesn't force anyone to sell what they already own. But it doesn't ban selling. Officials can still sell, as long as they post a public notice seven to fourteen days ahead. And the bill only covers Congress, the president, the vice president and Supreme Court justices. Lower-court judges and other senior executive officials aren't in it. Our verdict: Missing context.",
+    "read": "H.R. 11235 (IH), Stop Insider Trading Act, new 5 U.S.C. 13151(1): \"The term 'covered individual' means any of the following: (A) A Member of Congress ... (B) A dependent child ... or a spouse of a Member of Congress. (C) The President, or the spouse or a dependent child ... of the President. (D) The Vice President ... (E) A Supreme Court Justice, or the spouse or a dependent child ... of the Supreme Court Justice.\" 13151(2): covered investment means \"a security issued by a publicly traded company,\" excluding excepted investment funds. 13152(a): \"no covered individual may purchase a covered investment.\" 13152(b)(1): \"No covered individual shall sell a covered investment, unless a notice of intent to sell the covered investment is made ... and publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale.\" 13153(b): fee equal to \"$2,000 or ten percent of the value of the transaction ... whichever is greater\" plus any net gain. Sec. 2(c): effective \"180 days after the date of enactment.\" House Clerk, Roll Call 346, Dec. 9, 2026, 5:49 p.m.: \"On Motion to Suspend the Rules and Pass,\" Stop Insider Trading Act, passed 296-126 (Republicans 212-1, Democrats 83-125, Independent 1-0). House floor schedule, week of Dec. 7, 2026: \"H.R. 11235 Stop Insider Trading Act,\" linked text BILLS-119hr11235ih.",
+    "sources": [
+      {
+        "title": "CNN: House lawmakers pass bill to restrict Trump, themselves from stock trading, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill"
+      },
+      {
+        "title": "GPO: H.R. 11235, Stop Insider Trading Act, introduced Dec. 4, 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11235ih/html/BILLS-119hr11235ih.htm"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 346, H.R. 11235, Dec. 9, 2026",
+        "url": "https://clerk.house.gov/Votes/2026346"
+      },
+      {
+        "title": "House floor schedule, week of Dec. 7, 2026 (docs.house.gov)",
+        "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-07"
+      },
+      {
+        "title": "NBC News: House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices, Dec. 9, 2026",
+        "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261209-late",
     "slot": "Late Check",
     "aired_at": "2026-12-09T23:00:00-06:00",
