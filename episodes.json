@@ -618,6 +618,75 @@
     "corrections": []
   },
   {
+    "id": "20261208-field-australia-china-spy-arrest",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-08T16:30:00-06:00",
+    "headline": "Sydney Accountant Charged With Collecting Information for China's Spy Agency; Coverage Differs on Whether He Was Charged and When Contact Began",
+    "claim": "“The 40-year-old Australian citizen was arrested in central Sydney on Tuesday and is expected to be charged with foreign interference offences.” — BBC News, Dec. 8, 2026",
+    "outlet": "BBC News, “Australia police arrest accountant accused of spying on Ted Hui for China,” Dec. 8, 2026",
+    "outlet_url": "https://www.bbc.com/news/articles/c6qx5ln2prvno",
+    "source_url": "https://www.reuters.com/5f374b32b07b/world/china/man-arrested-australia-accused-spying-china-2026-12-08/",
+    "record_url": "https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference",
+    "record_title": "Australian Federal Police and ASIO joint media release, “Man accused of collecting information for China charged with foreign interference offences,” Dec. 8, 2026",
+    "verdict": "Missing context",
+    "read": "The Australian Federal Police (AFP) and the Australian Security Intelligence Organisation (ASIO) said in a joint media release on Tuesday, Dec. 8, 2026, that a 40-year-old Australian citizen accused of collecting information about an Australian resident for China's Ministry of State Security (MSS) had been charged under the Counter Foreign Interference Taskforce. Police did not name him; Reuters reported that court records identified him as Yixin Shen, a Sydney accountant. He was charged with intentional foreign interference, which carries a maximum of 20 years' imprisonment, and knowingly supporting a foreign intelligence agency, which carries a maximum of 15 years. Police said he was arrested in Sydney's central business district on Tuesday, refused bail, and is expected to appear in court on Wednesday, Dec. 9. It will be alleged that he “proactively arranged contact with a member of MSS in March, 2025,” and that he compiled extensive reports of open-source material on pro-Hong Kong democracy activists, senior religious leaders, current and former high office holders and former parliamentarians, and senior Australian government officials. Police also allege he hired a private investigator to collect personal details of an Australian-based pro-Hong Kong democracy activist, “including his address, occupation, bank details, assets and associates,” with the intention of feeding the information back to the MSS. The police release does not name that activist; the BBC said it had confirmed he is former Hong Kong legislator Ted Hui, now based in Adelaide, and the ABC said it had been told the same. Police said there is “no information to suggest any threat or contact with those individuals occurred.” Police said the man was intercepted by Australian Border Force officers on his return from China on Sunday, Dec. 6, and a mobile phone was seized. The investigation, Operation Gravensteen, began in August 2025 following an ASIO investigation and is ongoing. China's Foreign Ministry spokesperson Mao Ning said she was “not familiar” with the matter and that China opposes “using spying activities as the pretext to smear China,” ABC News and Reuters reported.",
+    "why": "The coverage agreed on the basics but differed on two presentation details. First, whether he had been charged: the BBC wrote that the man “is expected to be charged with foreign interference offences,” and News24 Australia posted early on X that he was “expected to be charged.” The AFP-ASIO release says he “has been charged,” and that he was “charged and refused bail to appear in court tomorrow”; Reuters and the ABC also reported he had been charged. Second, when the contact with China's spy agency began: The Nightly wrote, “It's understood the accountant first proactively engaged with China's Ministry of State Security in February 2025.” The AFP-ASIO release says he “proactively arranged contact with a member of MSS in March, 2025,” and Reuters, citing police, also says March 2025. Neither report explains the difference.",
+    "what_would_change": "A court record or charge sheet from his Dec. 9 appearance, or a correction from the BBC or News24, would settle the first point. An AFP statement or court document giving the date of first contact with the MSS, or a correction from The Nightly, would change the second.",
+    "sources": [
+      {
+        "title": "Australian Federal Police and ASIO, “Man accused of collecting information for China charged with foreign interference offences,” Dec. 8, 2026",
+        "url": "https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference"
+      },
+      {
+        "title": "Reuters, “Australian man accused of spying for China charged with foreign interference,” Dec. 8, 2026",
+        "url": "https://www.reuters.com/5f374b32b07b/world/china/man-arrested-australia-accused-spying-china-2026-12-08/"
+      },
+      {
+        "title": "BBC News, “Australia police arrest accountant accused of spying on Ted Hui for China,” Dec. 8, 2026",
+        "url": "https://www.bbc.com/news/articles/c6qx5ln2prvno"
+      },
+      {
+        "title": "ABC News, “Federal police charge suspected Chinese spy Shen Yixin in Sydney,” Dec. 8, 2026",
+        "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+      },
+      {
+        "title": "The Nightly, “Yixin Shen: Sydney accountant who allegedly spied for China to appear before court,” Dec. 8, 2026",
+        "url": "https://thenightly.com.au/politics/australia/a-40-year-old-sydney-accountant-who-allegedly-spied-for-china-to-appear-before-court-c-23268085"
+      },
+      {
+        "title": "AP, “Australia's federal police arrest a man they accuse of compiling spy dossiers for China,” Dec. 8, 2026",
+        "url": "https://apnews.com/article/australia-spy-china-foreign-interference-beijing-police-30d0b0da6ee52a397a0816ee1741185a"
+      },
+      {
+        "title": "AFP, “Australia charges man over allegedly helping Chinese spy agency,” Dec. 8, 2026",
+        "url": "https://www.afp.com/en/australia-charges-man-over-allegedly-helping-chinese-spy-agency"
+      },
+      {
+        "title": "The Guardian, “Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders,” Dec. 8, 2026",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+      },
+      {
+        "title": "Reuters (@Reuters) on X, Dec. 8, 2026",
+        "url": "https://x.com/Reuters/status/2130188123183436069"
+      },
+      {
+        "title": "AFP News Agency (@AFP) on X, Dec. 8, 2026",
+        "url": "https://x.com/AFP/status/2130149962121986200"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261208-australia-china-spy-arrest.mp4",
+    "script": "Coming to you virtually from Sydney, Australia. I'm Lena Sato. A Sydney accountant has been charged with collecting information for China's spy agency. Here's the record.\nThe Australian Federal Police say they arrested the 40-year-old Australian citizen in central Sydney on Tuesday. He was charged with two foreign interference offences and refused bail. He's due in court Wednesday.\nPolice allege he arranged contact with China's Ministry of State Security in March 2025, and compiled dossiers on pro-Hong Kong democracy activists, religious leaders and Australian office holders.\nThey also allege he hired a private investigator to collect one activist's address and bank details. Police didn't name the activist. The BBC and the ABC say it is former Hong Kong lawmaker Ted Hui.\nHow it was told.\nOne. Charged yet? The BBC wrote that the man is expected to be charged with foreign interference offences. The police release says he was charged on Tuesday and refused bail.\nTwo. When did the contact start? The Nightly says February 2025. The police release, and Reuters citing police, say March 2025.\nFull report at popularalien.com. From Sydney, I'm Lena Sato.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Lena Sato",
+      "dateline": "Sydney",
+      "video_url": "https://show.popularalien.com/talk/fr-20261208-australia-china-spy-arrest.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261208-australia-china-spy-arrest.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261208-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-08T11:30:00-06:00",
