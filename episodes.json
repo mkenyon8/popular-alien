@@ -2018,6 +2018,45 @@
     "corrections": []
   },
   {
+    "id": "20261206-reframe-aljazeera-iran-five-tankers-hormuz",
+    "slot": "ReFrame",
+    "lead": false,
+    "aired_at": "2026-12-06T09:00:00-06:00",
+    "label": "Story of the Day",
+    "claim": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "outlet": "Al Jazeera",
+    "outlet_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "record_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "record_title": "Al Jazeera, “Five oil tankers catch fire in Strait of Hormuz, Iran says,” Dec. 5, 2026",
+    "read": "Al Jazeera reports that Iran's Revolutionary Guard (IRGC) navy said five oil tankers \"which had committed multiple violations, including the illicit transport of crude oil, the use of unauthorised routes and the transfer of cargo to larger vessels, were struck by explosions and intense fires\" in the eastern Strait of Hormuz on Saturday, Dec. 5, 2026. The statement, carried by IRNA and state TV, did not name the vessels, say what caused the explosions or report casualties, and the claim could not be independently verified. It came a day after the Guards said three tankers had hit naval mines, and as the UK Maritime Trade Operations reported four separate attacks on tankers off the UAE's Fujairah and Dibba. Iran announced that five tankers 'were struck by explosions' without saying who struck them, while calling them violators of a blockade it imposed itself. Notice the passive voice: it lets a warning sound like an accident. The IRGC navy gets a D: begging the question. Calling the routes 'unauthorised' and the oil 'illicit' assumes the very thing in dispute, that Iran's blockade gives it the right to approve passage through an international strait, and the passive 'were struck' hides the actor. Foreign Minister Abbas Araghchi gets a C-: special pleading. He says neither military force nor sanctions can resolve the conflict, on the same day Iran's own navy announced it was enforcing a blockade by force. Al Jazeera earns a B: well attributed and specific, but the headline softens the IRGC's 'struck by explosions' to 'catch fire,' and the story never says the claim couldn't be independently verified, which DW and The Defense Post both state. Graded C- across 3 arguments (IRGC navy D; Abbas Araghchi C-; Al Jazeera B). Scorecard: 33% valid, 33% cogent, 0% supported, 60% fallacy-free.",
+    "grade": "C-",
+    "scores": {
+      "valid": 33,
+      "cogent": 33,
+      "supported": 0,
+      "fallacy_free": 60
+    },
+    "why": "Iran announced that five tankers 'were struck by explosions' without saying who struck them, while calling them violators of a blockade it imposed itself. Notice the passive voice: it lets a warning sound like an accident. Key question: If these tankers were simply 'struck by explosions,' who struck them, and how did the Guards know all five were violators the same evening?",
+    "sources": [
+      {
+        "title": "Al Jazeera, “Five oil tankers catch fire in Strait of Hormuz, Iran says,” Dec. 5, 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      },
+      {
+        "title": "DW, “Iran: 5 tankers hit in Strait of Hormuz, IRGC says,” Dec. 5, 2026",
+        "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330"
+      },
+      {
+        "title": "ReFrame the Facts with Professor Reid — full episode (video)",
+        "url": "https://show.popularalien.com/talk/sotd-20261206-iran-five-tankers-hormuz-full.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/sotd-20261206-iran-five-tankers-hormuz-full.mp4",
+    "script": "Good evening, I'm Professor Reid, and this is ReFrame. Tonight... Al Jazeera reports: Five oil tankers catch fire in Strait of Hormuz, Iran says.\nLet's grade the headline.\nHere's the question worth asking. If these tankers were simply 'struck by explosions,' who struck them, and how did the Guards know all five were violators the same evening?\nDon't just read the news. ReFrame it.",
+    "corrections": []
+  },
+  {
     "id": "20261206-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-06T06:30:00-06:00",
