@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261209-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-09T23:00:00-06:00",
+    "headline": "Hillary Clinton says Trump 'hasn't even deported in his six years' as many people as her husband did; DHS records back her only if border 'returns' count, since formal removals in Bill Clinton's years, about 870,000, trail Trump's first term alone, about 1.2 million",
+    "video_url": "",
+    "claim": "\"And if you look at the numbers, here's the great irony: Even though people have been shot and murdered in the streets by ICE agents with this big deportation push, he hasn't even deported in his six years, first term and the two of this one, as many people as my husband did.\" — Former Secretary of State Hillary Clinton, on the \"High Stakes\" podcast with Kara Swisher, as quoted by Fox News, Dec. 9, 2026",
+    "source_url": "https://www.foxnews.com/media/hillary-clinton-says-trump-deserves-some-credit-securing-border-deported-fewer-than-clinton-obama",
+    "record_url": "https://ohss.dhs.gov/topics/immigration/yearbook/2023/table39",
+    "record_title": "DHS Office of Homeland Security Statistics, Yearbook of Immigration Statistics 2023, \"Table 39. DHS Repatriations: Fiscal Years 1892 to 2023\"",
+    "verdict": "Missing context",
+    "why": "DHS's yearbook counts 869,630 removals, meaning deportations under a removal order, in fiscal years 1993 through 2000, which roughly cover Bill Clinton's presidency, against 1,195,780 in fiscal 2017 through 2020, roughly Trump's first term, before any of his second-term removals are counted. Clinton's comparison holds only if 'returns,' people sent back without a removal order, mostly at the border, count as deportations: the same table lists 12,290,910 removals and returns combined for 1993-2000, against 1,793,940 for 2017-2020. DHS keeps the two categories separate, and Clinton didn't say which one she meant.",
+    "what_would_change": "If Clinton was counting removals and returns together, DHS's numbers back her comparison, and a clarification from her saying so would move this toward 'Matches record.' Official DHS totals for fiscal 2025 and 2026 would complete Trump's count, but this check doesn't depend on them, because his first-term removals alone already exceed the Clinton-era total. It doesn't assess her remarks about Presidents Bush and Obama or about ICE shootings.",
+    "outlet": "Former Secretary of State Hillary Clinton, \"High Stakes\" podcast, as quoted by Fox News, Dec. 9, 2026",
+    "outlet_url": "https://www.foxnews.com/media/hillary-clinton-says-trump-deserves-some-credit-securing-border-deported-fewer-than-clinton-obama",
+    "script": "Hillary Clinton says that for all of President Trump's deportation push, he hasn't deported as many people in his six years as her husband did. We checked the Department of Homeland Security's yearbook, which counts deportations by fiscal year. It splits them into two kinds. Removals are formal deportations under a court or immigration order. Returns are people sent back without an order, mostly caught at the border. On removals, Bill Clinton's years add up to about 870 thousand. Trump's first term alone comes to about 1.2 million, before counting anyone removed since he returned to office. Clinton's numbers only work if returns count too. Add them in, and the Clinton years top 12 million, against about 1.8 million in Trump's first term. She didn't say which measure she meant. Our verdict: Missing context.",
+    "read": "DHS Office of Homeland Security Statistics, Table 39 (rounded to the nearest ten): Removals, FY1993-2000: 42,540; 45,670; 50,920; 69,680; 114,430; 174,810; 183,110; 188,470 (total 869,630). Removals, FY2017-2020: 286,670; 327,280; 347,320; 234,510 (total 1,195,780). Total removals and returns, FY1993-2000: 12,290,910; FY2017-2020: 1,793,940 (FY2020 also lists 206,790 Title 42 expulsions). Definitions: \"Removals are the compulsory and confirmed movement of an inadmissible or deportable alien out of the United States based on an order of removal.\" \"Returns are the confirmed movement of an inadmissible or deportable alien out of the United States not based on an order of removal.\"",
+    "sources": [
+      {
+        "title": "Fox News: Hillary Clinton says Trump deserves 'some credit' for securing border, but deported fewer than Clinton, Obama, Dec. 9, 2026",
+        "url": "https://www.foxnews.com/media/hillary-clinton-says-trump-deserves-some-credit-securing-border-deported-fewer-than-clinton-obama"
+      },
+      {
+        "title": "DHS Office of Homeland Security Statistics: Table 39. DHS Repatriations: Fiscal Years 1892 to 2023",
+        "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2023/table39"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-09T23:00:00-06:00",
+    "headline": "Fox News says four companies control roughly 81% of U.S. beef processing capacity, up from 25% in 1977, citing USDA; USDA's 81% is the top four packers' share of steer and heifer slaughter in 2025, not capacity, and the 1977 number comes from a different Census measure",
+    "video_url": "",
+    "claim": "\"Four companies control roughly 81% of U.S. beef processing capacity, a sharp rise from 25% in 1977, according to the U.S. Department of Agriculture.\" — Fox News (Louis Casiano), \"Trump administration launches probe into foreign-owned meatpacking 'cartel',\" Dec. 9, 2026",
+    "source_url": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel",
+    "record_url": "https://www.ams.usda.gov/sites/default/files/media/PSD2025AnnualReport.pdf",
+    "record_title": "USDA Agricultural Marketing Service, \"Packers and Stockyards Division: Annual Report, Fiscal Year 2025\" (November 2026), Table 3, checked with USDA Economic Research Service, \"Consolidation in U.S. Meatpacking\" (Agricultural Economic Report No. 785), Table 3-1",
+    "verdict": "Missing context",
+    "why": "USDA's Packers and Stockyards Division reports that 'the four largest packers that slaughter steers and heifers accounted for 81 percent of total steer and heifer slaughter in CY 2025,' counted by head processed, not plant capacity; for cows and bulls the top four's share was 43 percent. The 25% figure for 1977 does appear in a USDA Economic Research Service report, but it's a Census Bureau measure of the four largest firms' share of the value of all cattle-slaughter shipments, a different series that the report says runs higher than USDA's head counts. Concentration has risen sharply, but Fox's two numbers aren't measured the same way, and the 81% covers fed-cattle slaughter, not all beef processing capacity.",
+    "what_would_change": "A USDA table showing the four largest firms with 81% of total beef slaughter or processing capacity, or a 1977 figure measured the same way as the 2025 steer and heifer share, would move this toward 'Matches record.' This check doesn't assess the administration's 'cartel' accusations against JBS and National Beef; USDA announced its compliance review of the two companies on Dec. 9, and it hasn't produced findings.",
+    "outlet": "Fox News (Louis Casiano), Dec. 9, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel",
+    "script": "Fox News, reporting on the Trump administration's new probe of meatpackers JBS and National Beef, says four companies control roughly 81 percent of U.S. beef processing capacity, up from 25 percent in 1977, according to the Agriculture Department. We checked USDA's own numbers. The 81 percent is real, but it measures something narrower. USDA's latest Packers and Stockyards report says the four biggest packers handled 81 percent of steer and heifer slaughter last year, counted by head, not by plant capacity. For cows and bulls, their share was 43 percent. The 25 percent from 1977 shows up in an older USDA research report, but it's a Census Bureau measure based on the dollar value of all cattle slaughter, a different yardstick. Concentration really has climbed, but these two numbers aren't apples to apples. Our verdict: Missing context.",
+    "read": "USDA AMS, Packers and Stockyards Division Annual Report, FY2025, Table 3, \"Annual Four-Firm Concentration Ratios as Percent of Total Head Among Cattle and Hog Packing – Federally-Inspected Plants\": 2025: Steers & Heifers 81, Cows & Bulls 43, Hogs 63. \"The four largest packers that slaughter steers and heifers accounted for 81 percent of total steer and heifer slaughter in CY 2025.\" \"Both the cattle and hog markets are moderately concentrated according to the most recent horizontal merger guidelines issued by the DOJ and FTC.\" USDA ERS, AER-785: \"Four-firm concentration in cattle slaughter remained stable from 1963 through 1977, then rose from 25 percent in 1977 to 71 percent in 1992 (table 3-1).\" Table 3-1 is titled \"Four-firm concentration ratios, shipments basis, in four slaughter industries\" (source: U.S. Bureau of the Census). \"GIPSA cattle concentration falls consistently below the Census measures.\"",
+    "sources": [
+      {
+        "title": "Fox News: Trump administration launches probe into foreign-owned meatpacking 'cartel', Dec. 9, 2026",
+        "url": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel"
+      },
+      {
+        "title": "USDA AMS: Packers and Stockyards Division Annual Report, Fiscal Year 2025",
+        "url": "https://www.ams.usda.gov/sites/default/files/media/PSD2025AnnualReport.pdf"
+      },
+      {
+        "title": "USDA Economic Research Service: Consolidation in U.S. Meatpacking (AER-785)",
+        "url": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/41108/18011_aer785_1_.pdf?v=89741"
+      },
+      {
+        "title": "USDA: Secretary Rollins Announces Full Scale Compliance Review of JBS and National Beef, Dec. 9, 2026",
+        "url": "https://www.usda.gov/about-usda/news/press-releases/2026/12/09/secretary-rollins-announces-full-scale-compliance-review-jbs-and-national-beef-upcoming-oversight"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261209-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-09T23:00:00-06:00",
+    "headline": "CNN says the Trump administration 'stripped away' the ABA's power to accredit law schools after finding 26 violations, with students keeping federal aid during an 18-month transition; the Education Department's release matches, but under current federal rules the accreditor's planned appeal puts the decision on hold",
+    "video_url": "",
+    "claim": "\"The Trump administration on Wednesday stripped away the American Bar Association's long-standing ability to accredit law schools ... In a news release, the Education Department said it found 26 instances in which the ABA had violated federal regulations ... the Education Department said Wednesday that during the 18-month transition period, 'students will retain their eligibility for federal student aid.'\" — CNN (Piper Hudspeth Blackburn), \"Trump administration withdraws American Bar Association's authority to accredit law schools,\" Dec. 9, 2026",
+    "source_url": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
+    "record_url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized",
+    "record_title": "U.S. Department of Education, \"U.S. Department of Education Terminates the Council of the Section of Legal Education and Admissions to the Bar of the American Bar Association as a Federally Recognized\" (press release, Dec. 9, 2026), checked with 34 CFR 602.37, \"Appealing the senior Department official's decision to the Secretary\"",
+    "verdict": "Missing context",
+    "why": "The department's release matches CNN's main points: it 'terminated' the ABA Council as a federally recognized accreditor 'effective immediately' after 'at least 26 instances of noncompliance,' and says schools get 'up to 18 months' to find another accreditor while 'students will retain their eligibility for federal student aid.' The findings were against the ABA Council, the accrediting arm that CNN itself notes operates separately from the ABA. What's missing is the appeal's effect: CNN reports the council will appeal, but under the current federal rule an accreditor's appeal to the Education Secretary 'stays the decision of the senior Department official until final disposition of the appeal,' and the council says its appeal 'will stay the immediate impact on students.'",
+    "what_would_change": "If the council doesn't file its appeal within the rule's deadlines (10 business days for notice, 30 days for the appeal), or if the department shows the stay doesn't apply to this decision, the termination stands as CNN describes and this would move toward 'Matches record.' A final decision by the Education Secretary, or a court ruling, would settle whether the ABA Council keeps its recognition. A department rule published Oct. 30, 2026, that changes these procedures takes effect July 1, 2027.",
+    "outlet": "CNN (Piper Hudspeth Blackburn), Dec. 9, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
+    "script": "CNN reports the Trump administration today stripped away the American Bar Association's long-standing power to accredit law schools, after the Education Department found 26 instances of the group breaking federal rules, and that students keep their federal aid during an 18-month transition. We checked the department's release. It says it terminated the ABA's accrediting council effective immediately, cites at least 26 instances of noncompliance, and gives schools up to 18 months to find a new accreditor, with student aid continuing in the meantime. That matches. But CNN also reports the council is appealing, and leaves out what that does. Under the department's own current rule, an appeal to the Education Secretary stays the decision until the appeal is resolved. The council says its appeal will stay the immediate impact on students. Our verdict: Missing context.",
+    "read": "Education Department release, Dec. 9, 2026: \"Today, the U.S. Department of Education (the Department) terminated the Council of the Section of Legal Education and Admissions to the Bar of the American Bar Association (ABA Council) as a federally recognized accreditor, effective immediately. Under Secretary Nicholas Kent issued the decision following findings of at least 26 instances of noncompliance with federal regulations by the ABA Council.\" \"Consistent with the Department's past practice, affected institutions will have up to 18 months to obtain accreditation from another federally recognized accrediting agency. During this transition period, students will retain their eligibility for federal student aid.\" 34 CFR 602.37(a): \"The agency may appeal the senior Department official's decision to the Secretary. Such appeal stays the decision of the senior Department official until final disposition of the appeal.\" Courthouse News, Dec. 9, 2026, quoting council chair Carla Pratt: \"We are appealing the Department's decision, as there is no legal basis to deny recognition. ... The appeal will stay the immediate impact on students.\"",
+    "sources": [
+      {
+        "title": "CNN: Trump administration withdraws American Bar Association's authority to accredit law schools, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department"
+      },
+      {
+        "title": "U.S. Department of Education: Department terminates the ABA Council as a federally recognized accreditor, Dec. 9, 2026",
+        "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-terminates-council-of-section-of-legal-education-and-admissions-bar-of-american-bar-association-federally-recognized"
+      },
+      {
+        "title": "eCFR: 34 CFR 602.37, Appealing the senior Department official's decision to the Secretary",
+        "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-602/subpart-C/section-602.37"
+      },
+      {
+        "title": "Courthouse News Service: Trump administration revokes American Bar Association's accreditation power, Dec. 9, 2026",
+        "url": "https://www.courthousenews.com/trump-administration-revokes-american-bar-associations-accreditation-power/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261209-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-09T17:30:00-06:00",
