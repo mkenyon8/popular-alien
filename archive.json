@@ -1789,6 +1789,85 @@
     "corrections": []
   },
   {
+    "id": "20261206-field-hamas-military-chief-killed",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-06T16:30:00-06:00",
+    "headline": "Israel Says It Killed Hamas' Military Chief in Gaza City; Coverage Differs on His Name and How Many Chiefs Came Before",
+    "claim": "“Nafiz Sobaih was the third leader of Hamas’ military wing killed by Israel since the militant group’s longtime leader, Yahya Sinwar, was struck in October 2024.” — AP, Dec. 6, 2026",
+    "outlet": "BBC News, “Hamas military chief killed in overnight Gaza strike,” Dec. 6, 2026",
+    "outlet_url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+    "source_url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+    "record_url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december-26-pr/hamas-military-leader-in-gaza-nafid-zibeh-was-eliminated/",
+    "record_title": "Israel Defense Forces, “Hamas’ Military Leader in Gaza, Nafid Zibeh, Was Eliminated,” press release, Dec. 6, 2026",
+    "verdict": "Missing context",
+    "read": "The Israel Defense Forces said the head of Hamas' military wing, whom it calls Nafid Zibeh, was killed in an aerial strike in Gaza City on Sunday, Dec. 6, 2026, in a joint operation with the Shin Bet security agency. The IDF said he had led the military wing “following the elimination of Mohammed Odeh and Izz al-Din al-Haddad in May,” had previously commanded the Daraj Tuffah Battalion, served as deputy commander of the Gaza City Brigade and headed Hamas' military intelligence, and was killed “in order to remove the threat he posed.” It said Hamas under his leadership had obstructed disarmament “in violation of the ceasefire agreement.” Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz said in a joint statement, “As we promised, no Hamas leader will be immune.” Hamas spokesman Basem Naim confirmed the death on Telegram, calling it “a profound loss,” and Hamas' Qassam Brigades said three more commanders, Malek Shubeir, Mustafa Ammar and Mahmoud al-Hosari, were killed in the same strike. Gaza's Health Ministry said six people were killed, including two children, and 12 were injured; Reuters reports that the Palestinian Education Ministry named the children as Elias Zughra, 6, and Bilal Abu Shaaban, 17. The IDF said it used “precision munitions and aerial surveillance” to mitigate harm to civilians.",
+    "why": "The coverage agreed on the basics but not on two presentation details. First, the man's name: the IDF's English release writes “Nafid Zibeh,” Reuters “Nafez Sbeih,” the BBC and Al Jazeera “Nafez Sabih,” the AP “Nafiz Sobaih” and NPR “Nafiz Subaih” — five spellings of one Arabic name, rarely flagged as such. Second, the count: Reuters says Israel “has now killed five heads of Hamas' military wing since October 7, 2023,” and the BBC calls him “the fifth commander to lead Hamas's military wing” since the war began, while the AP calls him “the third leader of Hamas' military wing killed by Israel since” Yahya Sinwar was killed in October 2024. The IDF's own release lists four predecessors — Yahya Sinwar (Oct. 16, 2024), Mohammed Sinwar (May 13, 2025), Izz al-Din al-Haddad (May 15, 2026) and Mohammad Odeh (May 26, 2026) — which makes him the fourth killed after Yahya Sinwar by the IDF's list. An early Al Jazeera report also said six were killed “including a child”; later reports from Reuters, NPR and Anadolu say two children.",
+    "what_would_change": "A correction from Reuters, the BBC or the AP on the count of military-wing chiefs, or a different list of predecessors from the IDF or Hamas, would change this record. A revised casualty count from Gaza's Health Ministry would too.",
+    "sources": [
+      {
+        "title": "Israel Defense Forces, “Hamas’ Military Leader in Gaza, Nafid Zibeh, Was Eliminated,” press release, Dec. 6, 2026",
+        "url": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/december-26-pr/hamas-military-leader-in-gaza-nafid-zibeh-was-eliminated/"
+      },
+      {
+        "title": "BBC News, “Hamas military chief killed in overnight Gaza strike,” Dec. 6, 2026",
+        "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
+      },
+      {
+        "title": "BBC News (World) (@BBCWorld) on X, Dec. 6, 2026",
+        "url": "https://x.com/BBCWorld/status/2129477702440698118"
+      },
+      {
+        "title": "BBC News Arabic, Qassam Brigades statement on Nafez Sabih, Dec. 6, 2026",
+        "url": "https://www.bbc.com/arabic/articles/c6y80197z58mo"
+      },
+      {
+        "title": "Reuters, “Israeli military kills chief of Hamas' armed wing in Gaza strike,” Dec. 6, 2026",
+        "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/"
+      },
+      {
+        "title": "Reuters (@Reuters) on X, Dec. 6, 2026",
+        "url": "https://x.com/Reuters/status/2129615600775295100"
+      },
+      {
+        "title": "AP, “Israeli strike kills Hamas' military chief and 3 others in Gaza,” Dec. 6, 2026",
+        "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25"
+      },
+      {
+        "title": "Al Jazeera, “Israel says it kills Hamas commander Nafez Sabih in Gaza attack,” Dec. 6, 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+      },
+      {
+        "title": "Al Jazeera English (@AJEnglish) on X, Dec. 6, 2026",
+        "url": "https://x.com/AJEnglish/status/2129485267337986397"
+      },
+      {
+        "title": "NPR, “Israeli strike kills Hamas military chief in Gaza,” Dec. 6, 2026",
+        "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+      },
+      {
+        "title": "Anadolu, “Hamas confirms military wing chief, 3 other commanders killed in Israeli strike in Gaza City,” Dec. 6, 2026",
+        "url": "https://www.aa.com.tr/en/middle-east/hamas-confirms-military-wing-chief-3-other-commanders-killed-in-israeli-strike-in-gaza-city/4149614"
+      },
+      {
+        "title": "Field Report with Lena Sato (video)",
+        "url": "https://show.popularalien.com/talk/fr-20261206-hamas-military-chief-killed.mp4"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261206-hamas-military-chief-killed.mp4",
+    "script": "Coming to you virtually from Gaza City. I'm Lena Sato. Israel says an overnight air strike here killed the head of Hamas' armed wing. Here's the record.\nThe Israeli military says it killed him Sunday in a joint strike with the Shin Bet. It says he took over Hamas' military wing after his predecessors were killed in May, and was killed to remove the threat he posed.\nHamas confirmed his death. Its armed wing says three more of its commanders died in the same strike. A Hamas spokesman called it a profound loss.\nGaza's health ministry says six people were killed, including two children, and 12 were injured. The Israeli military says it used precision munitions and aerial surveillance to limit harm to civilians.\nHow it was told.\nOne. What's his name? The Israeli military writes Nafid Zibeh. Reuters, Nafez Sbeih. The BBC and Al Jazeera, Nafez Sabih. The AP, Nafiz Sobaih. NPR, Nafiz Subaih.\nTwo. Fifth, or third? Reuters and the BBC call him the fifth head of Hamas' military wing killed since October 2023. The AP calls him the third killed since Yahya Sinwar. The Israeli military's own list names four predecessors, starting with Sinwar.\nFull report at popularalien.com. From Gaza City, I'm Lena Sato.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Lena Sato",
+      "dateline": "Gaza City",
+      "video_url": "https://show.popularalien.com/talk/fr-20261206-hamas-military-chief-killed.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261206-hamas-military-chief-killed.jpg",
+      "note": "Field reports state facts and show receipts; they never grade.",
+      "duration_s": 89.4,
+      "published_at": "2026-12-10T02:42:00-06:00"
+    }
+  },
+  {
     "id": "20261206-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-06T11:30:00-06:00",
