@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261211-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-11T11:30:00-06:00",
+    "headline": "Hakeem Jeffries says the House farm bill is 'saving SNAP benefits by delaying these cuts for two years, when we'll have a new president'; the bill does push the 2025 law's state cost-share from fiscal 2028 to 2030, after the next inauguration, but those are charges to states, not direct benefit cuts, and the bill still needs the Senate and a signature",
+    "video_url": "",
+    "claim": "\"Saving SNAP benefits by delaying these cuts for two years, when we'll have a new president, is a big deal.\" — House Minority Leader Hakeem Jeffries, D-N.Y., Friday morning news conference, Dec. 11, 2026, as quoted by Roll Call (Paul M. Krawzak)",
+    "source_url": "https://www.rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm",
+    "record_title": "H.R. 11270, Farm, Food, and National Security Act of 2026 (119th Congress), as introduced Dec. 9, 2026, Sec. 4102, 'State cost share delay' (GPO/govinfo); checked with House Clerk Roll Call 355 (passage 376-43, Dec. 11, 2026), the Rules Committee's closed rule H. Res. 1693, Public Law 119-21 Sec. 10105 (the 2025 SNAP state cost-share), and the 20th Amendment",
+    "verdict": "Missing context",
+    "why": "The bill's Sec. 4102 changes the 2025 reconciliation law's 'beginning in fiscal year 2028' to 'Beginning in fiscal year 2030,' a two-year delay that would start after the next president takes office on Jan. 20, 2029, so his timing is right. But the 'cuts' are a new requirement in Public Law 119-21 that states with SNAP payment error rates of 6% or more pay 5% to 15% of benefit costs; the law doesn't directly lower anyone's benefits, and the bill also drops a provision that had already delayed the start to 2029 or 2030 for the highest-error states. The House passed the bill 376-43 under a closed rule, but it still needs Senate passage and the president's signature before anything is 'saved.'",
+    "what_would_change": "Enactment of H.R. 11270 with Sec. 4102 intact would settle the delay as law. A CBO or USDA analysis showing states would respond to the cost-share mostly by cutting benefits would make 'cuts' closer to accurate; Senate changes to the delay, or a veto, would move this further from the record.",
+    "outlet": "Roll Call (Paul M. Krawzak), Dec. 11, 2026",
+    "outlet_url": "https://www.rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house",
+    "script": "The House passed a new five-year farm bill today, 376 to 43, and Democratic Leader Hakeem Jeffries said, Saving SNAP benefits by delaying these cuts for two years, when we'll have a new president, is a big deal. We checked the bill and the 2025 law it changes. Last year's Republican budget law makes states with high food stamp error rates pay five to fifteen percent of benefit costs, starting in fiscal 2028. Section 4102 of the farm bill moves that start to fiscal 2030, which begins in October 2029, after the next inauguration. So the two years and the timing hold up. But those are charges to states, not direct cuts to anyone's benefits, and the bill still has to pass the Senate and be signed. Our verdict: Missing context.",
+    "read": "H.R. 11270 (IH), Sec. 4102, State Cost Share Delay: Section 4(a)(2)(B) of the Food and Nutrition Act of 2008 \"is amended-- (1) in clause (i) ... by striking ``Subject to clause (iii), beginning in fiscal year 2028'' and inserting ``Beginning in fiscal year 2030''; and (2) by striking clauses (ii) and (iii) and inserting ...\" Public Law 119-21, Sec. 10105: \"beginning in fiscal year 2028, if the payment error rate of a State ... is ... less than 6 percent, ... the State share shall be 0 percent\"; 6 to 8 percent, \"the State share shall be 5 percent\"; 8 to 10 percent, \"10 percent\"; 10 percent or more, \"15 percent.\" \"(iii) Delayed implementation ... the implementation date under clause (i) for that State shall be fiscal year 2029\" [or 2030]. House Clerk, Roll Call 355, Dec. 11, 2026, H R 11270, On Passage: Passed, Yeas 376 (R 168, D 207, I 1), Nays 43 (all Republicans), Not voting 12. Rules Committee, H. Res. 1693: \"Closed rule for H.R. 11270.\" 20th Amendment: \"The terms of the President and Vice President shall end at noon on the 20th day of January.\"",
+    "sources": [
+      {
+        "title": "Roll Call: Overwhelming bipartisan support powers farm bill through House, Dec. 11, 2026",
+        "url": "https://www.rollcall.com/2026/12/11/overwhelming-bipartisan-support-powers-farm-bill-through-house"
+      },
+      {
+        "title": "GPO/govinfo: H.R. 11270, Farm, Food, and National Security Act of 2026, as introduced Dec. 9, 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270ih/html/BILLS-119hr11270ih.htm"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 355, H.R. 11270, On Passage, Dec. 11, 2026",
+        "url": "https://clerk.house.gov/Votes/2026355"
+      },
+      {
+        "title": "House Rules Committee: H.R. 11270, Farm, Food, and National Security Act of 2026 (H. Res. 1693, closed rule)",
+        "url": "https://rules.house.gov/bill/119/hr-11270"
+      },
+      {
+        "title": "GPO/govinfo: Public Law 119-21, Sec. 10105, Matching funds requirements (SNAP state cost share)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+      },
+      {
+        "title": "National Archives: U.S. Constitution, Amendments 11-27 (20th Amendment)",
+        "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261211-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-11T11:30:00-06:00",
+    "headline": "Fox News says a new HHS rule could require parents to 'prove U.S. citizenship' to enroll kids in Head Start and could free up about $124.7 million for citizens and qualified aliens; the proposal also accepts green-card holders and other qualified immigrants, and that $124.7 million is an estimate of slots shifted, about half from kids who are themselves eligible",
+    "video_url": "",
+    "claim": "\"The Department of Health and Human Services (HHS) under the Trump administration proposed a rule on Thursday that could require parents to prove U.S. citizenship in order to enroll their kids in Head Start programs. ... According to the proposal, the new rule could free up approximately $124.7 million worth of services to documented U.S. citizens and qualified aliens.\" — Fox News (Lindsay Kornick), \"Trump administration proposes US citizenship requirement for enrolling in Head Start programs,\" Dec. 11, 2026",
+    "source_url": "https://www.foxnews.com/media/trump-administration-proposes-us-citizenship-requirement-enrolling-head-start-programs",
+    "record_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+    "record_title": "Federal Register, Vol. 91, No. 237, Dec. 11, 2026, HHS Administration for Children and Families, notice of proposed rulemaking \"Ensuring Program Integrity for Head Start Programs,\" 45 CFR Part 1306, RIN 0970-AD47, FR Doc. 2026-25211 (filed Dec. 10, 2026)",
+    "verdict": "Missing context",
+    "why": "The proposed rule's text says a child is eligible only if 'the child and one parent or legal guardian of the child is a U.S. citizen, a national of the United States, or a qualified alien,' so U.S. citizenship isn't the only way in, as the headline suggests; Fox's story does quote that line further down. The $124.7 million is HHS's estimate of 'annual transfers,' slots shifted from current families, and the agency says about half would come from children who are themselves citizens or qualified aliens but whose households can't document a qualifying parent. HHS also says nonprofit providers, about two-thirds of Head Start grant recipients, are exempt from SAVE verification, and the rule is only proposed, with comments open until Jan. 11, 2027.",
+    "what_would_change": "A final rule that limits Head Start to citizens alone, or drops the qualified-alien category, would make the 'citizenship requirement' framing match. A revised HHS estimate that counts the $124.7 million as new money rather than reallocated slots would support 'free up' as written.",
+    "outlet": "Fox News (Lindsay Kornick), Dec. 11, 2026",
+    "outlet_url": "https://www.foxnews.com/media/trump-administration-proposes-us-citizenship-requirement-enrolling-head-start-programs",
+    "script": "Fox News reports the Trump administration has proposed a rule that could require parents to prove U.S. citizenship to enroll their kids in Head Start, and says it could free up about one hundred twenty-five million dollars in services. We read the proposal in today's Federal Register. It does require checking status, but the child and one parent must be a citizen, a U.S. national, or a qualified alien, which includes green card holders and refugees. So it's not citizenship alone. And the hundred twenty-five million is an estimate of slots shifted from current families each year. HHS says about half would come from kids who qualify themselves but whose parents can't show papers. It's a proposal, open for comment until January eleventh. Our verdict: Missing context.",
+    "read": "Federal Register, Dec. 11, 2026, proposed 45 CFR 1306.01(a): \"a pregnant woman or a child is eligible only if: (1) The pregnant woman is a United States citizen, a United States national, or a Qualified alien as defined in 8 U.S.C. 1641(b); or (2) The child and one parent or legal guardian of the child is a U.S. citizen, a national of the United States, or a qualified alien as defined in 8 U.S.C. 1641.\" Summary: \"ACF estimates that the proposed rule would result in approximately $124.7 million in annual transfers. These transfers would reflect the reallocation of existing expenses going to increasing available slots ... approximately half from aliens receiving Head Start services who are not qualified aliens ... and half from otherwise qualified potential recipients whose households cannot provide documentation of at least one parent being a U.S. citizen, U.S. national or qualified alien.\" \"non-profit providers--which represent approximately two-thirds of Head Start grant recipients--are exempt from SAVE verification.\" DATES: \"Please submit comments on this NPRM on or before January 11, 2027.\" \"[FR Doc. 2026-25211 Filed 12-10-26; 8:45 am]\"",
+    "sources": [
+      {
+        "title": "Fox News: Trump administration proposes US citizenship requirement for enrolling in Head Start programs, Dec. 11, 2026",
+        "url": "https://www.foxnews.com/media/trump-administration-proposes-us-citizenship-requirement-enrolling-head-start-programs"
+      },
+      {
+        "title": "Federal Register: Ensuring Program Integrity for Head Start Programs (proposed rule, FR Doc. 2026-25211), Dec. 11, 2026",
+        "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+      },
+      {
+        "title": "GPO/govinfo: Federal Register PDF, 2026-25211, Dec. 11, 2026",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25211.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261211-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-11T11:30:00-06:00",
+    "headline": "CNN says a divided appeals court ruled 2-1 that the Pentagon can't punish Sen. Mark Kelly over his 'refuse illegal orders' video, quoting Judge Pan that the government 'does not deny that it retaliated'; the D.C. Circuit opinion matches, though it upholds a preliminary injunction while the case goes on, over Judge Henderson's dissent",
+    "video_url": "",
+    "claim": "\"A divided federal appeals court on Friday said the Defense Department cannot punish Democratic Sen. Mark Kelly for urging US service members in a video last year to refuse illegal orders. ... The ruling from the DC US Circuit Court of Appeals was 2-1. ... 'The government does not deny that it retaliated against Kelly for his publicly expressed political viewpoint,' Judge Florence Pan wrote ... 'The video's central message — that servicemembers can and must refuse illegal orders — is an accurate statement of military policy and the law,' Pan added. The decision upholds a ruling from the DC District Court previously blocking Hegseth's actions.\" — CNN (Dan Berman), \"Pete Hegseth can't punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules,\" Dec. 11, 2026",
+    "source_url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
+    "record_url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf",
+    "record_title": "U.S. Court of Appeals for the D.C. Circuit, Kelly v. Hegseth, No. 26-5070, opinion decided Dec. 11, 2026 (Opinion for the Court by Judge Pan; concurrence by Judge Pillard; dissent by Judge Henderson), on appeal from D.D.C. No. 1:26-cv-00081",
+    "verdict": "Matches record",
+    "why": "The D.C. Circuit's opinion was decided Dec. 11 by a panel of Henderson, Pillard and Pan, with Pan writing for the court, Pillard concurring and Henderson dissenting, so it was 2-1. CNN's quotes from Pan and Pillard appear word for word, including 'The government does not deny that it retaliated against Kelly' and 'the nation can ill afford their silence.' One thing to know: the court affirmed the district court's preliminary injunction, which bars the censure letter and the Navy's proceedings while the lawsuit continues; it isn't a final judgment, and Henderson's dissent says 'This case is about power, not rights.'",
+    "what_would_change": "Rehearing by the full D.C. Circuit, a Supreme Court stay or reversal, or a later final judgment for the government would change whether the Pentagon can punish Kelly. A corrected or amended opinion with different vote lines or wording would change the match.",
+    "outlet": "CNN (Dan Berman), Dec. 11, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
+    "script": "CNN reports a divided federal appeals court ruled two to one today that the Defense Department can't punish Senator Mark Kelly for a video urging service members to refuse illegal orders. We read the D.C. Circuit's opinion. Judge Florence Pan wrote for the court, Judge Cornelia Pillard concurred, and Judge Karen Henderson dissented. CNN's quotes match, including Pan's line that the government does not deny it retaliated against Kelly for his political viewpoint, and that the video's message is an accurate statement of military policy and the law. One detail: the court upheld a preliminary injunction that blocks the censure and the Navy's review while the case goes on. It's not the final word. Our verdict: Matches record.",
+    "read": "D.C. Circuit, No. 26-5070, \"Argued May 7, 2026 Decided December 11, 2026.\" \"Before: HENDERSON, PILLARD, and PAN, Circuit Judges. Opinion for the Court filed by Circuit Judge PAN. Concurring Opinion filed by Circuit Judge PILLARD. Dissenting Opinion filed by Circuit Judge HENDERSON.\" Pan: \"The government does not deny that it retaliated against Kelly for his publicly expressed political viewpoint, but it argues that Kelly's speech was not protected by the First Amendment because military retirees may not counsel servicemembers 'to refuse lawful orders.'\" \"The video's central message -- that servicemembers can and must refuse illegal orders -- is an accurate statement of military policy and the law.\" \"We affirm the district court's preliminary-injunction order.\" Pillard, concurring: \"it is difficult to overstate the gravity of diminishing retirees' speech rights. By all accounts, the Secretary's actions have cast a deep chill on military veterans across the country. Given all that former members of the military contribute to public life, the nation can ill afford their silence.\" Henderson, dissenting: \"This case is about power, not rights.\"",
+    "sources": [
+      {
+        "title": "CNN: Pete Hegseth can't punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules, Dec. 11, 2026",
+        "url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers"
+      },
+      {
+        "title": "U.S. Court of Appeals for the D.C. Circuit: Kelly v. Hegseth, No. 26-5070, opinion, Dec. 11, 2026",
+        "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf"
+      },
+      {
+        "title": "U.S. Court of Appeals for the D.C. Circuit: Opinions released Dec. 11, 2026",
+        "url": "https://media.cadc.uscourts.gov/opinions/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261211-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-11T06:30:00-06:00",
