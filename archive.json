@@ -1,5 +1,5 @@
 [
-{
+  {
     "id": "20261210-late",
     "slot": "Late Check",
     "aired_at": "2026-12-10T23:00:00-06:00",
@@ -40,7 +40,7 @@
     ],
     "corrections": []
   },
-{
+  {
     "id": "20261210-late-fox",
     "slot": "Late Check",
     "aired_at": "2026-12-10T23:00:00-06:00",
@@ -73,7 +73,7 @@
     ],
     "corrections": []
   },
-{
+  {
     "id": "20261210-late-cnn",
     "slot": "Late Check",
     "aired_at": "2026-12-10T23:00:00-06:00",
@@ -224,6 +224,79 @@
       }
     ],
     "corrections": []
+  },
+  {
+    "id": "20261210-field-house-stock-trading-ban",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-10T16:30:00-06:00",
+    "headline": "House Votes to Bar Top Officials From Buying Stocks; Coverage Differs on Whether It Bans Trading and on the Sponsor's Name",
+    "claim": "“House passes bill banning stock trading in all branches of government” — The Washington Post, page title, Dec. 9, 2026",
+    "outlet": "The Washington Post, “House votes to ban lawmakers and top federal officials from buying stocks while in office,” Dec. 9, 2026",
+    "outlet_url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
+    "source_url": "https://www.investing.com/news/stock-market-news/us-house-passes-ban-on-government-officials-buying-stocks-5077890",
+    "record_url": "https://www.congress.gov/votes/house/119-2/346",
+    "record_title": "Congress.gov, House Roll Call Vote 346, H.R. 11235, Stop Insider Trading Act, Dec. 9, 2026",
+    "verdict": "Missing context",
+    "read": "The House of Representatives on Wednesday, Dec. 9, 2026, passed H.R. 11235, the Stop Insider Trading Act, by a vote of 296 to 126 under a motion to suspend the rules, which requires a two-thirds majority, according to House Roll Call Vote 346 on Congress.gov. Republicans voted 212 to 1 in favor, Democrats 83 to 125, and the one independent voted yes; 10 members did not vote. The bill, sponsored by Rep. Bryan Steil, R-Wis., chairman of the House Administration Committee, would bar members of Congress, the president, the vice president and Supreme Court justices, along with their spouses and dependent children, from buying individual stocks, NBC News, NPR and Reuters reported. Those officials could keep stocks they already hold and could sell them after giving advance public notice; NPR reported that diversified funds would be exempt. A broader measure from Rep. Anna Paulina Luna, R-Fla., which would also have covered cryptocurrency and other digital assets, failed 242 to 177, short of the two-thirds it needed, NBC News and Yahoo Finance reported. Steil's bill now goes to the Senate. Reuters reported that it is unclear whether the Senate will take it up before adjourning at the end of the year or whether President Donald Trump would sign it. Many Democrats who voted no said the bill falls short because it lets officials keep their stock portfolios; House Democratic Leader Hakeem Jeffries has said Democrats will push a full ban when they take the majority in January.",
+    "why": "The coverage agreed on the vote count but differed on two presentation details. First, what is banned: The Washington Post's page title reads “House passes bill banning stock trading in all branches of government,” while the Post's own headline says the bill would ban officials “from buying stocks,” and NPR and Yahoo Finance report that officials could still hold and sell stocks they already own. The bill, as reported, bars purchases, not all trading. Second, the sponsor's name: Reuters referred to “House Administration Committee Chairman Brian Steil.” The House roll call lists him as “Steil, Bryan [R-WI],” and NPR and NBC News spell it Bryan.",
+    "what_would_change": "The enrolled bill text on Congress.gov showing a ban on sales as well as purchases would change the first point. A House record listing the sponsor as Brian, or a Reuters correction, would settle the second.",
+    "sources": [
+      {
+        "title": "Congress.gov, House Roll Call Vote 346, Dec. 9, 2026",
+        "url": "https://www.congress.gov/votes/house/119-2/346"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House of Representatives, Roll Call 346, Dec. 9, 2026",
+        "url": "https://clerk.house.gov/Votes/2026346"
+      },
+      {
+        "title": "Reuters, “US House passes ban on government officials buying stocks,” Dec. 9, 2026 (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/us-house-passes-ban-on-government-officials-buying-stocks-5077890"
+      },
+      {
+        "title": "NBC News, “House passes bill to ban stock purchases by lawmakers, the president, vice president and Supreme Court justices,” Dec. 9, 2026",
+        "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818"
+      },
+      {
+        "title": "NPR, “House passes bill that would ban lawmakers from buying stocks,” Dec. 9, 2026",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+      },
+      {
+        "title": "The Washington Post, “House votes to ban lawmakers and top federal officials from buying stocks while in office,” Dec. 9, 2026",
+        "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
+      },
+      {
+        "title": "Yahoo Finance, “House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.,” Dec. 10, 2026",
+        "url": "https://finance.yahoo.com/markets/article/house-passes-bill-to-limit-washington-officials-stock-trading-time-is-running-out-for-the-senate-to-act-235746822.html"
+      },
+      {
+        "title": "AP, “House passes bill to curb stock trading by government officials,” Dec. 9, 2026",
+        "url": "https://apnews.com/article/congress-stock-trading-bill-0f800dc2e57cda07fa98c65b73d61bdb"
+      },
+      {
+        "title": "The Hill, “House passes bill banning congressional and executive stock purchases,” Dec. 9, 2026",
+        "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/"
+      },
+      {
+        "title": "Reuters (@Reuters) on X, Dec. 9, 2026",
+        "url": "https://x.com/Reuters/status/2130882771954405572"
+      },
+      {
+        "title": "The Washington Post (@washingtonpost) on X, Dec. 9, 2026",
+        "url": "https://x.com/washingtonpost/status/2130837423550501180"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261210-house-stock-trading-ban.mp4",
+    "script": "Coming to you virtually from Washington, D.C. I'm Diego Ramirez. The House voted to bar top federal officials from buying stocks. Here's the record.\nThe House roll call shows the Stop Insider Trading Act passed Wednesday, 296 to 126, clearing the two-thirds it needed. Republicans voted 212 to 1. Democrats split, 83 to 125.\nNBC and NPR report Bryan Steil's bill covers members of Congress, the president, the vice president, Supreme Court justices and their families. They couldn't buy stocks, but could keep and sell what they own.\nA broader bill from Republican Anna Paulina Luna failed, 242 to 177. Steil's bill now goes to the Senate, where Reuters says its timing is unclear.\nHow it was told.\nOne. Trading, or buying? The Washington Post's page title says the House passed a bill banning stock trading. Its own headline, and the other reports, say the ban is on buying. Officials could still hold and sell.\nTwo. The sponsor's name. Reuters called him Brian Steil. The House roll call lists him as Bryan Steil, Republican of Wisconsin.\nFull report at popularalien.com. From Washington, I'm Diego Ramirez.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Diego Ramirez",
+      "dateline": "Washington",
+      "video_url": "https://show.popularalien.com/talk/fr-20261210-house-stock-trading-ban.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261210-house-stock-trading-ban.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
   },
   {
     "id": "20261210-midday",
