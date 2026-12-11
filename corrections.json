@@ -1592,5 +1592,109 @@
     "new": "On Dec. 8, 2026, this story was updated: on Dec. 6, U.S. Central Command said its preliminary assessment found the F-16 pilot ejected 'due to incorrect targeting by another U.S. aircraft,' confirming the friendly-fire account CNN attributed to unnamed officials. The verdict, Matches record, is unchanged; the narration, recorded earlier, still says that part couldn't be checked.",
     "reason": "Added the reader-facing correction note the Rectified page displays.",
     "source_url": "https://x.com/CENTCOM/status/2129674865745523185"
+  },
+{
+    "story_id": "20261208-late-cnn",
+    "date": "2026-12-10",
+    "field": "record_url",
+    "what_changed": "record_url updated",
+    "old": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_1bo2.pdf",
+    "new": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_cb7d.pdf",
+    "reason": "Outdated link: the Supreme Court replaced its argument transcript file, and the old address now returns a 404 error. The new file is the Court's current official transcript of the same argument; the quotes were rechecked against it.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_cb7d.pdf"
+  },
+{
+    "story_id": "20261208-late-cnn",
+    "date": "2026-12-10",
+    "field": "sources",
+    "what_changed": "sources updated",
+    "old": [
+      {
+        "title": "CNN: Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote, Dec. 8, 2026",
+        "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Republican National Committee v. Mi Familia Vota, No. 25-1017, Dec. 8, 2026 (PDF)",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_1bo2.pdf"
+      },
+      {
+        "title": "Supreme Court: Docket No. 25-1017",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html"
+      }
+    ],
+    "new": [
+      {
+        "title": "CNN: Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote, Dec. 8, 2026",
+        "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Republican National Committee v. Mi Familia Vota, No. 25-1017, Dec. 8, 2026 (PDF)",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_cb7d.pdf"
+      },
+      {
+        "title": "Supreme Court: Docket No. 25-1017",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html"
+      }
+    ],
+    "reason": "Outdated link: the Supreme Court replaced its argument transcript file, and the old address now returns a 404 error. The new file is the Court's current official transcript of the same argument; the quotes were rechecked against it.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_cb7d.pdf"
+  },
+{
+    "story_id": "20261208-late-cnn",
+    "date": "2026-12-10",
+    "field": "correction",
+    "what_changed": "correction added",
+    "old": "",
+    "new": "On Dec. 10, 2026, this story was updated: the Supreme Court replaced its official argument transcript for Republican National Committee v. Mi Familia Vota, No. 25-1017 with a new file, and the old link stopped working, so the record link now points to the current transcript. We rechecked the quotes, including Chief Justice Roberts's 'catch a pass' comparison, against it. The verdict, Matches record, is unchanged.",
+    "reason": "Added the reader-facing correction note the Rectified page displays.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_cb7d.pdf"
+  },
+{
+    "story_id": "20261209-evening-cnn",
+    "date": "2026-12-10",
+    "field": "record_url",
+    "what_changed": "record_url updated",
+    "old": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_8m59.pdf",
+    "new": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_4315.pdf",
+    "reason": "Outdated link: the Supreme Court replaced its argument transcript file, and the old address now returns a 404 error. The new file is the Court's current official transcript of the same argument; the quotes were rechecked against it.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_4315.pdf"
+  },
+{
+    "story_id": "20261209-evening-cnn",
+    "date": "2026-12-10",
+    "field": "sources",
+    "what_changed": "sources updated",
+    "old": [
+      {
+        "title": "CNN: Supreme Court questions how to resolve challenge from Orthodox Jew who says he was discriminated against, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-ohio-orthodox-jew-minyan"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Grand v. City of University Heights, No. 25-965, Dec. 9, 2026",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_8m59.pdf"
+      }
+    ],
+    "new": [
+      {
+        "title": "CNN: Supreme Court questions how to resolve challenge from Orthodox Jew who says he was discriminated against, Dec. 9, 2026",
+        "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-ohio-orthodox-jew-minyan"
+      },
+      {
+        "title": "Supreme Court: Oral argument transcript, Grand v. City of University Heights, No. 25-965, Dec. 9, 2026",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_4315.pdf"
+      }
+    ],
+    "reason": "Outdated link: the Supreme Court replaced its argument transcript file, and the old address now returns a 404 error. The new file is the Court's current official transcript of the same argument; the quotes were rechecked against it.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_4315.pdf"
+  },
+{
+    "story_id": "20261209-evening-cnn",
+    "date": "2026-12-10",
+    "field": "correction",
+    "what_changed": "correction added",
+    "old": "",
+    "new": "On Dec. 10, 2026, this story was updated: the Supreme Court replaced its official argument transcript for Grand v. City of University Heights, No. 25-965 with a new file, and the old link stopped working, so the record link now points to the current transcript. We rechecked the quotes, including Justice Gorsuch's 'Duh' exchange, against it. The verdict, Matches record, is unchanged.",
+    "reason": "Added the reader-facing correction note the Rectified page displays.",
+    "source_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-965_4315.pdf"
   }
 ]
