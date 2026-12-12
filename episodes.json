@@ -1,5 +1,128 @@
 [
   {
+    "id": "20261212-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-12T06:30:00-06:00",
+    "headline": "CNN, citing cyber firm Infrawatch, says Chinese-speaking hackers used AI to compromise 'more than 80 different US government websites' in hours; Infrawatch's report backs the count, but it comes from the hackers' own logs, and a second firm's review of an exposed attacker server tied to the same flaw found execution evidence on 43 .gov hostnames and calls its counts unconfirmed",
+    "video_url": "",
+    "claim": "\"Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research ... The compromises included seven federal agencies, multiple federal courts, 10 state agencies and 45 municipal government bodies, according to Infrawatch\" \u2014 CNN (Sean Lyngaas), reporting Infrawatch research, Dec. 11, 2026; \"This is one of the fastest and most widespread intrusions I've seen in my career\" \u2014 Infrawatch CEO Lloyd Davies, to CNN",
+    "source_url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+    "record_url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+    "record_title": "Infrawatch research report: 'ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers' (Lloyd Davies, Christy Quinn), Dec. 11, 2026; checked with CISA's Known Exploited Vulnerabilities catalog entry for CVE-2026-142748 (added Dec. 9, 2026) and Hudson Rock's Dec. 11, 2026 analysis of an exposed NemesIIS attacker server",
+    "verdict": "Missing context",
+    "why": "Infrawatch's published report matches CNN's numbers: working web shells on 81 U.S. government servers between Dec. 9 and Dec. 10, at seven federal agencies, three federal courts, 10 state agencies and 45 local bodies, plus at least 1,386 failed attempts on military servers. CISA's catalog confirms the Microsoft flaw involved, CVE-2026-142748, was added Dec. 9 as actively exploited. But Infrawatch's count comes from the attacker's own register of web shells, no victim agency or CISA has confirmed it, and Hudson Rock's separate review of an exposed attacker server tied to the same flaw found Windows execution evidence on 44 hostnames, 43 of them .gov, and says its counts 'do not represent independently confirmed organizational breaches.'",
+    "what_would_change": "A CISA statement, or notices from the affected agencies or courts, confirming compromises on roughly 80 government systems would move this to 'Matches record.' An official finding that most of the logged web shells never worked, or that far fewer systems were reached, would move it toward 'Contradicted.'",
+    "outlet": "CNN (Sean Lyngaas), Dec. 11, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+    "script": "CNN reports that Chinese-speaking hackers used an AI tool to break into more than 80 U.S. government websites in a matter of hours this week, citing the cyber firm Infrawatch. We read Infrawatch's own report. Its numbers match: working backdoors on 81 government servers between December 9th and 10th, at seven federal agencies, three federal courts, 10 state agencies and 45 local governments. And the government's own list of actively exploited flaws added the Microsoft bug involved on December 9th. But that count comes from the hackers' own logs, which were left exposed online. No agency has confirmed it. And a second firm, Hudson Rock, which studied an exposed attacker server tied to the same flaw, found proof that commands actually ran on 43 government web addresses, and says its counts are not confirmed breaches. Our verdict: Missing context.",
+    "read": "Infrawatch, Dec. 11, 2026: \"The actor established web-shell backdoors across 81 US government servers between 9 December and 10 December 2026, a window of under 13 hours. On 31 of those servers, it recorded full system-level control.\" ... \"The actor kept a register of every web-shell it planted, including the address, access key and the result of its own security testing. The register lists 144 web-shells across 92 servers. On 81 U.S. government servers, at least one web-shell answered the actor's test\" ... \"The actor also attempted to exploit at least 1,386 U.S. military servers, with each attempt ending in failure.\" CISA KEV catalog: CVE-2026-142748, Microsoft .NET Framework Code Injection Vulnerability, dateAdded 2026-12-09, dueDate 2026-12-12. Hudson Rock, Dec. 11, 2026: \"The 57 identity-bearing records span 44 hostnames: 43 ending in .gov and one ending in .tj.\" ... \"The counts below describe the exposed files; they do not represent independently confirmed organizational breaches or a fresh test of current access.\"",
+    "sources": [
+      {
+        "title": "CNN: Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say, Dec. 11, 2026",
+        "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites"
+      },
+      {
+        "title": "Infrawatch: ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers, Dec. 11, 2026",
+        "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+      },
+      {
+        "title": "CISA: Known Exploited Vulnerabilities Catalog (JSON feed; CVE-2026-142748 added Dec. 9, 2026)",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "title": "Hudson Rock: Inside an Exposed NemesIIS Workspace Targeting Government Systems, Dec. 11, 2026",
+        "url": "https://www.hudsonrock.com/blog/inside-an-exposed-nemesiis-workspace-targeting-government-systems"
+      },
+      {
+        "title": "Microsoft Security Response Center: CVE-2026-142748",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261212-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-12T06:30:00-06:00",
+    "headline": "Fox News says Trump's new order closes federal agencies on Christmas Eve and that he gave workers the full day off 'in 2018 and 2020' before closing Dec. 24 and 26 last year; the order's text matches, but Federal Register records show he also closed agencies on Christmas Eve 2019",
+    "video_url": "",
+    "claim": "\"Trump signed an executive order Friday, 'Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026,' directing federal executive departments and agencies to close Thursday, Dec. 24 ... The president granted federal employees the full day off on Christmas Eve in 2018 and 2020. Last year, Trump went a step further, closing federal offices on both Christmas Eve and the day after Christmas. This year's executive order comes exactly six years after Trump signed a nearly identical directive during his first term.\" \u2014 Fox News (Jasmine Baehr), Dec. 11, 2026",
+    "source_url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
+    "record_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+    "record_title": "The White House: Executive Order, 'Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026,' Dec. 11, 2026; checked against Federal Register records of Executive Orders 13854 (2018), 13900 (2019), 13965 (2020), 14129 (Biden, 2024), 14371 (2025), 13713 (Obama, 2015) and 13238 (Bush, 2001)",
+    "verdict": "Missing context",
+    "why": "The order's text matches Fox's account: agencies close Thursday, Dec. 24, 2026, agency heads can keep staff on for 'national security, defense, or other public need,' and OPM implements it. Federal Register records also back the rest of the history: Executive Order 13965 closing Dec. 24, 2020, was signed Dec. 11, 2020, exactly six years earlier; Trump closed Dec. 24 and 26 in 2025; Obama gave only a half day in 2015; and Bush in 2001 and Biden in 2024 gave full days. But Fox's 'in 2018 and 2020' leaves out Executive Order 13900, which closed agencies on Christmas Eve 2019, so Trump has now given the full day off on Christmas Eve five times: 2018, 2019, 2020, 2025 and 2026.",
+    "what_would_change": "Fox updating the story to include the 2019 order would move this to 'Matches record.' A record showing the 2019 order was rescinded or never took effect would also change the verdict.",
+    "outlet": "Fox News (Jasmine Baehr), Dec. 11, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
+    "script": "Fox News reports President Trump signed an order Friday closing federal agencies on Christmas Eve, Thursday, December 24th, and says he gave workers the full day off in 2018 and 2020, then closed both Christmas Eve and the day after Christmas last year. We read the order. It says exactly that, with exceptions for national security and other public needs. And the Federal Register backs most of the history. The 2020 order was signed December 11th, exactly six years ago, and Obama gave only a half day in 2015. But Fox skips 2019. Trump signed Executive Order 13900 closing agencies on Christmas Eve that year too. So counting this year, he has given federal workers Christmas Eve off five times. Our verdict: Missing context.",
+    "read": "Executive Order, Dec. 11, 2026, Sec. 1: \"All executive departments and agencies of the Federal Government shall be closed and their employees excused from duty on Thursday, December 24, 2026, the day before Christmas Day.\" Sec. 2: agency heads \"may determine that certain offices and installations of their organizations, or parts thereof, must remain open and that certain employees must report for duty on December 24, 2026, for reasons of national security, defense, or other public need.\" Sec. 4: \"The Director of the Office of Personnel Management shall take such actions as may be necessary to implement this order.\" Federal Register: EO 13854, signed Dec. 18, 2018 (Dec. 24, 2018); EO 13900, signed Dec. 17, 2019 (\"Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2019\"); EO 13965, signed Dec. 11, 2020 (Dec. 24, 2020); EO 14371, signed Dec. 18, 2025 (Dec. 24 and Dec. 26, 2025); EO 13713, signed Dec. 11, 2015 (\"Half-Day Closing ... on Thursday, December 24, 2015\"); EO 14129, signed Dec. 18, 2024 (Dec. 24, 2024); EO 13238, signed Dec. 5, 2001 (Monday, Dec. 24, 2001).",
+    "sources": [
+      {
+        "title": "Fox News: Trump plays Santa, gives federal workers early Christmas present with executive order, Dec. 11, 2026",
+        "url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order"
+      },
+      {
+        "title": "The White House: Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+      },
+      {
+        "title": "Federal Register: Executive Order 13900, Closing of Executive Departments and Agencies on December 24, 2019",
+        "url": "https://www.federalregister.gov/documents/2019/12/20/2019-27678/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+      },
+      {
+        "title": "Federal Register: Executive Order 13854, Closing on December 24, 2018",
+        "url": "https://www.federalregister.gov/documents/2018/12/21/2018-27945/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+      },
+      {
+        "title": "Federal Register: Executive Order 13965, Closing on December 24, 2020 (signed Dec. 11, 2020)",
+        "url": "https://www.federalregister.gov/documents/2020/12/16/2020-27807/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+      },
+      {
+        "title": "Federal Register: Executive Order 14371, Closing on December 24, 2025, and December 26, 2025",
+        "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23847/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+      },
+      {
+        "title": "Federal Register: Executive Order 13713, Half-Day Closing on Thursday, December 24, 2015",
+        "url": "https://www.federalregister.gov/documents/2015/12/16/2015-31749/half-day-closing-of-executive-departments-and-agencies-of-the-federal-government-on-thursday"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261212-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-12T06:30:00-06:00",
+    "headline": "CNN says Principal Financial customers have been locked out of their 401(k) accounts for nine days after the company detected 'suspicious activity' on Dec. 2; Principal's SEC filing confirms the Dec. 2 detection and that it took systems offline, and adds that it believes the activity is contained and expects no material financial impact",
+    "video_url": "",
+    "claim": "\"Customers have been locked out of their retirement accounts at Principal Financial for the past nine days ... Principal Financial said it detected 'suspicious activity' in its technology systems late on December 2. The company said it immediately launched an investigation and took some back-end systems offline. The next day, on December 3, Principal Financial said it decided to take down customer-facing systems 'out of an abundance of caution'\" \u2014 CNN (Matt Egan), Dec. 11, 2026",
+    "source_url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+    "record_url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
+    "record_title": "Principal Financial Group, Inc., Form 8-K, Item 8.01 (Other Events), cybersecurity incident, period of report Dec. 2, 2026, filed with the SEC Dec. 11, 2026",
+    "verdict": "Matches record",
+    "why": "Principal's Dec. 11 SEC filing says the company 'identified suspicious activity' on Dec. 2, 2026, began a forensic investigation and took 'certain systems offline,' which fits CNN's timeline of a lockout running since Dec. 3. The filing adds context CNN doesn't include: Principal says it believes it 'successfully contained' the activity, that some systems are already being restored, and that it doesn't expect the incident to have a material impact on its finances. The filing doesn't say how many customers were affected or when access will fully return, and CNN's 'tens of thousands or perhaps millions' is its own hedged estimate.",
+    "what_would_change": "A Principal or Labor Department statement saying access was restored well before Dec. 11, or that customer-facing systems were never offline, would move this to 'Contradicted.' A later filing reporting stolen customer data or a material financial hit would change the picture the company gave investors.",
+    "outlet": "CNN (Matt Egan), Dec. 11, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+    "script": "CNN reports that customers of Principal Financial, one of the country's biggest 401(k) providers, have been locked out of their retirement accounts for nine days, after the company detected suspicious activity on December 2nd. We checked what Principal told the SEC. Its filing on Friday says it identified suspicious activity on December 2nd, started a forensic investigation, and took certain systems offline to protect customer information. That fits CNN's timeline. The filing also says the company believes the activity has been contained, some systems are being restored, and it doesn't expect a material hit to its finances. It doesn't say how many customers are affected or when full access returns. Our verdict: Matches record.",
+    "read": "Principal Financial Group Form 8-K, Item 8.01, Dec. 11, 2026: \"On December 2, 2026, Principal Financial Group, Inc. ('Principal' or the 'Company') identified suspicious activity in the Company's technology environment. Upon detection, the Company immediately initiated a forensic investigation supported by leading cybersecurity experts and undertook comprehensive containment efforts, including proactively taking certain systems offline in order to protect customer information. At this time, the Company believes that its rapid response efforts successfully contained the suspicious activity. The Company continues its work to securely restore operations, with certain systems already being restored. Based on information currently available, the Company does not believe the incident has had, or is reasonably likely to have, a material impact on the Company's financial condition or results of operations.\"",
+    "sources": [
+      {
+        "title": "CNN: Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider, Dec. 11, 2026",
+        "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm"
+      },
+      {
+        "title": "SEC EDGAR: Principal Financial Group Form 8-K (Item 8.01, cybersecurity incident), filed Dec. 11, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm"
+      },
+      {
+        "title": "SEC EDGAR: Filing index, accession 0001104659-26-136587 (accepted Dec. 11, 2026, 4:56 p.m. ET)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/0001104659-26-136587-index.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261211-late",
     "slot": "Late Check",
     "aired_at": "2026-12-11T23:00:00-06:00",
