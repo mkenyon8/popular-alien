@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261212-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-12T23:00:00-06:00",
+    "headline": "Trump says the 12-year-old accused of killing chef Jacky Liang faces 'a pampered one and a half years'; New York's Family Court Act does cap a first placement for a felony at 18 months, but it lets judges extend it a year at a time until he turns 18, or 21 with his consent, and the boy hasn't been found responsible yet",
+    "video_url": "",
+    "claim": "\"Does anybody really think that the 12-year-old \u201cchild\u201d that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? ... Children\u2019s rules must be changed, and changed FAST! A pampered one and a half years, as retribution, is being laughed at all over the World.\" \u2014 President Donald Trump, Truth Social post, Dec. 12, 2026",
+    "source_url": "https://trump.fm/post/ts_117774791707247913",
+    "record_url": "https://www.nysenate.gov/legislation/laws/FCT/353.3",
+    "record_title": "New York State Senate (Open Legislation): Family Court Act \u00a7 353.3, 'Placement'; checked with \u00a7 355.3, 'Extension of placement,' and \u00a7 301.2(8), the 'designated felony act' definition",
+    "verdict": "Missing context",
+    "why": "Trump's 'one and a half years' tracks Family Court Act \u00a7 353.3, which says that for a felony 'the initial period of placement shall not exceed eighteen months,' and New York's designated-felony rules for murder start at age 13, which is why Brooklyn's district attorney has called 18 months the boy's maximum. But \u00a7 355.3 lets the court extend a placement 'for not more than one year' at a time after a hearing, with 'successive extensions' allowed up to his 18th birthday, or past it with his consent but never beyond 21, so 18 months is the first term, not a hard cap. And the boy, who was 12 at the time and has since turned 13, hasn't been found responsible; his case is still pending in Family Court.",
+    "what_would_change": "A Family Court ruling, or a change to New York law letting 12-year-olds face adult charges or longer restrictive placement, would change the picture. If a court found him responsible and ordered a placement that couldn't be extended, the 'one and a half years' would match the record.",
+    "outlet": "Truth Social (@realDonaldTrump), Dec. 12, 2026, 12:38 p.m. CT",
+    "outlet_url": "https://truthsocial.com/@realDonaldTrump/117774791707247913",
+    "script": "President Trump posted today about the 12-year-old accused in the killing of Brooklyn chef Jacky Liang, saying a pampered one and a half years, as retribution, is being laughed at all over the world. We checked New York's Family Court Act. The 18 months is real, as far as it goes. For a felony, the law says a child's first placement can't run longer than 18 months, and because he was 12, not 13, he can't be charged as an adult. But the same law lets a judge extend that placement, up to a year at a time, again and again, until he turns 18, or even 21 if he agrees. So 18 months is the starting maximum, not the ceiling. And he hasn't been found responsible yet. His case is still in Family Court. Our verdict: Missing context.",
+    "read": "Family Court Act \u00a7 353.3(5): \"If the respondent has committed a felony the initial period of placement shall not exceed eighteen months. If the respondent has committed a misdemeanor such initial period of placement shall not exceed twelve months.\" \u00a7 355.3(4): \"At the conclusion of the hearing the court may, in its discretion, order an extension of the placement for not more than one year.\" \u00a7 355.3(6): \"Successive extensions of placement under this section may be granted, but no placement may be made or continued beyond the respondent's eighteenth birthday without his or her consent and in no event past his or her twenty-first birthday except as provided for in subdivision four of section 353.5 of this part.\" \u00a7 301.2(8)(i): a \"designated felony act\" includes murder in the first or second degree \"committed by a person thirteen, fourteen, fifteen, sixteen, or seventeen years of age.\" ABC News, Dec. 8, 2026, quoting Brooklyn District Attorney Eric Gonzalez: \"he's looking at a maximum of 18 months.\"",
+    "sources": [
+      {
+        "title": "Donald J. Trump on Truth Social, Dec. 12, 2026 (status 117774791707247913)",
+        "url": "https://truthsocial.com/@realDonaldTrump/117774791707247913"
+      },
+      {
+        "title": "trump.fm archive of the Dec. 12, 2026 post",
+        "url": "https://trump.fm/post/ts_117774791707247913"
+      },
+      {
+        "title": "New York Family Court Act \u00a7 353.3, Placement (NYSenate.gov)",
+        "url": "https://www.nysenate.gov/legislation/laws/FCT/353.3"
+      },
+      {
+        "title": "New York Family Court Act \u00a7 355.3, Extension of placement (NYSenate.gov)",
+        "url": "https://www.nysenate.gov/legislation/laws/FCT/355.3"
+      },
+      {
+        "title": "New York Family Court Act \u00a7 301.2, Definitions (NYSenate.gov)",
+        "url": "https://www.nysenate.gov/legislation/laws/FCT/301.2"
+      },
+      {
+        "title": "ABC News: Trump joins national outcry for justice as 2 boys charged with murder in fatal NYC subway beating, Dec. 8, 2026",
+        "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261212-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-12T23:00:00-06:00",
+    "headline": "Fox News quotes the parents' lawyer saying a Washington youth shelter 'is forbidden by Washington law from calling the kid's parents' and must 'call the state' instead; the law does say that, but only when a runaway is seeking gender-affirming or reproductive care or faces abuse, and otherwise shelters must call parents within 72 hours",
+    "video_url": "",
+    "claim": "\"'Because, under the law that we\u2019re challenging, [if a] child runs away to a homeless shelter, the homeless shelter is forbidden by Washington law from calling the kid's parents,' Schaerr said. 'They have to call the state, and then the state kind of gets to decide how quickly it's going to let the parents know what's happened.'\" \u2014 Fox News (Hannah Brennan), quoting Gene Schaerr, attorney for the parents challenging Washington's laws, \"Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late',\" Dec. 12, 2026",
+    "source_url": "https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late",
+    "record_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=13.32A.082",
+    "record_title": "Washington State Legislature: RCW 13.32A.082, 'Providing shelter to minor \u2014 Requirement to notify parent, law enforcement, or department' (as amended by 2023 c 408)",
+    "verdict": "Missing context",
+    "why": "The statute says a licensed youth shelter 'must contact the youth's parent within 72 hours,' but 'if there are compelling reasons not to notify the parent, the shelter or organization must instead notify the department,' and compelling reasons include a minor 'seeking or receiving protected health care services,' meaning gender-affirming treatment or reproductive care, or a risk of abuse or neglect. So the 'call the state' rule covers those cases, not every runaway, as Fox's own summary of the 2023 law notes. Once the department hears, it 'shall make a good faith attempt to notify the parent that a report has been received,' and the law sets no deadline for that notice, only one of three working days to offer the family services, which fits Schaerr's point about the state controlling the timing.",
+    "what_would_change": "A provision barring shelters from calling parents in every runaway case would move this to 'Matches record.' A Supreme Court ruling in International Partners for Ethical Care v. Ferguson, or a change to the law, could also change the picture; the justices are only deciding whether the parents can sue.",
+    "outlet": "Fox News (Hannah Brennan), Dec. 12, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late",
+    "script": "Fox News quotes Gene Schaerr, the lawyer for parents suing Washington state, saying that if a child runs away to a homeless shelter, the shelter is forbidden by Washington law from calling the kid's parents, and has to call the state instead. We checked the state law. Normally, a licensed shelter has to contact a runaway's parents within 72 hours. But if there are compelling reasons not to, the shelter must notify the state instead. And the law spells out that those reasons include a child seeking gender-affirming care or reproductive care, or a risk of abuse. So it's not every runaway. The state then has to make a good faith attempt to tell the parents a report came in, and the law doesn't set a deadline for that. Our verdict: Missing context.",
+    "read": "RCW 13.32A.082(1)(b)(i): \"If a licensed overnight youth shelter, or another licensed organization with a stated mission to provide services to homeless or runaway youth and their families, shelters a child and knows at the time of providing the shelter that the child is away from a lawfully prescribed residence or home without parental permission, it must contact the youth's parent within 72 hours, but preferably within 24 hours ... If there are compelling reasons not to notify the parent, the shelter or organization must instead notify the department.\" (2)(c): \"'Compelling reasons' include, but are not limited to: (i) Circumstances that indicate that notifying the parent or legal guardian will subject the minor to abuse or neglect as defined in RCW 26.44.020; or (ii) When a minor is seeking or receiving protected health care services.\" (2)(d): \"'Protected health care services' means gender-affirming treatment as defined in RCW 74.09.675 and reproductive health care services as defined in RCW 74.09.875.\" (3)(a): \"When the department receives a report under subsection (1) of this section, it shall make a good faith attempt to notify the parent that a report has been received and offer services ... as soon as possible, but no later than three days, excluding weekends and holidays.\"",
+    "sources": [
+      {
+        "title": "Fox News: Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late', Dec. 12, 2026",
+        "url": "https://www.foxnews.com/politics/parents-attorneys-warn-washington-gender-transition-law-blocks-legal-challenges-until-too-late"
+      },
+      {
+        "title": "Washington State Legislature: RCW 13.32A.082",
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=13.32A.082"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261212-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-12T23:00:00-06:00",
+    "headline": "CNN says the CDC's measles page now reports 'more than 7,800 cases and 17 measles-associated deaths in 2026,' up from 13 deaths, under a new standard definition; the CDC's page matches, listing 7,828 cases, 17 deaths and 97% of cases unvaccinated or of unknown status",
+    "video_url": "",
+    "claim": "\"The US Centers for Disease Control and Prevention updated its measles dashboard Friday to report more than 7,800 cases and 17 measles-associated deaths in 2026 ... On Friday, the CDC dashboard noted this change \u2014 and the federally reported count of measles-associated deaths jumped from 13 to 17. ... The vast majority of measles cases this year \u2014 97% \u2014 have been among people who have not been received a dose of the measles-mumps-rubella (MMR) vaccine or whose vaccination status is unknown.\" \u2014 CNN (Deidre McPhillips), \"After months of conflict, CDC changes US measles death total,\" Dec. 11, 2026",
+    "source_url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count",
+    "record_url": "https://www.cdc.gov/measles/data-research/index.html",
+    "record_title": "Centers for Disease Control and Prevention: 'Measles Cases and Outbreaks,' updated Dec. 11, 2026 (data as of Dec. 10); checked against the Internet Archive's Dec. 11 morning copy of the same page and its table data",
+    "verdict": "Matches record",
+    "why": "The CDC page, updated Dec. 11, says '7,828 confirmed measles cases were reported in the United States in 2026' as of Dec. 10 and lists 'Total Deaths 17,' with a note that deaths are now 'classified in accordance with the standard case definition established by the Council of State and Territorial Epidemiologists.' An archived copy from early Dec. 11 shows the page's previous version, updated Dec. 10, with 'Total Deaths 13,' and the page's case data put cases among the unvaccinated or people of unknown status at 97%. The CDC also notes these figures cover only confirmed cases and are preliminary.",
+    "what_would_change": "A later CDC revision of the death count or case total, or state reports showing deaths the CDC's new count leaves out, would change the picture.",
+    "outlet": "CNN (Deidre McPhillips), Dec. 11, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count",
+    "script": "CNN reports the CDC updated its measles dashboard to show more than 7,800 cases and 17 measles-associated deaths this year, and that the federal death count jumped from 13 to 17 under a new standard definition. We checked the CDC's own page. It says 7,828 confirmed cases as of December 10th, and 17 deaths, counted under the definition set by the Council of State and Territorial Epidemiologists. An archived copy from earlier that day shows the page's previous version listing 13 deaths. And the CDC's data put the share of cases among people who are unvaccinated, or whose status is unknown, at 97 percent, also matching CNN. The CDC says these counts are preliminary. Our verdict: Matches record.",
+    "read": "CDC, 'Measles Cases and Outbreaks' (updated Dec. 11, 2026): \"As of December 10, 2026, 7,828 confirmed* measles cases were reported in the United States in 2026.\" U.S. Deaths table: \"Total Deaths 17* *Measles-associated deaths are classified in accordance with the standard case definition established by the Council of State and Territorial Epidemiologists (CSTE).\" Internet Archive copy captured Dec. 11, 2026, 8:06 a.m. CT (page 'Updated on December 10, 2026'): \"Total Deaths 13* *This number is subject to change; CDC will update its reporting as additional information becomes available and relevant reviews are completed. CDC is also working with the Council of State and Territorial Epidemiologists (CSTE) to develop a standardized case definition for deaths due to measles.\" CDC table data (lastUpdated Dec. 10, 2026): \"total_cases\": \"7,828\", \"case_unvax_unknown\": \"97%\".",
+    "sources": [
+      {
+        "title": "CNN: After months of conflict, CDC changes US measles death total, Dec. 11, 2026",
+        "url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count"
+      },
+      {
+        "title": "CDC: Measles Cases and Outbreaks, updated Dec. 11, 2026",
+        "url": "https://www.cdc.gov/measles/data-research/index.html"
+      },
+      {
+        "title": "Internet Archive: CDC Measles Cases and Outbreaks page, captured Dec. 11, 2026 (version updated Dec. 10)",
+        "url": "https://web.archive.org/web/20261211140651/https://www.cdc.gov/measles/data-research/index.html"
+      },
+      {
+        "title": "Internet Archive: CDC measles table data (measles_hosp.json), captured Dec. 12, 2026",
+        "url": "https://web.archive.org/web/20261212060207/https://www.cdc.gov/wcms/vizdata/measles/measles_hosp.json"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261212-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-12T17:30:00-06:00",
