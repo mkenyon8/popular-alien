@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261213-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-13T17:30:00-06:00",
+    "headline": "The DNC says Philadelphia will host its 2028 convention Aug. 7-10 at Xfinity Mobile Arena after Pennsylvania Democrats 'picked up four U.S. House seats' and won a state trifecta 'for the first time in 33 years'; the DNC's release, the November results and the state's party-control history match",
+    "video_url": "",
+    "claim": "\"The Democratic National Committee highlighted the state’s performance during this year’s midterm elections, saying that amid the blue wave, Pennsylvania Democrats 'picked up four U.S. House seats, retained the governorship, expanded the state House majority, and flipped the state Senate to gain a Democratic state-level trifecta for the first time in 33 years.'\" ... \"The convention will take place Aug. 7-10, 2028, at the Xfinity Mobile Arena.\" — NBC News (Ben Kamisar and Raquel Coronell Uribe), \"Democrats choose Philadelphia to host 2028 national convention,\" Dec. 13, 2026, quoting the DNC",
+    "source_url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+    "record_url": "https://democrats.org/dnc-announces-philadelphia-to-host-2028-democratic-national-convention/",
+    "record_title": "Democratic National Committee press release: 'DNC Announces Philadelphia to Host 2028 Democratic National Convention,' Dec. 13, 2026; checked with Ballotpedia's Pennsylvania State Senate party-control history and Nov. 4, 2026 results for Pennsylvania's 1st, 7th, 8th and 10th congressional districts",
+    "verdict": "Matches record",
+    "why": "The DNC's release sets the convention for Aug. 7-10, 2028, at Xfinity Mobile Arena and contains the midterm language NBC quotes word for word. Results reported Nov. 4 show Democrats unseated four Republican House members — Brian Fitzpatrick (1st), Ryan Mackenzie (7th), Rob Bresnahan (8th) and Scott Perry (10th) — and flipped the state Senate to a 26-24 majority. Ballotpedia's party-control history lists 1993 as Pennsylvania's last Democratic trifecta, which fits '33 years.'",
+    "what_would_change": "Certified Pennsylvania results showing fewer than four Democratic House pickups, or a record of a Democratic trifecta in Pennsylvania after 1993, would move this to 'Contradicted.' A DNC change to the dates or venue would also change it.",
+    "outlet": "NBC News (Ben Kamisar and Raquel Coronell Uribe), Dec. 13, 2026",
+    "outlet_url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390",
+    "script": "NBC News reports Democrats have picked Philadelphia for their 2028 national convention, August 7th through 10th at Xfinity Mobile Arena. NBC quotes the party saying Pennsylvania Democrats picked up four U.S. House seats in November and won full control of state government for the first time in 33 years. We checked the DNC's own announcement, the November results and the state's party-control history. The dates and the venue match the DNC release. The four seats check out: Democrats beat Republican Representatives Brian Fitzpatrick, Ryan Mackenzie, Rob Bresnahan and Scott Perry. Democrats also flipped the state Senate to a 26 to 24 majority, and the last time one party, the Democrats, held the governor's office and both chambers was 1993. That's 33 years. Verdict: matches the record.",
+    "read": "DNC, Dec. 13, 2026: \"The Democratic National Committee today announced that Philadelphia will host the 2028 Democratic National Convention at Xfinity Mobile Arena on August 7-10, 2028. The announcement follows a historic midterm performance for Pennsylvania Democrats, who picked up four U.S. House seats, retained the governorship, expanded the state House majority, and flipped the state Senate to gain a Democratic state-level trifecta for the first time in 33 years.\" Ballotpedia, Pennsylvania State Senate: \"In the 2026 elections, Democrats gained control of the Pennsylvania State Senate by a margin of 26-24\" ... \"Between 1992 and 2023, Pennsylvania was under the following types of trifecta control: Democratic trifecta: 1993.\" The Pennsylvania Independent, Nov. 4, 2026: \"Bob Harvie defeated Rep. Brian Fitzpatrick in the 1st Congressional District; Bob Brooks won against Rep. Ryan Mackenzie in the 7th Congressional District; Scranton Mayor Paige Cognetti beat Rep. Rob Bresnahan in the 8th Congressional District; and Janelle Stelson ousted Republican Rep. Scott Perry in the 10th Congressional District.\"",
+    "sources": [
+      {
+        "title": "NBC News: Democrats choose Philadelphia to host 2028 national convention, Dec. 13, 2026",
+        "url": "https://www.nbcnews.com/politics/2028-election/democrats-choose-philadelphia-host-2028-national-convention-rcna614390"
+      },
+      {
+        "title": "DNC: DNC Announces Philadelphia to Host 2028 Democratic National Convention, Dec. 13, 2026",
+        "url": "https://democrats.org/dnc-announces-philadelphia-to-host-2028-democratic-national-convention/"
+      },
+      {
+        "title": "Ballotpedia: Pennsylvania State Senate (2026 results and trifecta history)",
+        "url": "https://ballotpedia.org/Pennsylvania_State_Senate"
+      },
+      {
+        "title": "The Pennsylvania Independent: Pennsylvania voters flip 4 congressional districts to Democrats, Nov. 4, 2026",
+        "url": "https://pennsylvaniaindependent.com/politics/pennsylvania-voters-flip-4-congressional-districts-to-democrats/"
+      },
+      {
+        "title": "WHYY: Democrats sweep Pa. congressional seats, Nov. 4, 2026",
+        "url": "https://whyy.org/articles/election-2026-pennsylvania-congress-winners/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261213-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-13T17:30:00-06:00",
+    "headline": "Fox News says ICE's 'Nice List' Christmas post pushes illegal immigrants to self-deport through the CBP Home app, which 'now offers a $3,000 self-deportation payout' paid once they confirm they've left; DHS's CBP Home page matches, though it limits the program to non-criminal immigrants, a condition the story's opening line leaves out",
+    "video_url": "",
+    "claim": "\"Illegal immigrants who self-deport can get $3,000 in their stocking this Christmas.\" ... ICE \"rolled out a holiday-themed push Sunday on X, urging illegal immigrants to voluntarily leave the United States through a federal mobile app that now offers a $3,000 self-deportation payout.\" ... \"In addition to the $3,000 stipend – which is disbursed after participants confirm through the app that they have completed their return – DHS states that eligible participants receive cost-free travel, travel assistance for arranging trips or obtaining documents, and forgiveness of any failure-to-depart fines.\" — Fox News (Eric Mack), Dec. 13, 2026",
+    "source_url": "https://www.foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list",
+    "record_url": "https://www.dhs.gov/cbphome",
+    "record_title": "U.S. Department of Homeland Security: 'CBP Home: Assistance to Voluntarily Self Deport' (program page and FAQ), checked Dec. 13, 2026",
+    "verdict": "Matches record",
+    "why": "DHS's CBP Home page carries the notice 'CBP Home is now granting an exit bonus of $3,000 to those who self-deport,' says the bonus is paid 'upon confirmation through the app that return has been completed,' and lists cost-free travel, travel-document help and forgiveness of failure-to-depart fines, as Fox reports. The same page says eligibility covers 'all non-criminal aliens' and that ICE's deprioritization applies to non-criminal applicants who pass vetting, a limit Fox's opening line doesn't state, though the story later refers to 'eligible participants.' The page doesn't say when the bonus rose to $3,000, so it doesn't date the word 'now.'",
+    "what_would_change": "A DHS notice lowering or ending the $3,000 bonus, or program rules showing people with criminal records can collect it, would change this verdict. Evidence that bonuses aren't actually being paid after confirmed departures would move it to 'Missing context.'",
+    "outlet": "Fox News (Eric Mack), Dec. 13, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list",
+    "script": "Fox News reports that ICE posted a Christmas-themed message Sunday telling illegal immigrants to 'get on the Nice List' by self-deporting through the CBP Home app, and says the app now offers a 3,000-dollar payout, paid after people confirm they've gone home, plus free travel and forgiveness of fines. We checked the Department of Homeland Security's CBP Home page. It matches. The page says CBP Home is now granting a 3,000-dollar exit bonus, paid once the app confirms the person has returned, along with cost-free travel, help with travel documents, and forgiveness of failure-to-depart fines. One detail Fox's first line skips: DHS says the program is for non-criminal immigrants. The page also doesn't say when the bonus went to 3,000 dollars. Verdict: matches the record.",
+    "read": "DHS, CBP Home page: \"NOTICE: CBP Home is now granting an exit bonus of $3,000 to those who self-deport.\" ... \"Illegal aliens who register for voluntary self-departure through the CBP Home Mobile App will receive cost-free travel, a $3,000 exit bonus, and forgiveness of any failure to depart fines.\" ... \"A $3,000 exit bonus — The exit bonus will be provided upon confirmation through the app that return has been completed.\" ... \"Who qualifies for incentives? All non-criminal aliens present in the United States are eligible to use the CBP Home app.\" ... \"Once non-criminal illegal aliens submit their intent to depart through the CBP Home Mobile App and pass vetting, they will be temporarily deprioritized by ICE for detention or enforcement action before their scheduled departure.\"",
+    "sources": [
+      {
+        "title": "Fox News: ICE offers $3,000 self-deportation bonus via CBP Home app this Christmas, Dec. 13, 2026",
+        "url": "https://www.foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list"
+      },
+      {
+        "title": "DHS: CBP Home: Assistance to Voluntarily Self Deport",
+        "url": "https://www.dhs.gov/cbphome"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261213-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-13T17:30:00-06:00",
+    "headline": "CNN says Social Security cut off state unemployment systems amid a wave of cyberattacks and that Trump on Friday 'directed his administration to require states to follow certain security protocols to continue receiving some grants'; Trump's Dec. 11 cybersecurity memo does order a federal review, but it never mentions states and only directs a 60-day review of funding programs that could be conditioned 'as appropriate'",
+    "video_url": "",
+    "claim": "\"The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected by cyberattacks that have impacted state computer systems this month.\" ... \"'To safeguard Americans’ data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,' the spokesperson said.\" ... \"On Friday, President Donald Trump ordered a federal cybersecurity review and directed his administration to require states to follow certain security protocols to continue receiving some grants.\" — CNN (Clay Voytek), Dec. 12, 2026",
+    "source_url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states",
+    "record_url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "record_title": "The White House: National Security Presidential Memorandum/NSPM-19, 'Strengthening American Cybersecurity in the Era of Super Intelligence,' Dec. 11, 2026",
+    "verdict": "Missing context",
+    "why": "NSPM-19 is dated Friday, Dec. 11, and does order a federal review: civilian agencies must inventory their internet-facing systems within 30 days and risk-assess them within 90. But the memo never mentions states. Its funding provision, Section 3(c), tells the homeland security adviser to review federal preparedness, resilience, cybersecurity and critical-infrastructure funding programs within 60 days and, 'as appropriate and consistent with applicable law,' condition that money on 'minimum, risk-based cybersecurity practices,' a review that could reach states but sets no requirement yet. The Social Security cutoff rests on a spokesperson's emailed statement, and we found no public SSA notice to check it against.",
+    "what_would_change": "White House, OMB or DHS guidance that sets specific security requirements for state grant recipients would move this to 'Matches record.' A public SSA notice or state confirmations of lost connections would back the cutoff; an SSA statement that connections were never suspended would move it to 'Contradicted.'",
+    "outlet": "CNN (Clay Voytek), Dec. 12, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states",
+    "script": "CNN reports the Social Security Administration has cut off computer connections to state unemployment systems to protect its data from a wave of cyberattacks on state governments, and that on Friday President Trump ordered a federal cybersecurity review and directed his administration to require states to follow security rules to keep getting some grants. We checked the memo Trump signed Friday, December 11th. It does order a federal review: agencies have 30 days to list their internet-facing systems and 90 days to assess the risks. But the memo never mentions states. What it does is tell the White House homeland security adviser to spend 60 days reviewing federal preparedness and cybersecurity funding programs and, where appropriate and legal, tie that money to basic security practices. That could reach states, but it isn't a requirement yet. The Social Security cutoff comes from a spokesperson's email; we found no public notice to check it against. Verdict: missing context.",
+    "read": "NSPM-19, Dec. 11, 2026, Sec. 2(a): \"each Federal civilian agency ... shall take the following actions ... (i) within 30 days of the date of this memorandum, identify and create a dynamically maintained inventory of internet-facing information technology (IT) ... and operational technology (OT) ... systems ... (ii) within 90 days of the date of this memorandum, conduct a comprehensive risk assessment of each system identified.\" Sec. 3(c): \"Within 60 days of the date of this memorandum, the Assistant to the President and Homeland Security Advisor (APHSA), in coordination with the NCD, the Secretary of Homeland Security, the Director of the Office of Management and Budget (OMB), and the heads of relevant SRMAs, shall review existing Federal funding programs supporting preparedness, resilience, cybersecurity, and critical infrastructure, and, as appropriate and consistent with applicable law, condition funding from such programs on the adoption of minimum, risk-based cybersecurity practices, consistent with applicable authorities.\" The memo's text contains no reference to states, state governments or unemployment systems.",
+    "sources": [
+      {
+        "title": "CNN: Social Security Administration cuts off some computer connections from states amid cyberattacks, Dec. 12, 2026",
+        "url": "https://www.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states"
+      },
+      {
+        "title": "The White House: National Security Presidential Memorandum/NSPM-19, Dec. 11, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261213-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-13T11:30:00-06:00",
