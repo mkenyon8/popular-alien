@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261214-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-14T17:30:00-06:00",
+    "headline": "On CNN, Jemele Hill says 'I don't recall anybody saying that if you took the vaccine that you would not get COVID'; CNN's own July 2021 town hall transcript shows President Biden saying 'you're not going to get COVID if you have these vaccinations'",
+    "video_url": "",
+    "claim": "\"But I thought it was irresponsible because, first of all, the at least from what I recall, and you all can correct me if I'm wrong. I don't recall anybody saying that if you took the vaccine that you would not get COVID.\" — Jemele Hill, CNN NewsNight panel, Dec. 11, 2026 (per CNN's transcript)",
+    "source_url": "https://transcripts.cnn.com/show/cnap/date/2026-12-11/segment/01",
+    "record_url": "https://transcripts.cnn.com/show/se/date/2021-07-21/segment/01",
+    "record_title": "CNN transcript, CNN Town Hall with President Joe Biden, moderated by Don Lemon, Cincinnati, Ohio, aired July 21, 2021",
+    "verdict": "Contradicted",
+    "why": "CNN's transcript of its July 21, 2021 town hall has President Biden saying, 'You're OK. You're not going to -- you're not going to get COVID if you have these vaccinations.' So a prominent official did say it, which contradicts the recollection Hill gave. Hill framed it as her memory and invited correction, and the same CNN transcript shows fellow panelist Rantz and anchor Sara Sidner pointing to Biden's town hall remark within seconds.",
+    "what_would_change": "Nothing in the record would undo the 2021 quote itself. A fuller statement from Hill making clear she meant public health agencies' formal guidance, not politicians' remarks, would change what is being checked, and would need its own review against CDC guidance from that period.",
+    "outlet": "CNN NewsNight (panel with Jemele Hill, Jason Rantz and anchor Sara Sidner), Dec. 11, 2026",
+    "outlet_url": "https://transcripts.cnn.com/show/cnap/date/2026-12-11/segment/01",
+    "script": "On a CNN panel Thursday night, commentator Jemele Hill said, 'I don't recall anybody saying that if you took the vaccine that you would not get COVID.' The clip spread fast. We checked CNN's own transcript of its July 2021 town hall with President Biden. In it, Biden says, 'You're not going to get COVID if you have these vaccinations.' So someone very prominent did say it. To be fair to Hill, she said this was her recollection and invited correction, and the panel corrected her on the spot, with anchor Sara Sidner pointing to that same town hall. Verdict: contradicted by the record.",
+    "read": "CNN transcript, July 21, 2021 town hall, BIDEN: \"One last thing that's really important is, we're not in the position where we think that any virus, including the Delta virus, which is much more transmissible and more deadly in terms of unvaccinated people, the -- the various shots that people are getting now cover that. You're OK. You're not going to -- you're not going to get COVID if you have these vaccinations.\" ... CNN transcript, Dec. 11, 2026 NewsNight, HILL: \"I don't recall anybody saying that if you took the vaccine that you would not get COVID.\" RANTZ: \"Joe Biden. Yes, there are many times.\" ... SIDNER: \"it was actually during a CNN Town Hall where Joe Biden said, you're not going to get COVID-19 if you have these vaccines.\"",
+    "sources": [
+      {
+        "title": "CNN transcript: CNN NewsNight, Dec. 11, 2026 (Hill, Rantz, Sidner exchange)",
+        "url": "https://transcripts.cnn.com/show/cnap/date/2026-12-11/segment/01"
+      },
+      {
+        "title": "CNN transcript: CNN Town Hall with President Joe Biden, July 21, 2021",
+        "url": "https://transcripts.cnn.com/show/se/date/2021-07-21/segment/01"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-14T17:30:00-06:00",
+    "headline": "Fox News says Judge Trevor McFadden tossed the Justice Department's Comey leak case because prosecutors missed the five-year deadline for a criminal information, calling the October filing 'a legal nullity'; his Dec. 14 opinion matches, though the charges are for transmitting defense information, not 'retaining' documents",
+    "video_url": "",
+    "claim": "\"U.S. District Judge Trevor McFadden, who was nominated by President Donald Trump, ruled that prosecutors missed the five-year deadline to file a criminal information accusing the former FBI director of retaining national defense documents in 2016.\" ... \"The judge called the October filing 'a legal nullity' and said it could not serve as the basis for prosecuting Comey.\" — Fox News (Stepheny Price, David Spunt, Bill Mears, Jake Gibson), \"Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey,\" Dec. 14, 2026",
+    "source_url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+    "record_url": "https://www.democracydocket.com/wp-content/uploads/2026/12/Comey-Third-Care-Dismissed-Opinion.pdf",
+    "record_title": "U.S. District Court for the District of Columbia, Memorandum Opinion, United States v. Comey, No. 1:26-cr-00229 (TNM), ECF No. 24 (Judge Trevor N. McFadden, Dec. 14, 2026)",
+    "verdict": "Matches record",
+    "why": "McFadden's Dec. 14 opinion holds that the special 10-year deadline for national-defense offenses covers only grand jury indictments, so the Oct. 5, 2026 information was time-barred under the five-year default, and it calls the filing 'a legal nullity' that 'cannot serve as a basis for prosecuting Comey.' Fox's quote and its note that the ruling 'does not bar a grand jury from investigating Comey or a timely indictment' appear word for word. One detail is off: the information charges transmitting national defense information to someone not entitled to it, and conspiring to do so, under 18 U.S.C. § 793(d) and (g), not 'retaining' documents.",
+    "what_would_change": "An appeal that reverses McFadden's reading of the 10-year statute would move this to 'Contradicted' on the legal outcome. A grand jury indictment would start a new case but would not change what this ruling says.",
+    "outlet": "Fox News (Stepheny Price, David Spunt, Bill Mears, Jake Gibson), Dec. 14, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+    "script": "Fox News reports that Judge Trevor McFadden threw out the Justice Department's latest case against former FBI Director James Comey, ruling prosecutors missed a five-year deadline. We read the judge's December 14 opinion. It matches. McFadden ruled that the special ten-year deadline for national-security crimes applies only to grand jury indictments, not to a charge filed by prosecutors on their own, so the October filing came too late. He called it 'a legal nullity,' and he said the ruling doesn't stop a grand jury from investigating or indicting Comey. One detail Fox got wrong: the charges were about passing defense information to someone not entitled to it, not retaining documents. Verdict: matches the record.",
+    "read": "Memorandum Opinion, ECF No. 24 (Dec. 14, 2026): \"The Government claims that then-FBI Director Jim Comey leaked classified details to the New York Times back in 2016. A decade to the day after the resulting article, the Government charged him by criminal information with two counts of transmitting sensitive materials in violation of 18 U.S.C. § 793.\" ... \"The longstanding, widespread, and constitutionally entrenched distinction between an indictment and an information means that Comey has the better of the argument. The Court will dismiss the information.\" ... \"A waiverless information instituted more than five years after the commission of the offense is time barred.\" ... \"Today's ruling does not bar a grand jury from investigating Comey or a timely indictment against him. The Court simply holds that the current information is a legal nullity and cannot serve as a basis for prosecuting Comey.\" ... signed \"TREVOR N. McFADDEN, United States District Judge,\" Dated: December 14, 2026.",
+    "sources": [
+      {
+        "title": "Fox News: Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey, Dec. 14, 2026",
+        "url": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey"
+      },
+      {
+        "title": "U.S. District Court for D.C.: Memorandum Opinion, United States v. Comey, No. 1:26-cr-00229 (TNM), ECF No. 24, Dec. 14, 2026",
+        "url": "https://www.democracydocket.com/wp-content/uploads/2026/12/Comey-Third-Care-Dismissed-Opinion.pdf"
+      },
+      {
+        "title": "CourtListener docket: United States v. Comey, 1:26-cr-00229 (D.D.C.)",
+        "url": "https://www.courtlistener.com/docket/75021374/united-states-v-comey/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-14T17:30:00-06:00",
+    "headline": "CNN says a dozen Republican-run states joined Trump critics in a 24-state suit, led by Ohio and New York, claiming new CFTC prediction-market rules 'unlawfully' permit sports betting; the complaint filed Monday in Ohio federal court matches",
+    "video_url": "",
+    "claim": "\"A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulations for prediction markets 'unlawfully' permit sports-betting on the platforms.\" ... \"The coalition of 24 states, led by Ohio and New York, said they're suing because the Trump administration is enabling billions of dollars in unlicensed gambling by classifying these companies as financial markets.\" — CNN (Marshall Cohen), \"12 Republican states join Trump critics to sue administration over prediction markets,\" Dec. 14, 2026",
+    "source_url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/14/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/",
+    "record_url": "https://ag.ny.gov/sites/default/files/court-filings/ohio-et-al-v-commodity-futures-trading-commission-and-michael-s-selig-complaint-2026.pdf",
+    "record_title": "U.S. District Court for the Southern District of Ohio, Complaint, State of Ohio et al. v. Commodity Futures Trading Commission and Michael S. Selig, No. 2:26-cv-01847, ECF No. 1 (filed Dec. 14, 2026)",
+    "verdict": "Matches record",
+    "why": "The complaint, filed Dec. 14 in federal court in Ohio, names 24 plaintiff states, with Ohio and New York listed first, and challenges the CFTC's final rule 'Prediction Markets; Public Interest Determinations,' published Dec. 9, 2026, which it says lets 'sports-gambling and gambling event contracts' trade on CFTC-regulated exchanges and is 'unlawful.' The 12 states CNN lists as having Republican attorneys general, plus Ohio, are all plaintiffs, and so are the 12 Democratic-led states. CNN's call that this is the first time states have sued the administration over prediction markets, and its 80% sports share, aren't in the complaint and weren't checked here.",
+    "what_would_change": "A court filing or state release showing a listed state isn't a plaintiff, or an earlier state lawsuit against the federal government over prediction markets, would move this toward 'Missing context.' A ruling in the case wouldn't change what the complaint says.",
+    "outlet": "CNN (Marshall Cohen), via CNN Newsource, Dec. 14, 2026",
+    "outlet_url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/14/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/",
+    "script": "CNN reports that a dozen Republican-run states joined Democratic-led states in suing the Trump administration Monday, saying new federal rules for prediction markets 'unlawfully' allow sports betting. We read the complaint filed in federal court in Ohio. It matches. Twenty-four states sued the Commodity Futures Trading Commission and its chairman, Michael Selig, with Ohio and New York listed first. They challenge the CFTC's December 9 rule, saying it lets sports-gambling contracts trade on federal exchanges in spite of state gambling laws, and they ask the court to vacate it. CNN's claim that this is the first such state suit against the administration isn't in the filing. Verdict: matches the record.",
+    "read": "Complaint, ECF No. 1 (S.D. Ohio, filed Dec. 14, 2026): \"The States of Ohio, New York, Tennessee, Alabama, Arizona, Connecticut, Hawaiʻi, Idaho, Kansas, Maine, Michigan, Minnesota, Missouri, Nebraska, New Mexico, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Vermont, West Virginia, and Wisconsin, and the Commonwealth of Kentucky (the States) challenge a final rule issued by the Commodity Futures Trading Commission (CFTC), entitled Prediction Markets; Public Interest Determinations, 91 Fed. Reg. 80646 (Dec. 9, 2026) (Final Rule).\" ... \"the CFTC claims the power to permit sports-gambling and gambling event contracts to be traded on CFTC-regulated exchanges, even if such contracts are contrary to state gambling laws.\" ... \"The Final Rule is unlawful.\" ... \"the CFTC's rule should be vacated.\"",
+    "sources": [
+      {
+        "title": "CNN (via CNN Newsource/ABC17): 12 Republican states join Trump critics to sue administration over prediction markets, Dec. 14, 2026",
+        "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/14/12-republican-states-join-trump-critics-to-sue-administration-over-prediction-markets/"
+      },
+      {
+        "title": "Complaint: Ohio et al. v. CFTC and Selig, No. 2:26-cv-01847 (S.D. Ohio), Dec. 14, 2026",
+        "url": "https://ag.ny.gov/sites/default/files/court-filings/ohio-et-al-v-commodity-futures-trading-commission-and-michael-s-selig-complaint-2026.pdf"
+      },
+      {
+        "title": "New York Attorney General: Attorney General James Sues Trump Administration to Uphold States' Gambling Laws, Dec. 14, 2026",
+        "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-trump-administration-uphold-states-gambling-laws"
+      },
+      {
+        "title": "Ohio Attorney General: AG Wilson, Coalition of States Sue CFTC Over Sports-Betting Rule, Dec. 14, 2026",
+        "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Coalition-of-States-Sue-CFTC-Over-Sports"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261214-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-14T11:30:00-06:00",
