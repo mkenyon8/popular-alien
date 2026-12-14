@@ -1,5 +1,120 @@
 [
   {
+    "id": "20261213-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-13T23:00:00-06:00",
+    "headline": "Sen.-elect James Talarico says that if the Holy Family came today, 'Baby Jesus would be locked in a cell at the Dilley Detention Center'; ICE's own data list Dilley as a family facility it reopened in 2025, but what would happen to any one family is a hypothetical no record can settle",
+    "video_url": "",
+    "claim": "\"If the Holy Family came to America today: Joseph would be picked up by ICE on his way to work. Mary would be detained when she left the maternity ward. And Baby Jesus would be locked in a cell at the Dilley Detention Center.\" — James Talarico, U.S. Senator-elect (D-Texas), in a Dec. 13, 2026 post quoted by Fox News",
+    "source_url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+    "record_url": "https://www.ice.gov/doclib/detention/FY26_detentionStats07202026.xlsx",
+    "record_title": "U.S. Immigration and Customs Enforcement: FY2026 Detention Statistics workbook ('Facilities FY26' sheet and footnotes; data pulled July 9, 2026), linked from ICE's Detention Management page",
+    "verdict": "Unverifiable",
+    "why": "The factual backdrop holds up: ICE's FY2026 detention workbook lists the 'DILLEY IMMIGRATION PROCESSING CENTER' in Dilley, Texas, as a 'FAMILY' facility with an average daily population of about 426 and an average stay of about 31 days, and its footnotes say 'ICE resumed the use of Family Residential Centers on April 7, 2025.' But the core of the claim is a hypothetical about how a specific family would be treated, and no public record can show what would happen to a family that does not exist. ICE's figures are also a mid-year snapshot from July, not a current count.",
+    "what_would_change": "Current ICE data or court filings on who is held at Dilley now, including how many infants and young children, and how arrests near workplaces and hospitals are actually handled, would let the factual pieces of the analogy be tested more directly; the hypothetical itself can't be proven or disproven.",
+    "outlet": "Fox News (Stepheny Price), Dec. 13, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+    "script": "Texas Senator-elect James Talarico posted that if the Holy Family came to America today, Joseph would be picked up by ICE, Mary detained leaving the maternity ward, and Baby Jesus locked in a cell at the Dilley Detention Center. We checked ICE's own detention statistics. They list the Dilley Immigration Processing Center as a family facility, with an average of about 426 people held and an average stay of about 31 days, and they note ICE resumed family detention in April 2025. So Dilley is a real family detention site. But what would happen to one particular family is a hypothetical, and no record can settle it. Our verdict: Unverifiable.",
+    "read": "ICE FY26 Detention Statistics, 'Facilities FY26' (Data Source: ICE Integrated Decision Support (IIDS), 07/09/2026): \"DILLEY IMMIGRATION PROCESSING CENTER | 300 EL RANCHO WAY | DILLEY | TX | 78017 | SNA | FAMILY | Female/Male\" — FY26 ALOS 31.3 days; FY26 ADP by classification level A 415.1, B 9.1, C 1.3, D 0.3 (about 426 total); guaranteed minimum 2,000. Footnotes: \"ICE resumed the use of Family Residential Centers on April 7, 2025. Previously ICE discontinued the use of Family Residential Centers on March 31, 2022.\"",
+    "sources": [
+      {
+        "title": "Fox News: James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today, Dec. 13, 2026",
+        "url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today"
+      },
+      {
+        "title": "James Talarico (@jamestalarico) note, Dec. 13, 2026",
+        "url": "https://substack.com/@jamestalarico/note/c-411968353"
+      },
+      {
+        "title": "ICE: FY2026 Detention Statistics workbook (data as of July 9, 2026)",
+        "url": "https://www.ice.gov/doclib/detention/FY26_detentionStats07202026.xlsx"
+      },
+      {
+        "title": "ICE: Detention Management page (links to detention statistics)",
+        "url": "https://www.ice.gov/detain/detention-management"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261213-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-13T23:00:00-06:00",
+    "headline": "Fox News says Rand Paul objected Nov. 18 to passing the Kids Online Safety Act, that Senate Commerce advanced it by voice vote Aug. 5 and that it was reported Dec. 3, and that the House passed a broader package 267-117 June 29; the Congressional Record and Senate report match",
+    "video_url": "",
+    "claim": "\"Paul, an ophthalmologist by training, objected Nov. 18 when Republican Tennessee Sen. Marsha Blackburn sought unanimous consent to pass KOSA, according to the Congressional Record. ... The Senate Commerce Committee, chaired by Republican Texas Sen. Ted Cruz, advanced KOSA by voice vote Aug. 5. The legislation was formally reported to the Senate Dec. 3 and placed on its legislative calendar. ... The House passed a separate, broader online safety package in a 267-117 vote June 29, according to a Senate Commerce Committee report.\" — Fox News (Jasmine Baehr), \"Mom who lost son to AI sextortion calls out Congress as child safety bill stalls,\" Dec. 13, 2026",
+    "source_url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
+    "record_url": "https://www.congress.gov/119/crpt/srpt176/generated/CRPT-119srpt176.htm",
+    "record_title": "Senate Report 119-176, 'Kids Online Safety Act' (Senate Commerce, Science, and Transportation Committee, Calendar No. 751, Dec. 3, 2026), checked with the Congressional Record for Nov. 18, 2026 (Vol. 172, No. 175, 'Unanimous Consent Request--S. 1748')",
+    "verdict": "Matches record",
+    "why": "The Congressional Record for Nov. 18 shows Sen. Blackburn asking unanimous consent to pass S. 1748 and Sen. Paul responding that the bill 'will silence constitutionally protected speech' before saying 'Therefore, I object.' Senate Report 119-176 says the Commerce Committee 'by voice vote, ordered S. 1748 reported' on Aug. 5, 2026, and that H.R. 6484 'passed the House as part of H.R. 7757, Kids Internet and Digital Safety Act, by a recorded vote of 267-117' on June 29, 2026. Congress.gov's action log shows the bill reported with that report and placed on the Senate calendar as Calendar No. 751 on Dec. 3.",
+    "what_would_change": "A Senate floor vote or new unanimous-consent agreement on S. 1748, or a corrected Congressional Record or committee report, would change what the record shows about where the bill stands.",
+    "outlet": "Fox News (Jasmine Baehr), Dec. 13, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
+    "script": "Fox News reports that Senator Rand Paul blocked a November 18th attempt to pass the Kids Online Safety Act, that the Senate Commerce Committee advanced it by voice vote in August, and that the House passed a broader package 267 to 117 in June. We checked the Congressional Record and the committee's own report. The Record shows Senator Blackburn asking for unanimous consent to pass the bill, and Senator Paul ending his reply with, 'Therefore, I object.' Senate Report 119-176 confirms the August 5th voice vote and the 267-117 House vote on June 29th, and the bill was placed on the Senate calendar December 3rd. Our verdict: Matches record.",
+    "read": "Congressional Record, Nov. 18, 2026 (S5737-S5738), 'Unanimous Consent Request--S. 1748': Mrs. BLACKBURN: \"I ask unanimous consent that the Committee on Commerce, Science, and Transportation be discharged from further consideration of S. 1748 and the Senate proceed to its immediate consideration ...\" Mr. PAUL: \"... the reality remains that this legislation will silence constitutionally protected speech. ... Therefore, I object.\" S. Rept. 119-176, Legislative History: \"On August 5, 2026, the Committee met in open Executive Session and, by voice vote, ordered S. 1748 reported favorably with an amendment (in the nature of a substitute). ... On June 29, 2026, H.R. 6484 passed the House as part of H.R. 7757, Kids Internet and Digital Safety Act, by a recorded vote of 267-117 under suspension of the rules.\" Congress.gov actions, Dec. 3, 2026: \"Placed on Senate Legislative Calendar under General Orders. Calendar No. 751.\"",
+    "sources": [
+      {
+        "title": "Fox News: Mom who lost son to AI sextortion calls out Congress as child safety bill stalls, Dec. 13, 2026",
+        "url": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls"
+      },
+      {
+        "title": "Senate Report 119-176: Kids Online Safety Act (congress.gov text)",
+        "url": "https://www.congress.gov/119/crpt/srpt176/generated/CRPT-119srpt176.htm"
+      },
+      {
+        "title": "Senate Report 119-176 (GovInfo copy)",
+        "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt176/html/CRPT-119srpt176.htm"
+      },
+      {
+        "title": "Congressional Record, Nov. 18, 2026, Senate legislative session (includes 'Unanimous Consent Request--S. 1748')",
+        "url": "https://www.congress.gov/119/crec/2026/11/18/172/175/modified/CREC-2026-11-18-pt1-PgS5729-6.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261213-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-13T23:00:00-06:00",
+    "headline": "CNN says Republicans Blake Miguez and Gabe Firment won Louisiana's two House runoffs, with Miguez flipping the redrawn 6th District; Louisiana's unofficial results show both winning with all precincts in, Firment 57.9% and Miguez 56.3%",
+    "video_url": "",
+    "claim": "\"The victories by Blake Miguez and Gabe Firment in Saturday’s runoff election not only slowed Democrats’ momentum in the region but also marked a rare victory for the GOP’s aggressive mid-decade redistricting effort. ... Miguez, a state senator, flipped the 6th Congressional District redrawn by the GOP-controlled state legislature this year for partisan advantage. ... Miguez and Firment defeated Democrats Chauna Banks and state Rep. Pat Moore, respectively.\" — CNN (Fredreka Schouten), \"Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts,\" Dec. 12, 2026",
+    "source_url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+    "record_url": "https://voterportal.sos.la.gov/graphical",
+    "record_title": "Louisiana Secretary of State: Live Election Results for the Dec. 12, 2026 election (unofficial; multiparish race and vote data last written Dec. 13, 2026, 8:13 p.m. CT)",
+    "verdict": "Matches record",
+    "why": "Louisiana's Secretary of State results, with all 791 precincts reporting in the 5th District, show Republican Gabe Firment with 83,499 votes (57.9%) to Democrat Pat Moore's 60,718 (42.1%). In the 6th District, with all 541 precincts in, Republican Blake Miguez has 80,132 (56.3%) to Democrat Chauna Banks's 62,091 (43.7%), matching CNN's winners and opponents. The state still marks these results as unofficial, and the 'flipped' label rests on the seat being held by Democratic Rep. Cleo Fields, which these results don't themselves show.",
+    "what_would_change": "Certified results that differ from the unofficial count, or a recount or contest that changes either winner, would change the verdict.",
+    "outlet": "CNN (Fredreka Schouten), Dec. 12, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+    "script": "CNN reports Republicans Blake Miguez and Gabe Firment won Louisiana's two House runoffs on Saturday, and that Miguez flipped the newly redrawn 6th District. We checked the Louisiana Secretary of State's results. With every precinct reporting, Firment beat Democrat Pat Moore in the 5th District, about 58 to 42 percent, and Miguez beat Democrat Chauna Banks in the 6th, about 56 to 44 percent. Those winners and opponents match CNN's report, though the state still lists the results as unofficial. Our verdict: Matches record.",
+    "read": "Louisiana SOS, Dec. 12, 2026 election (ResultsOfficial: 0; WriteTime 2026-12-13T20:13:04). \"U. S. Representative -- 5th Congressional District\" — PrecinctsReporting 791 of 791: \"Gabe\" Firment (REP) 83,499; Patricia \"Pat\" Moore (DEM) 60,718. \"U. S. Representative -- 6th Congressional District\" — PrecinctsReporting 541 of 541: Blake Miguez (REP) 80,132; Chauna Banks (DEM) 62,091.",
+    "sources": [
+      {
+        "title": "CNN: Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP’s redistricting efforts, Dec. 12, 2026",
+        "url": "https://www.cnn.com/2026/12/12/politics/louisiana-house-runoffs"
+      },
+      {
+        "title": "Louisiana Secretary of State: Live Election Results",
+        "url": "https://voterportal.sos.la.gov/graphical"
+      },
+      {
+        "title": "Louisiana SOS results data: Dec. 12, 2026 multiparish vote totals",
+        "url": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/Votes_Multiparish.htm"
+      },
+      {
+        "title": "Louisiana SOS results data: Dec. 12, 2026 multiparish races and candidates",
+        "url": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates_Multiparish.htm"
+      },
+      {
+        "title": "Trump on Truth Social congratulating Firment and Miguez, Dec. 12, 2026 (trump.fm archive)",
+        "url": "https://trump.fm/post/ts_117776788377315874"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261213-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-13T17:30:00-06:00",
