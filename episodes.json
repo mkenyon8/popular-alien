@@ -1,5 +1,120 @@
 [
   {
+    "id": "20261214-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-14T06:30:00-06:00",
+    "headline": "Trump shares a column headlined 'Inflation Is Easing'; the Labor Department's November report backs a monthly dip, prices down 0.1% on an 8.6% gasoline drop, but the yearly rate is still 3.7%, the same as September and up from 2.4% at the start of 2026, and the column was written before that report came out",
+    "video_url": "",
+    "claim": "\"Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever\" — President Donald Trump, sharing Lawrence Kudlow's New York Sun column under that headline on Truth Social, Dec. 13, 2026",
+    "source_url": "https://truthsocial.com/@realDonaldTrump/posts/117781302313107589",
+    "record_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+    "record_title": "U.S. Bureau of Labor Statistics, 'Consumer Price Index – November 2026' (USDL-26-1764, Dec. 10, 2026); checked with BLS series CUUR0000SA0, CPI-U 12-month percent change",
+    "verdict": "Missing context",
+    "why": "The Labor Department's November report backs part of the headline: consumer prices fell 0.1% in November after rising 0.4% in October and 0.6% in September, and an 8.6% drop in gasoline was 'the largest contributor' to the decline. But prices were still 3.7% higher than a year earlier. That's the same yearly rate as September (BLS published no October figure), below May's 4.2% peak but up from 2.4% in January and February and 2.7% a year earlier, and core prices still rose 0.2% for the month. The column Trump shared is dated Nov. 30, so its 'easing' headline came before the November numbers were out.",
+    "what_would_change": "A drop in the 12-month rate in the December report, due in January, along with slower core inflation, would move this toward 'Matches record.' A rebound in gasoline prices that pushes the monthly index back up would undercut the 'easing' claim.",
+    "outlet": "Truth Social (@realDonaldTrump), sharing The New York Sun (Lawrence Kudlow), Dec. 13, 2026",
+    "outlet_url": "https://truthsocial.com/@realDonaldTrump/posts/117781302313107589",
+    "script": "President Trump shared a column on Truth Social under the headline: Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever. We checked the inflation part against the Labor Department's latest report. Prices did fall in November, down a tenth of a percent, after rising in September and October. Most of that came from gasoline, which fell 8.6 percent. But compared with a year earlier, prices are still up 3.7 percent. That's the same yearly rate as September, lower than May's 4.2 percent peak, but well above the 2.4 percent rate this January. And the column itself is dated November 30, before the November numbers came out. One good month isn't a trend yet. Our verdict: Missing context.",
+    "read": "BLS, Consumer Price Index – November 2026 (Dec. 10, 2026): \"The Consumer Price Index for All Urban Consumers (CPI-U) decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October and 0.6 percent in September ... Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.\" \"The index for gasoline fell 8.6 percent in November and was the largest contributor to the monthly all items decrease.\" \"The index for all items less food and energy rose 0.2 percent in November ... The all items less food and energy index rose 2.9 percent over the year.\" BLS series CUUR0000SA0, 12-month percent change, 2026: Jan 2.4, Feb 2.4, Mar 3.3, Apr 3.8, May 4.2, Jun 3.5, Jul 3.4, Aug 3.4, Sep 3.7, Oct (X, data unavailable), Nov 3.7; Nov 2025: 2.7. The New York Sun column by Lawrence Kudlow under the shared headline is dated Nov 30, 2026, 05:04 PM ET.",
+    "sources": [
+      {
+        "title": "Truth Social (@realDonaldTrump): post sharing 'Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever,' Dec. 13, 2026",
+        "url": "https://truthsocial.com/@realDonaldTrump/posts/117781302313107589"
+      },
+      {
+        "title": "U.S. Bureau of Labor Statistics: Consumer Price Index – November 2026",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "title": "U.S. Bureau of Labor Statistics: CPI-U all items, 12-month percent change (CUUR0000SA0)",
+        "url": "https://data.bls.gov/timeseries/CUUR0000SA0/?output_view=pct_12mths"
+      },
+      {
+        "title": "The New York Sun (Lawrence Kudlow): Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever, Nov. 30, 2026",
+        "url": "https://www.nysun.com/article/breaking-news-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-14T06:30:00-06:00",
+    "headline": "Fox News says Border Patrol has gone '19 straight months' without a release and caught 296 people a day at the southwest border in November versus '336 an hour' at the December 2023 peak; CBP's published records back the streak through October and the peak math, but November's figures aren't public yet and Fox's two-month total runs 536 below CBP's own October count plus Fox's November number",
+    "video_url": "",
+    "claim": "\"The administration has gone 19 straight months without a Border Patrol release ... U.S. Customs and Border Protection (CBP) recorded 54,950 encounters nationwide in October and November, according to figures obtained exclusively by Fox News Digital ahead of their public release Monday. Border Patrol agents along the southwest border apprehended an average of 296 people per day in November, compared with 336 an hour at the height of the migrant surge under former President Joe Biden in December 2023.\" ... \"Nationwide encounters totaled 27,596 in November.\" — Fox News (Jasmine Baehr), \"EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low,\" Dec. 14, 2026",
+    "source_url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
+    "record_url": "https://www.cbp.gov/newsroom/national-media-release/under-president-trump-and-secretary-mullin-cbp-s-nationwide",
+    "record_title": "U.S. Customs and Border Protection, 'Under President Trump and Secretary Mullin, CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year' (Nov. 16, 2026); checked with CBP's 'CBP Releases December 2023 Monthly Update' (Jan. 26, 2024)",
+    "verdict": "Missing context",
+    "why": "CBP's Nov. 16 release backs the streak through October, calling it 'the 18th consecutive month of zero releases at the border,' and the peak comparison holds: CBP's record 249,785 Border Patrol apprehensions in December 2023 works out to about 336 an hour, and Fox's 8,867 for November is about 296 a day. But the November numbers, including the 19th month, come from figures Fox got before CBP published them, so no public record can confirm them yet. They also don't add up: CBP reported 27,890 nationwide encounters in October, and that plus Fox's 27,596 for November is 55,486, which is 536 more than the 54,950 two-month total Fox reports. So either October was revised down or one figure is off.",
+    "what_would_change": "CBP's November monthly update, which Fox says comes out Monday, confirming zero Border Patrol releases and a revised October count that makes the 54,950 total add up would move this to 'Matches record.' Published November figures that differ from Fox's would move it toward 'Contradicted.'",
+    "outlet": "Fox News (Jasmine Baehr), Dec. 14, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
+    "script": "Fox News reports the Trump administration has gone 19 straight months without a Border Patrol release, and that agents at the southwest border caught 296 people a day in November, compared with 336 an hour at the Biden-era peak in December 2023. We checked Customs and Border Protection's own records. The streak holds through October: CBP called it the 18th straight month of zero releases. And the peak math works. CBP's record 249,785 apprehensions in December 2023 is about 336 an hour. But November's numbers aren't public yet. Fox got them early, so the 19th month can't be confirmed. And they don't quite add up. CBP's October count plus Fox's November count is 536 more than the two-month total Fox reports. Our verdict: Missing context.",
+    "read": "CBP, Nov. 16, 2026 release: \"October marked the 18th consecutive month of zero releases at the border.\" \"CBP's nationwide encounters in October (27,890) were 7% lower than September, and the lowest for a month since February.\" \"The U.S. Border Patrol's apprehensions along the southwest border in October (8,288) were 95% lower than the monthly average of the Biden administration; 97% below the peak of the Biden administration (December 2023).\" CBP's December 2023 monthly update, as reported by The Hill (Jan. 27, 2024): a record 302,034 southwest border encounters in December 2023, of which \"Border Patrol recorded that 249,785 of them were between ports of entry.\" Arithmetic: 249,785 ÷ (31 × 24 hours) ≈ 335.7 an hour; 8,867 ÷ 30 days ≈ 295.6 a day; 27,890 + 27,596 = 55,486, versus Fox's reported two-month total of 54,950. CBP's Southwest Land Border Encounters page was last modified Nov. 16, 2026, as of this check.",
+    "sources": [
+      {
+        "title": "Fox News: EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low, Dec. 14, 2026",
+        "url": "https://www.foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low"
+      },
+      {
+        "title": "U.S. Customs and Border Protection: CBP's Nationwide Encounters in October Were the Lowest Ever to Start a Fiscal Year, Nov. 16, 2026",
+        "url": "https://www.cbp.gov/newsroom/national-media-release/under-president-trump-and-secretary-mullin-cbp-s-nationwide"
+      },
+      {
+        "title": "U.S. Customs and Border Protection: CBP Releases December 2023 Monthly Update, Jan. 26, 2024",
+        "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-releases-december-2023-monthly-update"
+      },
+      {
+        "title": "The Hill: Biden administration confirms record 300K encounters at border, Jan. 27, 2024",
+        "url": "https://thehill.com/homenews/administration/4432640-biden-administration-confirms-record-300k-encounters-at-border/"
+      },
+      {
+        "title": "U.S. Customs and Border Protection: Southwest Land Border Encounters",
+        "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-14T06:30:00-06:00",
+    "headline": "CNN says a divided D.C. Circuit ruled 2-1 that the Pentagon can't punish Sen. Mark Kelly over his 'refuse illegal orders' video, quoting Judge Pan that its message 'is an accurate statement of military policy and the law'; the court's opinion matches, though it's a preliminary-injunction ruling, not a final judgment, and Judge Henderson dissented",
+    "video_url": "",
+    "claim": "\"A divided federal appeals court on Friday said the Defense Department cannot punish Democratic Sen. Mark Kelly for urging US service members in a video last year to refuse illegal orders. ... The ruling from the DC US Circuit Court of Appeals was 2-1.\" ... \"'The video's central message — that servicemembers can and must refuse illegal orders — is an accurate statement of military policy and the law,' Pan added. The decision upholds a ruling from the DC District Court previously blocking Hegseth's actions.\" — CNN (Dan Berman), \"Pete Hegseth can't punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules,\" Dec. 11, 2026",
+    "source_url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/11/pete-hegseth-cant-punish-dem-sen-mark-kelly-for-urging-us-service-members-to-refuse-illegal-orders-appeals-court-rules/",
+    "record_url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf",
+    "record_title": "U.S. Court of Appeals for the D.C. Circuit, Kelly v. Hegseth, No. 26-5070 (decided Dec. 11, 2026): opinion by Judge Pan, concurrence by Judge Pillard, dissent by Judge Henderson",
+    "verdict": "Matches record",
+    "why": "The D.C. Circuit's opinion matches CNN's account: Judges Pan and Pillard formed the majority, Judge Henderson dissented, and the court 'affirm[ed] the district court's preliminary-injunction order' blocking the censure and the disciplinary proceedings. CNN's quotes appear word for word, including Pan's line that 'the video's central message — that servicemembers can and must refuse illegal orders — is an accurate statement of military policy and the law' and her statement that 'the government does not deny that it retaliated against Kelly.' What readers should know is that this is a preliminary-injunction ruling while the case goes on, not a final judgment, and Henderson's dissent argues the political branches can punish retired officers for 'counseling disobedience among ranks.'",
+    "what_would_change": "A full D.C. Circuit rehearing or a Supreme Court order vacating or staying the ruling would change what the record shows. So would a final judgment in the district court that goes the other way.",
+    "outlet": "CNN (Dan Berman), via CNN Newsource on KESQ, Dec. 11, 2026",
+    "outlet_url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/11/pete-hegseth-cant-punish-dem-sen-mark-kelly-for-urging-us-service-members-to-refuse-illegal-orders-appeals-court-rules/",
+    "script": "CNN reports a divided federal appeals court ruled 2 to 1 that the Pentagon can't punish Senator Mark Kelly for a video urging service members to refuse illegal orders. CNN quotes Judge Florence Pan: the video's central message, that servicemembers can and must refuse illegal orders, is an accurate statement of military policy and the law. We read the D.C. Circuit's opinion. It matches. Judges Pan and Pillard formed the majority, Judge Henderson dissented, and the court upheld the lower court's order blocking the censure and the disciplinary case. The quotes are word for word. One thing to know: this is a ruling on a preliminary injunction while the case continues, not a final judgment, and the dissent says the government can punish retired officers for counseling disobedience. Our verdict: Matches record.",
+    "read": "Kelly v. Hegseth, No. 26-5070 (D.C. Cir. Dec. 11, 2026): \"Before: HENDERSON, PILLARD, and PAN, Circuit Judges. Opinion for the Court filed by Circuit Judge PAN. Concurring Opinion filed by Circuit Judge PILLARD. Dissenting Opinion filed by Circuit Judge HENDERSON.\" \"The video’s central message — that servicemembers can and must refuse illegal orders — is an accurate statement of military policy and the law.\" \"The district court granted Kelly’s request for a preliminary injunction, barring the government from effectuating the letter of censure and continuing the disciplinary proceedings during the pendency of the litigation. ... The government does not deny that it retaliated against Kelly for his publicly expressed political viewpoint.\" \"We affirm the district court’s preliminary-injunction order.\" Pillard concurrence: \"it is difficult to overstate the gravity of diminishing retirees’ speech rights. By all accounts, the Secretary’s actions have cast a deep chill on military veterans across the country.\" Henderson dissent: \"it has been understood that the Constitution empowers the political branches to punish officers and enlisted men for counseling disobedience among ranks. ... I cannot and respectfully dissent.\"",
+    "sources": [
+      {
+        "title": "CNN (via KESQ): Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules, Dec. 11, 2026",
+        "url": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/11/pete-hegseth-cant-punish-dem-sen-mark-kelly-for-urging-us-service-members-to-refuse-illegal-orders-appeals-court-rules/"
+      },
+      {
+        "title": "U.S. Court of Appeals for the D.C. Circuit: Kelly v. Hegseth, No. 26-5070, opinion (Dec. 11, 2026)",
+        "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf"
+      },
+      {
+        "title": "GovInfo: Mark Kelly v. Pete Hegseth, et al., No. 26-5070 docket entry",
+        "url": "https://www.govinfo.gov/app/details/USCOURTS-caDC-26-05070/context"
+      },
+      {
+        "title": "CBS News: Appeals court sides with Sen. Mark Kelly in legal battle with Pentagon over move to downgrade rank, pay",
+        "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261213-late",
     "slot": "Late Check",
     "aired_at": "2026-12-13T23:00:00-06:00",
