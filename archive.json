@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261214-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-14T23:00:00-06:00",
+    "headline": "DHS Secretary Markwayne Mullin says an Iraqi man in Louisville 'led as many as three attacks per day against American troops'; the Justice Department's own court summary shows that figure is one associate's estimate of attacks the two were 'involved in,' not a finding that he led them",
+    "video_url": "",
+    "claim": "\"It is almost unfathomable that this Iraqi alien, who was once a leader of al-Qa’ida in Iraq, has been residing in Louisville, Kentucky. This terrorist led as many as three attacks per day against American troops and our Iraqi allies, and also provided food and money to terrorists, with the goal of killing as many of our warfighters as possible.\" — DHS Secretary Markwayne Mullin (@SecMullinDHS), post on X, Dec. 14, 2026 (the same statement appears in the Justice Department's Dec. 14 release, \"Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq\")",
+    "source_url": "https://x.com/SecMullinDHS/status/2132571196868714525",
+    "record_url": "https://www.justice.gov/opa/media/1477356/dl?inline",
+    "record_title": "Unclassified Summary, In the matter of Ali Taha Hassan Al-Nisani, Case No. 2026-TRC-2, Alien Terrorist Removal Court of the United States (filed with the DOJ application of Dec. 3, 2026; posted by DOJ Dec. 14, 2026)",
+    "verdict": "Missing context",
+    "why": "The government's unclassified court summary says Al-Nisani's former associate, Mutasim Billah Mahmud Abbud, 'estimated they were involved in one to three attacks per day' on U.S. forces in 2003 and 2004 and that Al-Nisani 'was involved in most of the attacks with ABBUD'; it does not say Al-Nisani led three attacks a day. The same filing says Abbud first led the group and Al-Nisani later led a split-off group of 'approximately five people,' and it backs Mullin's line about food and money, since Al-Nisani admitted 'providing food, money, and cigarettes' to tribe members he knew were attacking U.S. and Iraqi forces. These are allegations in a removal application that the court has not yet ruled on, and Al-Nisani has denied fighting with al-Qa'ida.",
+    "what_would_change": "A ruling by the Alien Terrorist Removal Court on the government's evidence, release of more of the classified declaration, or a sworn account attributing specific attack totals to Al-Nisani's own command would change what the record shows.",
+    "outlet": "X (@SecMullinDHS), Dec. 14, 2026",
+    "outlet_url": "https://x.com/SecMullinDHS/status/2132571196868714525",
+    "script": "Homeland Security Secretary Markwayne Mullin posted that an Iraqi man living in Louisville 'led as many as three attacks per day against American troops.' We read the Justice Department's own unclassified summary filed in the Alien Terrorist Removal Court. The 'three per day' figure comes from a single associate, who estimated the two men were 'involved in one to three attacks per day' in 2003 and 2004, and said Al-Nisani was involved in most of them. The filing says Al-Nisani later led a group of about five people, and that he admitted giving food, money and cigarettes to fighters attacking U.S. forces. It does not say he personally led three attacks a day, and the court hasn't ruled yet. Our verdict: Missing context.",
+    "read": "Unclassified Summary, Case No. 2026-TRC-2, ¶10: \"In 2003 and 2004, ABBUD and AL-NISANI were members of AQ and participated in attacks on U.S. forces in Iraq. The attacks were primarily conducted using IEDs, mortars, and RPGs. AL-NISANI had a military background and was involved in most of the attacks with ABBUD. When asked how many attacks there were during this two-year period, ABBUD said there were too many to count. ABBUD estimated they were involved in one to three attacks per day.\" ¶11: \"ABBUD further stated that he, ABBUD, was in charge of a group of eight to nine people. The group was later divided into two, with ABBUD being in charge of one group, and AL-NISANI in charge of the other group of approximately five people. AL-NISANI was considered an amir of the group.\" ¶14: \"AL-NISANI did not admit to being a part of the Albu Takhi group or AQ but did admit to being a close associate to many of these individuals. Additionally, AL-NISANI admitted to providing food, money, and cigarettes to members of the Albu Takhi tribe, who he knew were attacking U.S. and Iraqi forces.\" ¶20: \"the FBI possesses classified information indicating that between 2004 and 2006, Al-Nisani worked with Al-Qa’ida and assisted with attacks on U.S. forces in Iraq.\"",
+    "sources": [
+      {
+        "title": "Secretary Markwayne Mullin (@SecMullinDHS) on X, Dec. 14, 2026",
+        "url": "https://x.com/SecMullinDHS/status/2132571196868714525"
+      },
+      {
+        "title": "Unclassified Summary, In the matter of Ali Taha Hassan Al-Nisani, Case No. 2026-TRC-2 (Alien Terrorist Removal Court, posted by DOJ)",
+        "url": "https://www.justice.gov/opa/media/1477356/dl?inline"
+      },
+      {
+        "title": "DOJ: Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq, Dec. 14, 2026",
+        "url": "https://www.justice.gov/opa/pr/department-justice-files-case-us-alien-terrorist-removal-court-deport-iraqi-alien-who-led"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-14T23:00:00-06:00",
+    "headline": "Fox News says four Feeding Our Future defendants got a combined 143 months in prison and more than $10.2 million in restitution, and that one vendor claimed 4.8 million meals while spending just $475,000 on food; the Justice Department's release matches",
+    "video_url": "",
+    "claim": "\"Four Minnesota defendants have been sentenced to a combined 143 months in federal prison and ordered to pay more than $10.2 million in restitution for their roles in the $250 million Feeding Our Future pandemic meal fraud scheme, the Justice Department (DOJ) announced Monday. ... Suleman Yusuf Mohamed, who received 65 months in prison and was ordered to pay about $8.7 million in restitution, registered and operated Star Distribution LLC. He claimed to distribute 4.8 million meals over 11 months, collecting about $10.1 million in reimbursements while spending just $475,000 on actual food.\" — Fox News (Emma Bussey), \"DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam,\" Dec. 14, 2026",
+    "source_url": "https://www.foxnews.com/us/doj-slams-despicable-minnesota-fraudsters-sentenced-prison-250m-feeding-our-future-scam",
+    "record_url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our",
+    "record_title": "U.S. Department of Justice, Office of Public Affairs, 'Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme' (Dec. 14, 2026), checked with the U.S. Attorney's Office for the District of Minnesota release of Dec. 11, 2026 (United States v. Ikram Yusuf Mohamed et al., Case No. 24-cr-15)",
+    "verdict": "Matches record",
+    "why": "The Justice Department release lists sentences of 27, 24, 65 and 27 months, which total 143, and restitution of $408,050, $714,755, $8,662,287 and $456,681, which add up to about $10.24 million, so 'more than $10.2 million' holds. It says Star Distribution 'claimed to have distributed 4.8 million meals' in an 11-month period, received 'approximately $10.1 million in reimbursements' and 'spent a mere $475,000 on food.' The Minnesota U.S. Attorney's Office first announced the sentences on Dec. 11, and the department's Office of Public Affairs put out its release Monday, Dec. 14, as Fox reports.",
+    "what_would_change": "An amended judgment changing any sentence or restitution order, or a corrected Justice Department release, would change what the record shows.",
+    "outlet": "Fox News (Emma Bussey), Dec. 14, 2026",
+    "outlet_url": "https://www.foxnews.com/us/doj-slams-despicable-minnesota-fraudsters-sentenced-prison-250m-feeding-our-future-scam",
+    "script": "Fox News reports that four Minnesota defendants in the Feeding Our Future fraud case were sentenced to a combined 143 months in prison and more than $10.2 million in restitution, and that one of them, a food vendor, claimed 4.8 million meals while spending just $475,000 on food. We checked the Justice Department's release. The four sentences, 27, 24, 65 and 27 months, add up to 143. The restitution orders total about $10.24 million. And the department says Star Distribution claimed 4.8 million meals, took in about $10.1 million, and spent a mere $475,000 on food. Our verdict: Matches record.",
+    "read": "DOJ Office of Public Affairs, Dec. 14, 2026: \"The Justice Department announced that four defendants were sentenced to a total of 143 months in prison for their roles in the $250 million fraud scheme that exploited a federally funded child nutrition program during the COVID-19 pandemic.\" \"Aisha Hassan Hussein, 30, of Minneapolis, sentenced to 27 months in prison and ordered to pay $408,050 in restitution. ... Sahra Sharif Osman, 44, of Savage, Minnesota, sentenced to 24 months in prison and ordered to pay$714,755 in restitution. ... Suleman Yusuf Mohamed, 41, of Woodbury, Minnesota, sentenced to 65 months in prison and ordered to pay$8,662,287 in restitution. ... Shakur Abdinur Abdisalam, 48, of Minneapolis, sentenced to 27 months in prison and ordered to pay $456,681 in restitution.\" \"In the 11-month period from February 2021 to January 2022, Star Distribution claimed to have distributed 4.8 million meals to children and received a total of approximately $10.1 million in reimbursements ... For comparison, during this period, Star Distribution spent a mere $475,000 on food meant to feed children and adults in need.\"",
+    "sources": [
+      {
+        "title": "Fox News: DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam, Dec. 14, 2026",
+        "url": "https://www.foxnews.com/us/doj-slams-despicable-minnesota-fraudsters-sentenced-prison-250m-feeding-our-future-scam"
+      },
+      {
+        "title": "DOJ Office of Public Affairs: Four Defendants Sentenced to Total of 143 Months in Prison and $10.2M in Restitution for Roles in Feeding Our Future Fraud Scheme, Dec. 14, 2026",
+        "url": "https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our"
+      },
+      {
+        "title": "U.S. Attorney's Office, District of Minnesota: Four Defendants Sentenced to Total of 143 Months in Prison and $10.2 Million in Restitution, Dec. 11, 2026",
+        "url": "https://www.justice.gov/usao-mn/pr/four-defendants-sentenced-total-143-months-prison-and-102-million-restitution-roles"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261214-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-14T23:00:00-06:00",
+    "headline": "CNN says the FBI and foreign partners hit the Akira ransomware gang, with one arrest, hundreds of servers seized, over $3 million in crypto taken and more than 1,800 U.S. attacks blamed on the group; the Justice Department's announcement matches",
+    "video_url": "",
+    "claim": "\"One person has been arrested and hundreds of computer servers were seized in a crackdown by the FBI and its international partners on a Russian-speaking ransomware gang that is accused of extorting $400 million from victims in recent years. Law enforcement also seized over $3 million in cryptocurrency from the cybercrime group known as Akira. It’s a major effort by the FBI and its partners to disrupt a rampant criminal group that the bureau has blamed for over 1,800 cyberattacks on schools, hospitals, banks and other infrastructure in the US.\" — CNN (Sean Lyngaas), \"FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks,\" Dec. 14, 2026",
+    "source_url": "https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks",
+    "record_url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+    "record_title": "U.S. Department of Justice, Office of Public Affairs, 'U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks' (Dec. 14, 2026)",
+    "verdict": "Matches record",
+    "why": "The Justice Department says Akira is 'believed to be responsible for at least 1,830 confirmed attacks in the United States, targeting school districts, hospitals, financial institutions, and critical infrastructure,' and that the FBI estimates 'U.S. victims had paid roughly $400 million in ransom demands.' It lists a U.S. seizure of 'approximately $3 million dollars of ransom payments in USDT,' 'Over 300 servers and domains' seized or disrupted, and one arrest in Romania. One detail CNN leaves out: the person arrested is described as 'an individual suspected of providing bulletproof hosting services to the group,' and the $400 million figure covers U.S. victims only.",
+    "what_would_change": "Unsealed charges naming Akira members, a revised FBI estimate of attacks or ransom paid, or a corrected Justice Department release would change what the record shows.",
+    "outlet": "CNN (Sean Lyngaas), Dec. 14, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks",
+    "script": "CNN reports that the FBI and international partners cracked down on the Akira ransomware gang, with one arrest, hundreds of servers seized, more than $3 million in cryptocurrency taken, and more than 1,800 U.S. attacks blamed on the group, which is accused of extorting $400 million. We checked the Justice Department's announcement. It says Akira is believed to be behind at least 1,830 confirmed U.S. attacks on schools, hospitals, banks and infrastructure, that U.S. victims paid roughly $400 million, and that authorities seized about $3 million and took down more than 300 servers and domains. The one arrest, in Romania, was of a suspected hosting provider for the group. Our verdict: Matches record.",
+    "read": "DOJ Office of Public Affairs, Dec. 14, 2026: \"The months-long effort culminated in significant actions, including an arrest in Romania, taking hundreds of servers offline, cryptocurrency seizures, and victim notifications. The Akira ransomware group is believed to be responsible for at least 1,830 confirmed attacks in the United States, targeting school districts, hospitals, financial institutions, and critical infrastructure.\" \"As of December 2026, the FBI estimated that U.S. victims had paid roughly $400 million in ransom demands.\" \"U.S. seizure of approximately $3 million dollars of ransom payments in USDT; Over 300 servers and domains used for hosting Akira’s operations seized or disrupted; ... An arrest of an individual suspected of providing bulletproof hosting services to the group in Romania by foreign law enforcement.\"",
+    "sources": [
+      {
+        "title": "CNN: FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks, Dec. 14, 2026",
+        "url": "https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks"
+      },
+      {
+        "title": "DOJ Office of Public Affairs: U.S. and Foreign Partners Disrupt One of the World’s Largest Ransomware Networks, Dec. 14, 2026",
+        "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+      },
+      {
+        "title": "U.S. Attorney's Office, District of Idaho: U.S. and Foreign Partners Disrupt One of the World's Largest Ransomware Networks, Dec. 14, 2026",
+        "url": "https://www.justice.gov/usao-id/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261214-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-14T17:30:00-06:00",
