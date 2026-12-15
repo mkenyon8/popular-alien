@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261215-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-15T06:30:00-06:00",
+    "headline": "In a Fox Business clip Trump posted, housing finance director Bill Pulte says 'you never heard until President Trump came on the scene about three, 4% GDP growth'; BEA's annual figures show growth of 3% or more in 16 years from 1983 to 2005 alone, and only one year at 3% in Trump's first term",
+    "video_url": "",
+    "claim": "\"He's got growth like they've never heard before. I mean, you never heard until President Trump came on the scene about three, 4% GDP growth. Now it's just a normal thing.\" — Bill Pulte, director of the Federal Housing Finance Agency, on Fox Business, in a clip President Donald Trump posted on Truth Social on Dec. 12, 2026 (8:29 p.m. ET)",
+    "source_url": "https://truthsocial.com/@realDonaldTrump/posts/117776407512352810",
+    "record_url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt",
+    "record_title": "U.S. Bureau of Economic Analysis, National Income and Product Accounts annual data file (NipaDataA.txt), series A191RL, real GDP percent change from preceding year (NIPA Table 1.1.1, line 1)",
+    "verdict": "Contradicted",
+    "why": "The Commerce Department's own GDP figures show annual growth of 3% or more was common long before 2017: 47 years from 1930 through 2016 hit that mark, including every year from 1983 to 1989, every year from 1996 to 2000, and 2004 and 2005, at up to 7.2% in 1984. In Trump's first term, growth was 2.5% in 2017, 3.0% in 2018, 2.6% in 2019 and -2.1% in 2020, and it was 2.3% in 2025, so 3% to 4% a year has not become 'a normal thing' either.",
+    "what_would_change": "A BEA revision that pushed earlier years below 3%, or several straight years of 3%-plus annual growth under Trump in future BEA data, would change the 'now it's just a normal thing' half of the claim. Nothing in the current record supports the idea that 3% to 4% growth was unheard of before 2017.",
+    "outlet": "Truth Social (@realDonaldTrump), sharing a Fox Business segment with FHFA Director Bill Pulte, Dec. 12, 2026",
+    "outlet_url": "https://truthsocial.com/@realDonaldTrump/posts/117776407512352810",
+    "script": "President Trump posted a Fox Business clip in which Bill Pulte, who runs the Federal Housing Finance Agency, says: you never heard until President Trump came on the scene about three, four percent GDP growth. Now it's just a normal thing. We checked the Commerce Department's own GDP figures. Growth of three percent or more was common long before 2017. It happened every year from 1983 to 1989, every year from 1996 to 2000, and again in 2004 and 2005, topping out at 7.2 percent in 1984. In Trump's first term, the economy grew 2.5 percent, 3.0, 2.6, and then shrank 2.1 percent in 2020. Last year, 2025, growth was 2.3 percent. Our verdict: Contradicted.",
+    "read": "BEA NIPA annual data, series A191RL (real GDP, percent change from preceding year): 1983 4.6, 1984 7.2, 1985 4.2, 1986 3.5, 1987 3.5, 1988 4.2, 1989 3.7, 1992 3.5, 1994 4.0, 1996 3.8, 1997 4.4, 1998 4.5, 1999 4.8, 2000 4.1, 2004 3.8, 2005 3.5; 2015 2.9, 2016 1.8, 2017 2.5, 2018 3.0, 2019 2.6, 2020 -2.1, 2021 6.3, 2022 2.4, 2023 2.9, 2024 3.0, 2025 2.3. Clip transcript as archived from Trump's Dec. 12, 2026 Truth Social post: \"President Trump is calling the Fed rate hikes, quote, insane. Well, it's very disappointing, Liz. You know, president Trump has built the best economy we've ever seen. ... I mean, you never heard until president Trump came on the scene about three, 4% GDP growth. Now it's just a normal thing.\" On-screen chyron: \"BILL PULTE | U.S. FEDERAL HOUSING DIRECTOR.\"",
+    "sources": [
+      {
+        "title": "Truth Social (@realDonaldTrump): video post of a Fox Business segment with Bill Pulte, Dec. 12, 2026",
+        "url": "https://truthsocial.com/@realDonaldTrump/posts/117776407512352810"
+      },
+      {
+        "title": "Trump's Truth archive: Donald J. Trump video post from December 12, 2026, with transcript and video",
+        "url": "https://www.trumpstruth.org/statuses/43943"
+      },
+      {
+        "title": "trump.fm: Post from December 13, 2026 (UTC), with transcript",
+        "url": "https://trump.fm/post/ts_117776407512352810"
+      },
+      {
+        "title": "U.S. Bureau of Economic Analysis: NIPA annual data file (series A191RL, real GDP percent change)",
+        "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+      },
+      {
+        "title": "U.S. Bureau of Economic Analysis: NIPA series register (A191RL, Table 1.1.1 line 1)",
+        "url": "https://apps.bea.gov/national/Release/TXT/SeriesRegister.txt"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-15T06:30:00-06:00",
+    "headline": "Fox News says the Justice Department backed a Greek Orthodox church's claim that Norwalk, Conn., blocked its religious music and events, and that the city revoked its tax exemption with a $64,992.06 bill; the department's Dec. 11 filing matches, though it rests on the church's allegations, not court findings",
+    "video_url": "",
+    "claim": "\"St. George Greek Orthodox Church alleges that the government of Norwalk, Connecticut, is engaging in discrimination by preventing it from engaging in religious musical activity outside of its prayer services, a claim the DOJ argues is sufficiently plausible to proceed in federal court. ... Norwalk revoked its property tax exemption on July 5, 2026, citing day care operations and event rentals, and issued a tax bill for $64,992.06, according to the church's lawsuit.\" — Fox News (Robert Schmad), \"Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom,\" Dec. 15, 2026",
+    "source_url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
+    "record_url": "https://www.justice.gov/crt/media/1476991/dl?inline=",
+    "record_title": "United States' Statement of Interest in Support of Plaintiff's Opposition to Defendants' Motion to Dismiss, St. George Greek Orthodox Church of Norwalk, Connecticut, Inc. v. City of Norwalk, No. 3:26-cv-00999 (SFR) (D. Conn.), ECF No. 34, filed Dec. 11, 2026; checked with the DOJ Office of Public Affairs release of the same day",
+    "verdict": "Matches record",
+    "why": "The Justice Department's Dec. 11 filing argues the church 'has plausibly alleged' discrimination and that the court should let the claim go forward. It says the city barred the church from 'religious musical activity outside of \"services\"' and, citing the lawsuit, that the city revoked its tax exemption on July 5, 2026, with a $64,992.06 bill over a day care and hall rentals. It also names two golf clubs in the same zone, and the Trainor quote matches the department's release word for word. The filing says it 'assumes the truth of the Church's allegations,' so none of this is a court finding yet, and it does not name the Catholic church Fox mentions.",
+    "what_would_change": "A ruling by Judge Sarah French Russell on Norwalk's motion to dismiss, or court records showing the tax bill or permit history differ from what the church alleges, would change what the record shows.",
+    "outlet": "Fox News (Robert Schmad), Dec. 15, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
+    "script": "Fox News reports that the Justice Department is backing St. George Greek Orthodox Church in its religious discrimination lawsuit against Norwalk, Connecticut, which the church says blocked its religious music outside prayer services, and that the city revoked the church's tax exemption on July 5 with a bill for $64,992.06. We read the Justice Department's statement of interest, filed December 11. It argues the church has plausibly alleged discrimination and the case should go forward. It describes the music limits, the July 5 tax exemption revocation and the $64,992.06 bill, and two golf clubs in the same zone that the church says host events with live music. One caveat: the filing assumes the church's allegations are true, so a judge hasn't ruled on any of it yet. Our verdict: Matches record.",
+    "read": "DOJ statement of interest, Dec. 11, 2026: \"The Church claims that Defendants have discriminatorily enforced the zoning code against it, prohibiting it from using its community center for religious purposes and from engaging in religious musical activity outside of 'services,' as defined by the City ... the Church has plausibly alleged that Defendants discriminated against it.\" \"Further, on July 5, 2026, Defendants revoked the Church's tax-exempt status and sent them a tax bill for $64,992.06. ... The Church alleges that the basis for removing the exemption was that the West Rocks Road Property contains a day care center and the hall is rented out for events.\" \"The Church also identifies two golf clubs in the CD-1L zone that rent their property for events and use live music.\" Footnote 3: \"This Statement of Interest assumes the truth of the Church's allegations, as required in reviewing a motion to dismiss.\" DOJ Office of Public Affairs, Dec. 11, 2026: \"A Christian church is a sacred place of worship, fellowship, and community — not a second-class institution subject to the whims of local bureaucrats,\" said Acting Assistant Attorney General Craig Trainor.",
+    "sources": [
+      {
+        "title": "Fox News: Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom, Dec. 15, 2026",
+        "url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom"
+      },
+      {
+        "title": "DOJ Civil Rights Division: Statement of Interest - St George Greek Orthodox Church of Norwalk v City of Norwalk (PDF), Dec. 11, 2026",
+        "url": "https://www.justice.gov/crt/media/1476991/dl?inline="
+      },
+      {
+        "title": "DOJ Office of Public Affairs: Justice Department Supports Greek Orthodox Church's Religious Discrimination Claims Against City of Norwalk, Connecticut, Dec. 11, 2026",
+        "url": "https://www.justice.gov/opa/pr/justice-department-supports-greek-orthodox-churchs-religious-discrimination-claims-against"
+      },
+      {
+        "title": "DOJ Civil Rights Division: St. George Greek Orthodox Church of Norwalk, Connecticut v. City of Norwalk, et al. (D. Conn.) case page",
+        "url": "https://www.justice.gov/crt/case/st-george-greek-orthodox-church-norwalk-connecticut-v-city-norwalk-et-al-d-conn"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-15T06:30:00-06:00",
+    "headline": "CNN says overriding a veto takes two-thirds of both chambers and that 'the only time Congress overrode a Trump veto in his first term came on a defense bill after he had lost the 2020 election'; the Senate's veto record matches: one override, of the 2021 defense bill, out of 10 vetoes",
+    "video_url": "",
+    "claim": "\"Overriding a veto requires two-thirds of both chambers. ... The only time Congress overrode a Trump veto in his first term came on a defense bill after he had lost the 2020 election.\" — CNN (Aaron Blake), \"Veto-proof majority: Where Democrats could try to get Republicans on board,\" Dec. 14, 2026",
+    "source_url": "https://www.cnn.com/2026/12/14/politics/democrats-veto-proof-congress",
+    "record_url": "https://www.senate.gov/legislative/vetoes/TrumpDJ.htm",
+    "record_title": "U.S. Senate, 'Vetoes by President Donald J. Trump' (Senate Legislative Activity, veto list for his first administration)",
+    "verdict": "Matches record",
+    "why": "The Senate's veto list shows Trump vetoed 10 bills in his first administration, and only one veto was overridden: H.R. 6395, the National Defense Authorization Act for Fiscal Year 2021. He vetoed it on Dec. 23, 2020, after losing the November election; the House overrode it 322-87 on Dec. 28 and the Senate 81-13 on Jan. 1, 2021, both above two-thirds. Eight other vetoes were sustained, and one, on a driftnet fishing bill, went unchallenged.",
+    "what_would_change": "A corrected Senate or House veto record showing another successful override in 2017-2021 would change the verdict. Overrides of any vetoes in Trump's current term are outside this claim.",
+    "outlet": "CNN (Aaron Blake), Dec. 14, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/14/politics/democrats-veto-proof-congress",
+    "script": "CNN, looking at whether Democrats could build veto-proof majorities in the new Congress, notes that overriding a veto takes two-thirds of both chambers, and says the only time Congress overrode a Trump veto in his first term was on a defense bill, after he lost the 2020 election. We checked the Senate's official veto list. Trump vetoed 10 bills in his first term. Just one veto was overridden: the 2021 defense authorization bill, which he vetoed on December 23, 2020. The House overrode it 322 to 87, and the Senate 81 to 13 on New Year's Day 2021. Eight other vetoes held, and one was never challenged. Our verdict: Matches record.",
+    "read": "U.S. Senate, Vetoes by President Donald J. Trump: \"President Donald J. Trump vetoed 10 bills during his first administration.\" \"H.R.6395 National Defense Authorization Act for Fiscal Year 2021 Dec 23 H.Doc. 116-174 Veto overridden by the House on Dec 28 by vote No. 253 (322-87). Veto overridden by the Senate on Jan 1, 2021 by vote No. 292 (81-13). Veto overridden\" \"S.906 Driftnet Modernization and Bycatch Reduction Act Jan 1, 2021 S.Doc. 116-29 unchallenged.\" The other eight entries (S.J.Res. 68, H.J.Res. 76, H.J.Res. 46, S.J.Res. 7, S.J.Res. 36, 37, 38 and S.J.Res. 54) are listed as sustained, e.g. \"The Senate sustained the veto on May 7 by vote No. 84 (49-44).\"",
+    "sources": [
+      {
+        "title": "CNN: Veto-proof majority: Where Democrats could try to get Republicans on board, Dec. 14, 2026",
+        "url": "https://www.cnn.com/2026/12/14/politics/democrats-veto-proof-congress"
+      },
+      {
+        "title": "U.S. Senate: Vetoes by President Donald J. Trump",
+        "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261214-late",
     "slot": "Late Check",
     "aired_at": "2026-12-14T23:00:00-06:00",
