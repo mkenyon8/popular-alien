@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261215-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-15T11:30:00-06:00",
+    "headline": "Energy Secretary Chris Wright says that under Trump's two terms America 'rapidly became' the top oil and natural gas producer and the top LNG exporter; EIA records show the U.S. does lead, but it took the gas lead in 2011 and the LNG lead in 2023, outside Trump's terms",
+    "video_url": "",
+    "claim": "\"Under two terms of @POTUS's leadership, America rapidly became the world's largest producer of oil and the largest producer of natural gas. We have also become the world's largest exporter of LNG, LPG, and refined oil products.\" — Energy Secretary Chris Wright, as posted by the White House's @RapidResponse47 account from the G20 summit, Dec. 15, 2026",
+    "source_url": "https://x.com/RapidResponse47/status/2132872976592773365",
+    "record_url": "https://www.eia.gov/todayinenergy/detail.php?id=40973",
+    "record_title": "U.S. Energy Information Administration, Today in Energy: \"The U.S. leads global petroleum and natural gas production with record growth in 2018\" (Aug. 20, 2019); checked with EIA's \"The United States was the world's largest liquefied natural gas exporter in 2023\" (Apr. 1, 2024) and \"The United States produced more crude oil than any other country in 2025\" (July 9, 2026)",
+    "verdict": "Missing context",
+    "why": "EIA's records back up the rankings: the U.S. is the world's largest crude oil producer, a streak that began in 2018, during Trump's first term, and it was the largest LNG exporter in 2023. But EIA says the U.S. 'surpassed Russia in 2011 to become the world's largest producer of natural gas,' under President Obama, and its LNG lead came in 2023, under President Biden, so not all of these milestones came under Trump. We did not check the LPG and refined-products rankings.",
+    "what_would_change": "EIA or IEA data showing the U.S. lost its natural gas production lead or its LNG export lead and regained it during Trump's terms, or the full remarks showing Wright was crediting only the oil milestone or recent records, would change the verdict.",
+    "outlet": "@RapidResponse47 (White House rapid response account), video of Energy Secretary Chris Wright at the G20 summit, Dec. 15, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2132872976592773365",
+    "script": "At the G20 summit, Energy Secretary Chris Wright said that under President Trump's two terms, America rapidly became the world's largest producer of oil and natural gas, and the world's largest exporter of liquefied natural gas, LPG and refined oil products. We checked the Energy Information Administration's records. The rankings hold up: the U.S. has led the world in crude oil production since 2018, during Trump's first term, and it was the top LNG exporter in 2023. But the EIA says the U.S. passed Russia to become the top natural gas producer in 2011, under President Obama, and the LNG lead came in 2023, under President Biden. So the U.S. does lead, but not all of these milestones came under Trump. Our verdict: Missing context.",
+    "read": "EIA, Aug. 20, 2019: \"The United States surpassed Russia in 2011 to become the world's largest producer of natural gas and surpassed Saudi Arabia in 2018 to become the world's largest producer of petroleum.\" EIA, Apr. 1, 2024: \"The United States exported more liquefied natural gas (LNG) than any other country in 2023.\" EIA, July 9, 2026: \"The United States remained the world's largest crude oil producer in 2025 ... extending a streak that began in 2018 when the United States overtook Russia to become the world's leading producer.\"",
+    "sources": [
+      {
+        "title": "@RapidResponse47: Energy Secretary Chris Wright at the G20 summit, Dec. 15, 2026",
+        "url": "https://x.com/RapidResponse47/status/2132872976592773365"
+      },
+      {
+        "title": "EIA: The U.S. leads global petroleum and natural gas production with record growth in 2018 (Aug. 20, 2019)",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=40973"
+      },
+      {
+        "title": "EIA: The United States was the world's largest liquefied natural gas exporter in 2023 (Apr. 1, 2024)",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=61683"
+      },
+      {
+        "title": "EIA: The United States produced more crude oil than any other country in 2025 (July 9, 2026)",
+        "url": "https://www.eia.gov/TODAYINENERGY/detail.php?id=67844"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-15T11:30:00-06:00",
+    "headline": "Fox News says the Senate passed Melania Trump's Fostering the Future Act by unanimous consent Monday, sending it to the president after the House passed it in May; Congress.gov's bill record matches",
+    "video_url": "",
+    "claim": "\"The measure cleared the Senate by unanimous consent on Monday after previously passing in the House back in May.\" — Fox News (Alex Nitzberg), \"Senate sends Melania Trump-backed foster care bill to president's desk,\" Dec. 15, 2026",
+    "source_url": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
+    "record_url": "https://www.congress.gov/bill/119th-congress/house-bill/7432/all-actions",
+    "record_title": "Congress.gov, H.R.7432 — Fostering the Future Act, 119th Congress, All Actions",
+    "verdict": "Matches record",
+    "why": "Congress.gov shows the House passed H.R. 7432 by voice vote under suspension of the rules on May 19, 2026, and the Senate passed it 'without amendment by Unanimous Consent' on Monday, Dec. 14, after discharging its Finance Committee. Because the Senate made no changes, the bill goes to the president next, though as of this check the record did not yet show it formally presented to him. Neither chamber held a recorded vote; the only roll call was the Ways and Means Committee's 40-0 markup vote on April 29.",
+    "what_would_change": "A Congress.gov entry showing the Senate amended the bill, a request to reconsider the unanimous-consent vote, or a different House passage date would change the verdict.",
+    "outlet": "Fox News (Alex Nitzberg), Dec. 15, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
+    "script": "Fox News reports that the Senate passed the Fostering the Future Act, a foster care bill championed by first lady Melania Trump, by unanimous consent on Monday, after the House passed it in May, sending it to the president's desk. We checked the bill's record on Congress.gov. The House passed H.R. 7432 by voice vote on May 19, and the Senate passed it without amendment by unanimous consent on December 14. Since the Senate made no changes, the president is next, though the record doesn't yet show it formally sent to him. Neither chamber held a recorded vote; the only roll call was a 40-0 committee vote in April. Our verdict: Matches record.",
+    "read": "Congress.gov, H.R.7432 actions: \"12/14/2026 Senate — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505-6506)\"; \"12/14/2026 Senate — Senate Committee on Finance discharged by Unanimous Consent.\"; \"05/19/2026 House — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.\"; \"04/29/2026 — Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.\"",
+    "sources": [
+      {
+        "title": "Fox News: Senate sends Melania Trump-backed foster care bill to president's desk, Dec. 15, 2026",
+        "url": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk"
+      },
+      {
+        "title": "Congress.gov: H.R.7432 — Fostering the Future Act, All Actions",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/7432/all-actions"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-15T11:30:00-06:00",
+    "headline": "CNN says the FDA granted its first approval of a multicancer blood test, Grail's Galleri, for adults 50 and older; the FDA's release matches, but CNN's line that the test was 'available under' its Breakthrough Device designation misreads what that designation does",
+    "video_url": "",
+    "claim": "\"The US Food and Drug Administration on Tuesday granted its first approval of a blood test to detect multiple cancers. ... The test can be used by adults 50 and older who are not already being evaluated for any kind of cancer. It had previously been available under the agency's Breakthrough Device designation.\" — CNN (Jen Christensen), \"FDA grants first approval to multicancer test for people 50 and older,\" Dec. 15, 2026",
+    "source_url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
+    "record_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+    "record_title": "U.S. Food and Drug Administration press announcement: \"First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older,\" Dec. 15, 2026",
+    "verdict": "Missing context",
+    "why": "The FDA's Dec. 15 release confirms that Galleri, made by Grail of Sunnyvale, California, is 'the first multi-cancer detection test to receive FDA approval' and is for adults 50 and older 'who are not already being evaluated for suspected cancer.' But the FDA describes Breakthrough Device designation as a program 'meant to speed up the development, assessment, and review' of a device, not as permission to sell it, so CNN's line that the test was 'available under' the designation isn't supported by the release. CNN's breaking story also leaves out the FDA's numbers: in the PATHFINDER 2 trial, Galleri caught 35% of cancers over 12 months, with a 0.15% false-positive rate.",
+    "what_would_change": "An FDA document showing Galleri was authorized for sale under its Breakthrough Device designation before this approval, or an updated CNN story that adds the test's detection rates and limits, would change the verdict.",
+    "outlet": "CNN (Jen Christensen), Dec. 15, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri",
+    "script": "CNN reports that the FDA on Tuesday granted its first approval of a blood test that screens for multiple cancers, Grail's Galleri test, for adults 50 and older who aren't already being evaluated for cancer, and says the test was previously available under the FDA's Breakthrough Device designation. We read the FDA's announcement. It confirms Galleri is the first multi-cancer detection test to win FDA approval, for adults 50 and older. But the FDA describes Breakthrough Device designation as a way to speed up review, not as permission to sell a test. And CNN's breaking story leaves out the FDA's own numbers: in its main U.S. trial, Galleri caught 35 percent of cancers over a year, with a false-positive rate of 0.15 percent. Our verdict: Missing context.",
+    "read": "FDA, Dec. 15, 2026: \"The U.S. Food and Drug Administration today approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer. Galleri is the first multi-cancer detection test to receive FDA approval.\" \"In PATHFINDER 2, Galleri correctly identified 35% of cancers over a 12-month period ... with a false-positive rate of 0.15%.\" \"The FDA previously granted Galleri Breakthrough Device designation, which is meant to speed up the development, assessment, and review of devices.\"",
+    "sources": [
+      {
+        "title": "CNN: FDA grants first approval to multicancer test for people 50 and older, Dec. 15, 2026",
+        "url": "https://www.cnn.com/2026/12/15/health/fda-multicancer-test-galleri"
+      },
+      {
+        "title": "FDA: First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older, Dec. 15, 2026",
+        "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261215-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-15T06:30:00-06:00",
