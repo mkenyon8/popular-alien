@@ -983,6 +983,99 @@
     "corrections": []
   },
   {
+    "id": "20261212-field-milwaukee-mosque-shooting",
+    "slot": "Midday Check",
+    "label": "Field Report",
+    "aired_at": "2026-12-12T16:30:00-06:00",
+    "headline": "Gunman Kills 1, Wounds 1 at Milwaukee Mosque in 'Targeted Attack'; Coverage Differs on the Death Toll and on Who Stopped the Gunman",
+    "claim": "“Police said attack would have been far deadlier if not for the response of guards, who confronted and killed gunman” — The Guardian, Dec. 12, 2026",
+    "outlet": "The Associated Press, “19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say,” Dec. 11, 2026",
+    "outlet_url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
+    "source_url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
+    "record_url": "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf",
+    "record_title": "Milwaukee Police Department press release, “Active Shooter Incident,” Dec. 11, 2026",
+    "verdict": "Missing context",
+    "read": "Milwaukee police said that at about 1:18 p.m. on Friday, Dec. 11, 2026, officers responded to an active shooter call at the Islamic Dawah Center on the 5100 block of North Teutonia Avenue. According to the department's press release, the suspect \"stopped his vehicle, exited and immediately began shooting,\" walked into the parking lot while firing, wounded one victim and fatally shot a second, who was pronounced dead at the scene. \"An armed individual who observed the shooting, engaged the suspect, and shot him, stopping the threat,\" police said; the suspect, a 19-year-old man, was taken to a hospital and died. Police said they recovered multiple firearms including rifles, magazines and ballistic armor with a swastika emblem, that they are working with the Milwaukee County Sheriff's Office and the FBI, and that \"based upon our preliminary investigation, we believe this was a targeted attack to the Muslim community.\" The Milwaukee County Medical Examiner's Office confirmed the man killed was David Alston, 21, NBC News reported; Islamic Society of Milwaukee leaders said he was volunteering as security outside the mosque. The attack came during Friday afternoon prayers. On Dec. 12, police identified the deceased suspect and said they must be deliberate about what they release because premature release \"could compromise the integrity of the investigation.\" The mosque reopened its food bank and held daily prayers Saturday, the AP reported. Update, Dec. 14, 2026: Police identified the deceased suspect on Dec. 12 as Kaiden S. Fitterer, 19, of the Edgerton area; officials said he livestreamed the attack. Investigators are examining a 14-page document attributed to him containing white nationalist, anti-Muslim and antisemitic writings, NBC News reported. WISN 12 News identified the wounded man as mosque member Antonio McGee and reported he is expected to recover. The toll is unchanged: one victim killed, one wounded, and the gunman dead.",
+    "why": "The coverage agreed that police called the shooting a targeted attack on the Muslim community, but differed on two presentation points. First, the toll: WISN 12 News's headline said \"2 dead, 1 injured,\" and a Milwaukee Journal Sentinel headline said \"2 dead, including shooter.\" Those counts include the gunman; police say the suspect wounded one victim and fatally shot a second, then died at a hospital after being shot himself. WISN's story text notes that \"the shooter is among the dead.\" The AP, NBC News and others reported one person killed and one wounded. Second, who stopped the gunman: The Guardian's headline credited the \"heroic response of security guards\" and its standfirst said the guards \"confronted and killed\" the gunman, and a Chicago Sun-Times photo caption said Alston \"was serving as a security guard when he shot\" the suspect. Police have said only that \"an armed individual who observed the shooting\" shot the suspect, and have not publicly identified that person. NBC News reported that Islamic Society of Milwaukee leaders did not know whether Alston was the person who shot the suspect; The Guardian, citing a CNN interview, reported the society's president said a second guard shot the attacker after Alston was killed. Later reporting fills in part of the second point: Alston's family, quoted by the BBC, said he returned fire before he was killed, and WISN 12 News and CBS 58 (citing a source) reported that another volunteer guard shot the gunman. As of Dec. 14, police still had not publicly named the person who shot the suspect.",
+    "what_would_change": "A police statement identifying the person who shot the suspect, or confirming that a second volunteer guard did, would settle the second point.",
+    "sources": [
+      {
+        "title": "Milwaukee Police Department press release, “Active Shooter Incident,” Dec. 11, 2026 (PDF)",
+        "url": "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf"
+      },
+      {
+        "title": "Milwaukee Police Department, “One Killed in Shooting at Milwaukee Islamic Center; Armed Bystander Stops Gunman,” Dec. 11, 2026 (via Urban Milwaukee)",
+        "url": "https://urbanmilwaukee.com/pressrelease/one-killed-in-shooting-at-milwaukee-islamic-center-armed-bystander-stops-gunman/"
+      },
+      {
+        "title": "Milwaukee Police Department, “Milwaukee Police Identify Suspect in Islamic Dawah Center Shooting,” Dec. 12, 2026 (via Urban Milwaukee)",
+        "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-police-identify-suspect-in-islamic-dawah-center-shooting/"
+      },
+      {
+        "title": "Milwaukee officials' news conference on the Islamic center shooting, Dec. 11, 2026 (full video)",
+        "url": "https://www.youtube.com/watch?v=HBW3PuTkpSs"
+      },
+      {
+        "title": "The Associated Press, “19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say,” Dec. 11, 2026",
+        "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+      },
+      {
+        "title": "The Associated Press, “Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack,” Dec. 12, 2026",
+        "url": "https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf"
+      },
+      {
+        "title": "NBC News, “Man killed in Islamic center shooting was a volunteer at the mosque,” Dec. 12, 2026",
+        "url": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172"
+      },
+      {
+        "title": "WISN 12 News, “2 dead, 1 injured in shooting at Milwaukee Islamic Dawah Center,” Dec. 11-12, 2026",
+        "url": "https://www.wisn.com/article/milwaukee-muslim-center/74679730"
+      },
+      {
+        "title": "The Guardian, “Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards,” Dec. 12, 2026",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+      },
+      {
+        "title": "Chicago Sun-Times, “‘Hero’ Chicago area man serving as security guard killed in Milwaukee mosque shooting,” Dec. 11-12, 2026",
+        "url": "https://chicago.suntimes.com/news/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap"
+      },
+      {
+        "title": "The Washington Post, “One killed in ‘targeted attack’ on Milwaukee Islamic center, police chief says,” Dec. 11-12, 2026",
+        "url": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/"
+      },
+      {
+        "title": "The Associated Press (@AP) on X, Dec. 11, 2026",
+        "url": "https://x.com/AP/status/2131527660450783434"
+      },
+      {
+        "title": "NBC News, “Investigators probing white nationalist screed attributed to Milwaukee mosque shooter,” Dec. 2026",
+        "url": "https://www.nbcnews.com/news/crime-courts/investigators-probing-white-nationalist-screed-attributed-milwaukee-mo-rcna614158"
+      },
+      {
+        "title": "WISN 12 News, “Milwaukee Islamic center stays open after deadly shooting as survivor recalls what happened,” Dec. 14, 2026",
+        "url": "https://www.wisn.com/article/milwaukee-islamic-center-stays-open-after-deadly-shooting-as-survivor-recalls-what-happened/74702174"
+      },
+      {
+        "title": "BBC News, “What we know about the deadly shooting at an Islamic centre in Milwaukee,” Dec. 2026",
+        "url": "https://www.bbc.com/news/articles/cjy5xd7173v7o"
+      },
+      {
+        "title": "CBS 58, “Source: several volunteer armed guards at mosque during Islamic Dawah Center shooting; unidentified volunteer guard shot and killed shooting suspect,” Dec. 2026",
+        "url": "https://www.cbs58.com/news/source-several-volunteer-armed-guards-at-mosque-during-islamic-dawah-center-shooting-volunteer-guard-and-shot-and-killed-shooting-suspect"
+      }
+    ],
+    "video_url": "https://show.popularalien.com/talk/fr-20261212-milwaukee-mosque-shooting.mp4",
+    "script": "Coming to you virtually from Milwaukee. I'm Priya Nair. Police call Friday's shooting at a mosque here a targeted attack on the Muslim community. Here's the record.\nPolice say that at about 1:18 Friday afternoon, a 19-year-old man got out of his car at the Islamic Dawah Center and immediately began shooting. One person was killed. Another was wounded.\nThe medical examiner's office confirmed the man killed was David Alston, 21, a volunteer guard. Police say an armed person who saw the shooting shot the gunman, who died at a hospital.\nPolice recovered rifles, magazines and ballistic armor with a swastika emblem. They are working with the F.B.I. Saturday, police released the suspect's name.\nHow it was told.\nOne. How many dead? Some local headlines said two dead. That count includes the gunman. Police say one victim was killed and one was wounded.\nTwo. Who stopped him? A Guardian headline credited guards. A Sun-Times caption said Alston shot the gunman. Police say an armed person who saw the shooting did it, and have not named that person.\nFull report at popularalien.com. From Milwaukee, I'm Priya Nair.",
+    "corrections": [],
+    "field_report": {
+      "reporter": "Priya Nair",
+      "dateline": "Milwaukee",
+      "video_url": "https://show.popularalien.com/talk/fr-20261212-milwaukee-mosque-shooting.mp4",
+      "poster_url": "https://show.popularalien.com/talk/fr-20261212-milwaukee-mosque-shooting.jpg",
+      "note": "Field reports state facts and show receipts; they never grade."
+    }
+  },
+  {
     "id": "20261212-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-12T11:30:00-06:00",
