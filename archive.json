@@ -1,5 +1,112 @@
 [
   {
+    "id": "20261215-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-15T23:00:00-06:00",
+    "headline": "Commerce Secretary Howard Lutnick says his department 'shut down limitless unlicensed NVIDIA H20 chip sales'; Nvidia's SEC filings confirm the April 2025 license requirement and a $4.5 billion charge, but also show the administration granted H20 export licenses for China four months later",
+    "video_url": "",
+    "claim": "\"In 2025, under my leadership, the United States Department of Commerce: ... Shut down limitless unlicensed NVIDIA H20 chip sales. That’s right no license required. None.\" — Commerce Secretary Howard Lutnick (@howardlutnick), post on X, Dec. 15, 2026",
+    "source_url": "https://x.com/howardlutnick/status/2133042053911130466",
+    "record_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+    "record_title": "NVIDIA Corp., Form 10-Q for the quarter ended Oct. 26, 2025 (filed Nov. 19, 2025); also NVIDIA Form 8-K dated April 9, 2025 (filed April 15, 2025) and Form 10-Q for the quarter ended July 27, 2025",
+    "verdict": "Missing context",
+    "why": "Nvidia's April 2025 8-K says the government told the company on April 9, 2025, that H20 exports to China 'require a license,' and on April 14 that the requirement 'will be in effect for the indefinite future'; its later 10-Q reports a '$4.5 billion charge' tied to H20 inventory and purchase obligations. So unlicensed H20 sales did end. But the same filings say that 'In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers,' with officials expecting a 15% revenue cut, and by Oct. 26, 2025, Nvidia had booked about $50 million in H20 revenue under those licenses. We checked only the H20 line, not Lutnick's figures on penalties, indictments, end-use checks or staffing.",
+    "what_would_change": "A Commerce Department or Nvidia record showing the August 2025 H20 licenses were never issued or were revoked before any shipments would make the claim match the record without that caveat.",
+    "outlet": "X (@howardlutnick), Dec. 15, 2026",
+    "outlet_url": "https://x.com/howardlutnick/status/2133042053911130466",
+    "script": "Commerce Secretary Howard Lutnick, defending his record days before Senate testimony on chip exports, posted on X that his department 'shut down limitless unlicensed NVIDIA H20 chip sales.' Nvidia's own SEC filings back the first part. In April 2025 the government told Nvidia a license was now required to ship H20 chips to China, for the indefinite future, and Nvidia took a four point five billion dollar charge. But those same filings say that in August 2025 the government granted licenses letting Nvidia ship certain H20 chips to certain Chinese customers, with officials expecting a fifteen percent cut, and Nvidia reported about fifty million dollars in H20 revenue under those licenses by late October 2025. So the unlicensed sales stopped, but licensed sales were later approved. Our verdict: Missing context.",
+    "read": "NVIDIA Form 8-K (April 15, 2025): \"On April 9, 2025, the U.S. government, or USG, informed NVIDIA Corporation, or the Company, that the USG requires a license for export to China (including Hong Kong and Macau) and D:5 countries ... of the Company’s H20 integrated circuits ... On April 14, 2025, the USG informed the Company that the license requirement will be in effect for the indefinite future.\" NVIDIA Form 10-Q, quarter ended Oct. 26, 2025: \"In April 2025, the U.S. government, or USG, informed us that a license is required for exports of our H20 product into the China market. As a result of these new requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 diminished. In August 2025, the USG granted licenses that would allow us to ship certain H20 products to certain China-based customers, but to date, we have generated approximately $50 million in H20 revenue under those licenses. USG officials have expressed an expectation that the USG will receive 15% or more of the revenue generated from licensed sales of our products, but to date, the USG has not published a regulation codifying such requirement.\"",
+    "sources": [
+      {
+        "title": "Howard Lutnick (@howardlutnick) on X, Dec. 15, 2026",
+        "url": "https://x.com/howardlutnick/status/2133042053911130466"
+      },
+      {
+        "title": "NVIDIA Form 10-Q, quarter ended Oct. 26, 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
+      },
+      {
+        "title": "NVIDIA Form 8-K, April 9, 2025 event (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm"
+      },
+      {
+        "title": "NVIDIA Form 10-Q, quarter ended July 27, 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-15T23:00:00-06:00",
+    "headline": "Fox News says New York's new plea law, signed Nov. 20, could let a teen charged in the Jacky Liang subway killing get less than murder's 15-year minimum; the bill record matches the dates and terms, but New York law already allowed pleas below a murder charge, and the new law requires both the prosecutor and the judge to agree",
+    "video_url": "",
+    "claim": "\"Senate Bill 8944 could allow Naizaya Gaddist to receive less than the 15-year minimum for second-degree murder\" and \"New York Gov. Kathy Hochul signed legislation last month allowing local prosecutors and judges throughout the state to negotiate plea deals with sentences lower than the mandatory minimum for certain felonies.\" — Fox News (James Cirrone), Dec. 15, 2026",
+    "source_url": "https://www.foxnews.com/politics/hochul-signs-law-allowing-prosecutors-judges-get-around-mandatory-minimum-sentences-some-cases",
+    "record_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08944&term=2025&Summary=Y&Actions=Y&Text=Y",
+    "record_title": "New York State Legislature, S.8944 of 2026 (Myrie): bill text, summary and actions (signed as Chapter 404 of 2026); also N.Y. Criminal Procedure Law § 220.10 as in effect Jan. 1, 2026",
+    "verdict": "Missing context",
+    "why": "The bill record matches Fox's timeline: S.8944 passed the Senate June 2 and the Assembly June 4, and was 'SIGNED CHAP.404' on Nov. 20, 2026, taking effect immediately for pleas entered after that date, and its text allows such pleas only 'with both the permission of the court and the consent of the people' when both find it 'in the interest of justice.' What the story leaves out is that the law doesn't change any sentence; it lifts the old floors on how far a charge can be pleaded down, and lets repeat felons be sentenced as first offenders. Those floors already let a defendant indicted for a class A felony like second-degree murder plead down to a class C violent felony, so a plea below a murder charge was possible before this law.",
+    "what_would_change": "A court ruling or official guidance reading Chapter 404 to change sentencing ranges themselves, or showing pre-existing law barred any plea below a murder charge in a case like this, would change the verdict.",
+    "outlet": "Fox News, Dec. 15, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/hochul-signs-law-allowing-prosecutors-judges-get-around-mandatory-minimum-sentences-some-cases",
+    "script": "Fox News reports that a New York law Governor Kathy Hochul signed November 20 lets prosecutors and judges agree to plea deals below mandatory minimums, and says it could let seventeen-year-old Naizaya Gaddist, charged in the subway beating death of Jacky Liang, get less than the fifteen-year minimum for second-degree murder. The legislative record matches the basics: Senate Bill 8944 passed both chambers in June, was signed as Chapter 404 on November 20, and took effect immediately. Its text allows these pleas only when the judge and the prosecutor both agree it serves the interest of justice, with their reasons put on the record. What's missing: the law doesn't lower any sentence itself. It removes limits on how far a charge can be pleaded down, and New York's old rules already let a defendant indicted for murder plead to a lesser violent felony. Our verdict: Missing context.",
+    "read": "New York Assembly bill record, S08944 (sponsor Myrie): \"Relates to certain guilty pleas where the plea is in the interest of justice and which are entered into with both the permission of the court and the consent of the people.\" Actions: \"06/02/2026 PASSED SENATE ... 06/04/2026 passed assembly ... 11/13/2026 DELIVERED TO GOVERNOR 11/20/2026 SIGNED CHAP.404.\" Bill text, § 1: \"A defendant, with both the permission of the court and the consent of the people, may enter a plea of guilty as authorized by this section, notwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and (h) of this subdivision, when ... the prosecutor and the court are of the opinion that the plea permitted by this paragraph is in the interest of justice.\" § 4: \"This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date.\" CPL § 220.10(5)(d)(i) (as of Jan. 1, 2026): \"Where the indictment charges a class A felony offense or a class B violent felony offense which is also an armed felony offense then a plea of guilty must include at least a plea of guilty to a class C violent felony offense.\"",
+    "sources": [
+      {
+        "title": "Fox News: Hochul signs law allowing prosecutors and judges to get around mandatory minimum sentences in some cases, Dec. 15, 2026",
+        "url": "https://www.foxnews.com/politics/hochul-signs-law-allowing-prosecutors-judges-get-around-mandatory-minimum-sentences-some-cases"
+      },
+      {
+        "title": "New York State Assembly: S08944 summary, actions and text",
+        "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08944&term=2025&Summary=Y&Actions=Y&Text=Y"
+      },
+      {
+        "title": "N.Y. Criminal Procedure Law § 220.10 (FindLaw, current as of Jan. 1, 2026)",
+        "url": "https://codes.findlaw.com/ny/criminal-procedure-law/cpl-sect-220-10.html"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261215-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-15T23:00:00-06:00",
+    "headline": "CNN says four hardline House Republicans tanked the rule to bring up the annual defense bill while Speaker Mike Johnson blamed Democrats; the House roll call matches: the rule failed 212-216, with four Republicans joining all 212 Democrats who voted",
+    "video_url": "",
+    "claim": "\"Hardline House Republicans tanked their party’s efforts Tuesday night to bring to the floor a bill that sets Congress’ priorities for the Pentagon,\" with Rep. Don Bacon faulting \"his four GOP colleagues who tanked the effort,\" while Speaker Mike Johnson said, \"So, thanks to the Democrats, it is very possible now that for the first time in, what 65 years? The National Defense Authorization Act will not be passed.\" — CNN, Dec. 15, 2026",
+    "source_url": "https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa",
+    "record_url": "https://clerk.house.gov/Votes/2026359",
+    "record_title": "Office of the Clerk, U.S. House of Representatives, Roll Call 359 (119th Congress, 2nd Session), H.Res. 1699, On Agreeing to the Resolution, Dec. 15, 2026",
+    "verdict": "Matches record",
+    "why": "The Clerk's record shows H.Res. 1699, the rule for the FY2027 NDAA (H.R. 11244), 'Failed' 212-216 at 4:54 p.m. Eastern on Dec. 15. Republicans voted 211-4 for it, with Reps. Burchett, Davidson, Massie and Spartz voting no; Democrats voted 0-212; and Independent Rep. Kiley voted yes. So the 'four GOP colleagues' figure matches. Democrats did vote as a bloc against the rule, the usual pattern on rule votes, which is the basis for Johnson's blame, but with the House this close the four Republican votes decided the outcome. The same rule also failed on Dec. 10, 197-224, when 14 Republicans voted no. We checked the vote, not the 65-year streak.",
+    "what_would_change": "A corrected Clerk tally that changes the 212-216 result or the four Republican no votes would change the verdict.",
+    "outlet": "CNN, Dec. 15, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa",
+    "script": "CNN reports that hardline House Republicans sank their own party's attempt Tuesday to bring up the annual defense policy bill, and quotes Republican Don Bacon blasting the four GOP colleagues who did it, while Speaker Mike Johnson blamed Democrats. We checked the House Clerk's official roll call. The rule failed 212 to 216. Republicans voted 211 to 4 for it, with Tim Burchett, Warren Davidson, Thomas Massie and Victoria Spartz voting no. All 212 Democrats who voted opposed it, the usual pattern on these procedural votes, and Independent Kevin Kiley voted yes. With margins this tight, those four Republican votes were enough to sink it. It's the second failure for the bill's rule in a week, after a 197 to 224 vote on December 10. Our verdict: Matches record.",
+    "read": "House Clerk, Roll Call 359, Dec. 15, 2026, 4:54 PM: H RES 1699, \"Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act.\" Question: On Agreeing to the Resolution. Result: Failed. Totals: Yeas 212, Nays 216, Not Voting 4. Republican: 211 yea, 4 nay (Burchett, Davidson, Massie, Spartz), 3 not voting. Democratic: 0 yea, 212 nay, 1 not voting. Independent: 1 yea (Kiley). Roll Call 351, Dec. 10, 2026, H RES 1691 (rule for H.R. 11244 and H.R. 11245): Failed, 197-224; Republican 196 yea, 14 nay.",
+    "sources": [
+      {
+        "title": "CNN: Bill that’s passed for 65 years straight collapses in House vote, Dec. 15, 2026",
+        "url": "https://www.cnn.com/2026/12/15/politics/house-vote-ndaa-fisa"
+      },
+      {
+        "title": "House Clerk: Roll Call 359, H.Res. 1699, Dec. 15, 2026",
+        "url": "https://clerk.house.gov/Votes/2026359"
+      },
+      {
+        "title": "House Clerk: Roll Call 359 XML record",
+        "url": "https://clerk.house.gov/evs/2026/roll359.xml"
+      },
+      {
+        "title": "House Clerk: Roll Call 351, H.Res. 1691, Dec. 10, 2026",
+        "url": "https://clerk.house.gov/Votes/2026351"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261215-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-15T17:30:00-06:00",
