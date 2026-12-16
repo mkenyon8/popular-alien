@@ -1,4 +1,111 @@
 [
+{
+ "id": "20261216-evening",
+ "slot": "Evening Check",
+ "aired_at": "2026-12-16T17:30:00-06:00",
+ "headline": "DNI Jay Clayton says Section 702 was signed into law by Bush and renewed by Obama in 2012, Trump in 2018 and Biden in 2024; the public laws match every step, though his 'go dark' warning is a forecast, with current court approvals running to mid-March",
+ "video_url": "",
+ "claim": "\"President George W. Bush signed it into law and President Obama renewed it in 2012. President Trump followed suit in 2018, as did President Biden in 2024.\" — Director of National Intelligence Jay Clayton, Fox News op-ed excerpted by the White House, Dec. 16, 2026",
+ "source_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+ "record_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm",
+ "record_title": "Public Law 118-49, Reforming Intelligence and Securing America Act (approved April 20, 2024), checked with Public Laws 110-261 (FISA Amendments Act of 2008, approved July 10, 2008), 112-238 (approved Dec. 30, 2012) and 115-118 (approved Jan. 19, 2018), via GovInfo",
+ "verdict": "Matches record",
+ "why": "The enacted laws line up with each step Clayton names: the FISA Amendments Act that created Section 702 was approved July 10, 2008, under Bush; Public Law 112-238 extended it five years on Dec. 30, 2012, under Obama; Public Law 115-118 reauthorized it on Jan. 19, 2018, under Trump; and Public Law 118-49 was approved April 20, 2024, under Biden. The same release's warning that 702 could 'go dark' is a forecast, not a record: by Clayton's own account, collection continues under existing court certifications until mid-March.",
+ "what_would_change": "A public-law record showing that one of those reauthorizations was enacted in a different year, or became law without that president's signature, would change the verdict.",
+ "outlet": "The White House, Dec. 16, 2026",
+ "outlet_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+ "script": "The White House is amplifying a warning from Director of National Intelligence Jay Clayton: reauthorize Section 702 of the foreign surveillance law now. To show bipartisan support, Clayton writes that President George W. Bush signed it into law, President Obama renewed it in 2012, President Trump followed suit in 2018, and President Biden did in 2024. We checked the public laws. The FISA Amendments Act creating Section 702 was approved July 10, 2008. An extension was approved December 30, 2012. A reauthorization was approved January 19, 2018. And the Reforming Intelligence and Securing America Act was approved April 20, 2024. Four presidents, four signatures, the years he gave. One note: his warning that the program could go dark is a prediction. By his own account, current court approvals carry collection to mid-March. Our verdict: Matches record.",
+ "read": "Public Law 110-261, FISA Amendments Act of 2008: \"Approved July 10, 2008.\" Public Law 112-238: \"To extend the FISA Amendments Act of 2008 for five years\" (Dec. 30, 2012). Public Law 115-118, FISA Amendments Reauthorization Act of 2017: approved Jan. 19, 2018. Public Law 118-49, Reforming Intelligence and Securing America Act: \"To reform the Foreign Intelligence Surveillance Act of 1978\" (Apr. 20, 2024). Clayton, as excerpted by the White House: \"Before collection can continue past mid-March, the surveillance court has to approve new certifications.\"",
+ "sources": [
+  {
+   "title": "The White House: \"Time Has Now Run Out\" – DNI Jay Clayton Issues Grave Warning to Congress, Dec. 16, 2026",
+   "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/"
+  },
+  {
+   "title": "GovInfo: Public Law 110-261, FISA Amendments Act of 2008",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm"
+  },
+  {
+   "title": "GovInfo: Public Law 112-238, FISA Amendments Act Reauthorization Act of 2012",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ238/html/PLAW-112publ238.htm"
+  },
+  {
+   "title": "GovInfo: Public Law 115-118, FISA Amendments Reauthorization Act of 2017",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm"
+  },
+  {
+   "title": "GovInfo: Public Law 118-49, Reforming Intelligence and Securing America Act",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm"
+  }
+ ],
+ "corrections": []
+},
+{
+ "id": "20261216-evening-fox",
+ "slot": "Evening Check",
+ "aired_at": "2026-12-16T17:30:00-06:00",
+ "headline": "Fox News reports Trump telling Erdoğan 'Your F-35s are all set to go' and welcoming Turkey back into the program; the 2020 defense law still bars any F-35 transfer until Defense and State certify to Congress that Turkey no longer has its Russian S-400s, then wait 90 days",
+ "video_url": "",
+ "claim": "\"Your F-35s are all set to go.\" — President Donald Trump to Turkish President Recep Tayyip Erdoğan at the G20 summit in Doral, Fla., as reported by Fox News, Dec. 16, 2026",
+ "source_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
+ "record_url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm",
+ "record_title": "National Defense Authorization Act for Fiscal Year 2020 (Public Law 116-92), Sec. 1245, \"Limitation on transfer of F-35 aircraft to Turkey\"",
+ "verdict": "Missing context",
+ "why": "Section 1245 of the 2020 defense law bars the Pentagon from transferring 'any F-35 aircraft' to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey 'no longer possesses the S-400' and related equipment, and then wait 90 days. Fox's own story says the State Department would not say whether Turkey has given up the S-400 or whether a sale is final, Indonesia says it has no plans to buy the systems, and Moscow has not approved a transfer; we found no public certification. The welcome-back is a political promise, but the jets are not legally cleared to go.",
+ "what_would_change": "A joint Defense-State certification to Congress under Section 1245 that Turkey no longer possesses the S-400, followed by the 90-day wait, or a repeal of Section 1245, would move this to Matches record.",
+ "outlet": "Fox News, Dec. 16, 2026",
+ "outlet_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
+ "script": "Fox News reports that President Trump told Turkey's President Erdoğan at the G20, \"Your F-35s are all set to go,\" welcoming Turkey back into the fighter program seven years after it was removed over its Russian S-400 missile system. We checked the law. Section 1245 of the 2020 defense authorization act bars the Pentagon from transferring any F-35 to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey no longer possesses the S-400, and then wait ninety days. Fox's own reporting says the State Department would not say whether Turkey has actually given up the system. Indonesia says it has no plans to buy it, and Moscow hasn't approved a transfer. We found no certification. A promise from the president, yes. Jets cleared to go, not yet. Our verdict: Missing context.",
+ "read": "Public Law 116-92, Sec. 1245(a): \"None of the funds authorized to be appropriated or otherwise made available for the Department of Defense may be used to do the following, and the Department may not otherwise do the following: (1) Transfer, facilitate the transfer, or authorize the transfer of, any F-35 aircraft or related support equipment or parts to Turkey.\" Sec. 1245(b)(1): waiver \"only if the Secretaries submit to the appropriate committees of Congress a written certification ... that the Government of Turkey ... (A) no longer possesses the S-400 air and missile defense system.\" Sec. 1245(b)(2): no waiver \"until 90 days after the date on which the Secretaries submit the certification.\"",
+ "sources": [
+  {
+   "title": "Fox News: Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal, Dec. 16, 2026",
+   "url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal"
+  },
+  {
+   "title": "GovInfo: Public Law 116-92, National Defense Authorization Act for Fiscal Year 2020, Sec. 1245",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm"
+  },
+  {
+   "title": "Reuters: Trump says Turkey qualifies for F-35 jets after S-400 pledge, Dec. 15, 2026",
+   "url": "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"
+  }
+ ],
+ "corrections": []
+},
+{
+ "id": "20261216-evening-cnn",
+ "slot": "Evening Check",
+ "aired_at": "2026-12-16T17:30:00-06:00",
+ "headline": "CNN says the Supreme Court granted the Justice Department's appeal of E. Jean Carroll's $83 million verdict but 'notably did not take up' Trump's own immunity appeal; the Dec. 16 order list grants only United States v. Carroll and leaves Trump's petition pending, not denied",
+ "video_url": "",
+ "claim": "\"Trump appealed the verdict claiming presidential immunity, but the Supreme Court notably did not take up that case. ... The Justice Department filed a separate appeal, which the court did grant.\" — CNN, John Fritze and Kara Scannell, Dec. 16, 2026",
+ "source_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+ "record_url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf",
+ "record_title": "Supreme Court of the United States, Order List (610 U.S.), Wednesday, Dec. 16, 2026",
+ "verdict": "Missing context",
+ "why": "The Dec. 16 order list grants certiorari in No. 26-142, United States v. Carroll, the Justice Department's petition, so CNN is right that the government's appeal was granted. But the list does not deny Trump's own immunity petition either; it is simply not acted on, and SCOTUSblog reports it will likely stay on hold until the court decides United States v. Carroll. 'Did not take up' reads like a rejection, and CNN's headline calls the granted case 'Trump's appeal' though the petitioner is the United States.",
+ "what_would_change": "A Supreme Court order denying Trump's own petition would make CNN's wording a straight match; an order granting it, or holding it for United States v. Carroll and then granting or vacating, would contradict it.",
+ "outlet": "CNN, Dec. 16, 2026",
+ "outlet_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+ "script": "CNN reports the Supreme Court will review the eighty-three million dollar defamation verdict E. Jean Carroll won against President Trump, and says Trump's own appeal on presidential immunity was not taken up, while the Justice Department's separate appeal was granted. We checked Wednesday's order list. It grants one Carroll case: number 26-142, United States versus Carroll, the government's petition asking to step in as defendant under the Westfall Act. That part matches. But the order list does not deny Trump's own petition. It is not acted on at all, and SCOTUSblog reports it will likely sit on hold until the court decides the government's case. Not taken up yet is not the same as turned down. Our verdict: Missing context.",
+ "read": "Supreme Court Order List, Dec. 16, 2026, under CERTIORARI GRANTED: \"26-142 UNITED STATES V. CARROLL, E. JEAN, ET AL. The petition for a writ of certiorari is granted.\" SCOTUSblog, Dec. 16, 2026: \"They did not act on Trump's petition for review, which likely will remain on hold until the court releases its decision in United States v. Carroll sometime next year.\"",
+ "sources": [
+  {
+   "title": "CNN: Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll, Dec. 16, 2026",
+   "url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
+  },
+  {
+   "title": "Supreme Court of the United States: Order List, Dec. 16, 2026",
+   "url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf"
+  },
+  {
+   "title": "SCOTUSblog: Court agrees to decide whether federal government may take President Trump's place in E. Jean Carroll suit, Dec. 16, 2026",
+   "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/"
+  }
+ ],
+ "corrections": []
+},
   {
     "id": "20261216-midday",
     "slot": "Midday Check",
