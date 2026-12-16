@@ -1,5 +1,124 @@
 [
   {
+    "id": "20261216-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-16T06:30:00-06:00",
+    "headline": "The White House's Rapid Response account says the Doral Declaration is the 'first-ever G20 declaration to make zero mention of climate change'; the text the White House published contains no reference to climate, while every G20 leaders' declaration from 2008 through 2025 did, though Brazil did not sign on to this one",
+    "video_url": "",
+    "claim": "\"This is first-ever G20 declaration to make zero mention of 'climate change.' While past summits chased useless pledges and tired slogans, this year's G20 was focused on actual results.\" — White House Rapid Response account (@RapidResponse47), post on X, Dec. 15, 2026",
+    "source_url": "https://x.com/RapidResponse47/status/2133012188181016969",
+    "record_url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+    "record_title": "The White House, \"Doral Declaration\" (G20 Leaders' Summit, Miami, Dec. 15, 2026); compared with the G20 leaders' declarations and communiqués of 2008-2025 as archived by the G20 Information Centre, University of Toronto",
+    "verdict": "Matches record",
+    "why": "The Doral Declaration text published by the White House on Dec. 15 does not contain the word 'climate' anywhere; its energy section instead affirms each member's 'sovereign right to select an energy mix' and mentions 'extreme weather events' only as a supply-chain risk. Every G20 leaders' declaration from the first summit in Washington in 2008 ('energy security and climate change') through Johannesburg in 2025 mentions climate, so the 'first-ever' part also holds. One caveat: the declaration's closing paragraph lists 19 of the G20's 21 members as endorsing it; Brazil is not listed and South Africa did not attend, so it is not a consensus text of the full G20.",
+    "what_would_change": "An official version of the Doral Declaration or an annex that refers to climate change, or an earlier G20 leaders' declaration with no mention of climate, would change the verdict.",
+    "outlet": "X (@RapidResponse47), Dec. 15, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2133012188181016969",
+    "script": "The White House's Rapid Response account says this week's G20 summit produced the first-ever G20 declaration to make zero mention of climate change. We checked the text. The Doral Declaration, published by the White House on Tuesday, does not use the word climate once. Its energy section stresses each country's right to choose its own energy mix, and it mentions extreme weather only as a risk to supply chains. We also checked every G20 leaders' declaration back to the first summit in 2008, and every one of them mentions climate. So the claim holds. One caveat: the declaration lists 19 of the G20's 21 members. Brazil did not sign on, and South Africa did not attend, so this was not a consensus statement of the whole group. Our verdict: Matches record.",
+    "read": "White House, Doral Declaration, Dec. 15, 2026: \"We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump... discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade.\" Energy section: \"We encourage cooperation to strengthen supply chain resilience, address regional vulnerabilities; including energy disruptions, natural disasters, and extreme weather events.\" Closing: \"We, the Leaders of the African Union, Argentina, Australia, Canada, China, the European Union, France, Germany, India, Indonesia, Italy, Japan, Mexico, the Republic of Korea, Russia, Saudi Arabia, Türkiye, the United Kingdom, and the United States... [endorse] this declaration.\" Search of full text: 0 instances of 'climate'. G20 Washington Declaration, Nov. 15, 2008: \"...energy security and climate change, food security, the rule of law...\" G20 Johannesburg Leaders' Declaration, Nov. 22, 2025: 28 instances of 'climate'.",
+    "sources": [
+      {
+        "title": "X: @RapidResponse47 post on the Doral Declaration, Dec. 15, 2026",
+        "url": "https://x.com/RapidResponse47/status/2133012188181016969"
+      },
+      {
+        "title": "The White House: Doral Declaration, Dec. 15, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "title": "G20 Information Centre: Declaration of the Summit on Financial Markets and the World Economy, Washington, Nov. 15, 2008",
+        "url": "https://www.g20.utoronto.ca/2008/2008declaration1115.html"
+      },
+      {
+        "title": "G20 Information Centre: G20 Johannesburg Leaders' Declaration, Nov. 22, 2025",
+        "url": "https://www.g20.utoronto.ca/2025/251122-declaration.html"
+      },
+      {
+        "title": "dpa: Climate change omitted from final G20 summit text for first time, Dec. 15, 2026",
+        "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261215-930-154445/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261216-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-16T06:30:00-06:00",
+    "headline": "Fox News describes the Sunshine Protection Act, blocked on the Senate floor Tuesday, as letting states 'voluntarily' observe year-round daylight saving time; the House-passed bill text makes it mandatory nationwide, with a choice only for states already exempt, like Hawaii and Arizona",
+    "video_url": "",
+    "claim": "\"An attempt to pass the Sunshine Protection Act, legislation that would allow states to voluntarily observe daylight saving time year-round, was blocked on the Senate floor Tuesday afternoon.\" The article quotes Sen. Rick Scott: \"The House passed it, President Trump supports it and so do millions of Americans.\" — Fox News, Dec. 15, 2026",
+    "source_url": "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr139rfs/html/BILLS-119hr139rfs.htm",
+    "record_title": "H.R. 139, Sunshine Protection Act of 2025, as passed by the House and referred in the Senate (U.S. Government Publishing Office); House Clerk Roll Call 238, July 14, 2026",
+    "verdict": "Contradicted",
+    "why": "The House-passed text of H.R. 139 repeals the seasonal clock change in the Uniform Time Act and moves every U.S. time zone one hour ahead, making daylight saving time permanent nationwide rather than optional. The only choice it gives is to states or areas that already exempted themselves from daylight saving time, such as Hawaii and most of Arizona, which could keep standard time; Sen. Scott's own bill, S. 29, uses the same language. Scott's line that 'the House passed it' matches the record: the Clerk's Roll Call 238 shows H.R. 139 passed 308-117 on July 14, 2026.",
+    "what_would_change": "A Senate version or amendment taken up on the floor that lets every state opt in to year-round daylight saving time, rather than imposing it nationwide, would change the verdict.",
+    "outlet": "Fox News, Dec. 15, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push",
+    "script": "Fox News reports that Senator Tom Cotton blocked Senator Rick Scott's attempt Tuesday to fast-track the Sunshine Protection Act, and describes it as legislation that would allow states to voluntarily observe daylight saving time year-round. We checked the bill text. The version the House passed in July doesn't make it voluntary. It ends the twice-a-year clock change and moves every time zone one hour ahead, making daylight saving time permanent nationwide. The only states with a choice are those already exempt, like Hawaii and most of Arizona, which could stay on standard time. Scott's own Senate bill reads the same way. Scott's point that the House passed it does check out: the House Clerk's roll call shows it passed 308 to 117 on July 14. Our verdict: Contradicted.",
+    "read": "H.R. 139 (RFS), Sec. 2(a): \"Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.\" Sec. 2(b)(1) amends the Calder Act (15 U.S.C. 261) to advance each standard time zone by one hour (e.g., \"by striking '5 hours' and inserting '4 hours'\"). Sec. 2(b)(2), new subsection (b): \"The standard time for a State that has exempted itself from the provisions of section 3(a) of the Uniform Time Act of 1966 ... as in effect on the day before the date of the enactment of the Sunshine Protection Act of 2025 ... shall be, as such State considers appropriate\" either the new or the prior standard time. \"Passed the House of Representatives July 14, 2026.\" House Clerk Roll Call 238, July 14, 2026: H R 139, Sunshine Protection Act, On Passage, Passed, 308 yeas, 117 nays, 6 not voting.",
+    "sources": [
+      {
+        "title": "Fox News: Americans stuck changing their clocks as GOP clash derails permanent daylight saving time push, Dec. 15, 2026",
+        "url": "https://www.foxnews.com/politics/americans-stuck-changing-clocks-gop-clash-derails-permanent-daylight-saving-time-push"
+      },
+      {
+        "title": "GPO: H.R. 139, Sunshine Protection Act of 2025, Referred in Senate",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr139rfs/html/BILLS-119hr139rfs.htm"
+      },
+      {
+        "title": "Congress.gov: H.R. 139 text (PDF), Referred in Senate",
+        "url": "https://www.congress.gov/119/bills/hr139/BILLS-119hr139rfs.pdf"
+      },
+      {
+        "title": "House Clerk: Roll Call 238 XML record, H.R. 139, July 14, 2026",
+        "url": "https://clerk.house.gov/evs/2026/roll238.xml"
+      },
+      {
+        "title": "GPO: S. 29, Sunshine Protection Act of 2025, Introduced in Senate",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s29is/html/BILLS-119s29is.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261216-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-16T06:30:00-06:00",
+    "headline": "CNN says Border Patrol agent Jesus Ochoa faces two second-degree murder counts in Alex Pretti's killing, fired eight of 10 shots and first shot Pretti at 'near-contact range' while he was disarmed and restrained; the Hennepin County complaint matches, though its account is allegations, not findings",
+    "video_url": "",
+    "claim": "\"A nationwide arrest warrant is out for the federal immigration agent charged with two counts of second-degree murder in connection with the shooting death of Alex Pretti... The charges would carry maximum sentences of 40 years in prison.\" CNN adds that Ochoa shot Pretti once at \"near-contact range\" after another officer disarmed him and that \"Ochoa fired eight of the ten shots at Pretti.\" — CNN, Dec. 15, 2026",
+    "source_url": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis",
+    "record_url": "https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?rev=d5edcc4f59454d9c8219b5d3a85b3ff0&hash=96B0C49FBAD4B06CE079166CC044A443",
+    "record_title": "State of Minnesota v. Jesus Ochoa, Criminal Complaint (Warrant), Hennepin County District Court, Court File No. 27-CR-26-32816, filed Dec. 15, 2026; Hennepin County Attorney's Office news release, Dec. 15, 2026",
+    "verdict": "Matches record",
+    "why": "The complaint filed Dec. 15 charges Ochoa with second-degree intentional murder and second-degree felony murder, each listed with a 'Maximum Sentence: 40 YEARS', and the county attorney's release says 'a nationwide warrant for his arrest has been issued.' It says Ochoa shot Pretti 'once at near-contact range' after another officer 'had already disarmed' him while he was on his knees and restrained by at least two officers, and that Ochoa 'fired eight of the ten shots,' with another agent firing two. These are prosecutors' allegations that Ochoa has not yet answered in court; the complaint also records his account that he acted on 'limited and imperfect information' and believed Pretti was an imminent threat.",
+    "what_would_change": "An amended complaint changing the counts or the shot attribution, or a court finding that contradicts the complaint's account, would change the verdict.",
+    "outlet": "CNN, Dec. 15, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis",
+    "script": "CNN reports that Hennepin County prosecutors have charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the January killing of Alex Pretti in Minneapolis, and that a nationwide warrant is out for his arrest. We checked the criminal complaint filed Tuesday. It lists two counts, intentional second-degree murder and felony murder, each carrying up to 40 years, and the county attorney confirms the nationwide warrant. The complaint alleges Ochoa shot Pretti in the back at near-contact range after another officer had already taken his gun, while Pretti was on his knees and held by at least two officers, and that Ochoa fired eight of the ten shots. These are allegations. Ochoa hasn't answered them in court, and the complaint notes he told investigators he was working with limited information and saw an imminent threat. Our verdict: Matches record.",
+    "read": "State v. Ochoa, Complaint, 27-CR-26-32816 (filed 12/15/2026): COUNT I \"Murder - 2nd Degree - With Intent-Not Premeditated,\" Minn. Stat. 609.19.1(1), \"Maximum Sentence: 40 YEARS\"; COUNT II \"Murder - 2nd Degree - Without Intent - While Committing a Felony,\" Minn. Stat. 609.19.2(1), \"Maximum Sentence: 40 YEARS.\" Statement of probable cause: \"The first gunman, who fired eight of the ten shots, was identified as JESUS OCHOA.\" \"Defendant... aimed his gun directly under Mr. Pretti's left shoulder blade, and shot Mr. Pretti once at near-contact range at 9:01:13. At the time of this first shot, W.Y. had already disarmed Mr. Pretti, who was on his knees, holding his phone in one hand and his glasses in the other, and facing the ground. Mr. Pretti's upper body was being physically restrained by at least two officers.\" \"A review of the evidence indicates that Mr. Pretti's gun was never fired.\" Defendant \"reported that he was 'operating on limited and imperfect information.'\" HCAO release: \"A nationwide warrant for his arrest has been issued.\"",
+    "sources": [
+      {
+        "title": "CNN: Nationwide arrest warrant issued for federal agent charged in the fatal shooting of Minnesota protester Alex Pretti, Dec. 15, 2026",
+        "url": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis"
+      },
+      {
+        "title": "Hennepin County Attorney's Office: State v. Ochoa criminal complaint (PDF), Dec. 15, 2026",
+        "url": "https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?rev=d5edcc4f59454d9c8219b5d3a85b3ff0&hash=96B0C49FBAD4B06CE079166CC044A443"
+      },
+      {
+        "title": "Hennepin County Attorney's Office: Ochoa charges news release, Dec. 15, 2026",
+        "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+      },
+      {
+        "title": "Courthouse News: State v. Ochoa complaint (text-searchable copy)",
+        "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/State-v-Ochoa-Alex-Pretti-killing.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261215-late",
     "slot": "Late Check",
     "aired_at": "2026-12-15T23:00:00-06:00",
