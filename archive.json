@@ -1,5 +1,112 @@
 [
 {
+ "id": "20261217-morning",
+ "slot": "Morning Check",
+ "aired_at": "2026-12-17T06:30:00-06:00",
+ "headline": "The National Park Service says letting visitors carry guns into visitor-center lobbies and exhibit halls brings its policy in line with a Justice Department legal opinion from earlier this year; the Aug. 12 opinion reads the federal-buildings gun law to allow self-defense carry and singles out the park service's old, narrower reading",
+ "video_url": "",
+ "claim": "\"The National Park Service today announced it will allow visitors to carry firearms in public areas of visitor centers and other park facilities. This change will bring NPS' policies in alignment with the opinion issued by the U.S. Department of Justice's Office of Legal Counsel earlier this year.\" \u2014 National Park Service news release, Dec. 16, 2026",
+ "source_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
+ "record_url": "https://www.justice.gov/olc/media/1457751/dl",
+ "record_title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. \u00a7 930(a) to Post Offices (slip opinion), Aug. 12, 2026",
+ "verdict": "Matches record",
+ "why": "The Office of Legal Counsel's Aug. 12, 2026 opinion concludes that the federal-facilities gun law's exception for carrying firearms for \"other lawful purposes\" (18 U.S.C. \u00a7 930(d)(3)) covers self-defense in buildings generally open to the public, and it specifically notes that the park service had used a narrow reading of that exception to keep guns out of park buildings while allowing them on parklands. The opinion's formal question was about post offices, but its reading applies to the same statute that governs park buildings, so the new policy tracks it. The release's limits also match: public areas only, with employee offices and restricted areas still off limits.",
+ "what_would_change": "A court ruling that \u00a7 930(d)(3) does not cover self-defense carry, a withdrawn or revised OLC opinion, or an Interior or Justice Department document saying the opinion was not meant to reach park facilities would move the verdict.",
+ "outlet": "National Park Service, Dec. 16, 2026",
+ "outlet_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
+ "script": "The National Park Service says visitors can now carry guns into the public areas of visitor centers and other park buildings, and that the change brings its policy in line with a Justice Department legal opinion from earlier this year. We checked that opinion. Dated August twelfth, it says the federal law banning guns in federal buildings has an exception for other lawful purposes, and that self-defense counts. The question it answered was about post offices, but it names the park service's old, narrower reading of the same law. Offices and restricted areas stay off limits. Our verdict: Matches record.",
+ "read": "OLC opinion, Aug. 12, 2026: \"Section 930(d)(3) of title 18, U.S. Code, permits the lawful carrying of constitutionally protected firearms in post offices that are generally open to the public.\" Same opinion: \"The National Park Service has interpreted the resulting statutory structure as entitling law-abiding citizens to carry firearms onto parklands (under section 104906) but not into park buildings (under a narrow view of section 930(d)(3)).\"",
+ "sources": [
+  {
+   "title": "National Park Service: National Park Service to Allow Firearms in Public Areas of Park Buildings, Dec. 16, 2026",
+   "url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm"
+  },
+  {
+   "title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. \u00a7 930(a) to Post Offices, Aug. 12, 2026",
+   "url": "https://www.justice.gov/olc/media/1457751/dl"
+  },
+  {
+   "title": "18 U.S.C. \u00a7 930, Possession of firearms and dangerous weapons in Federal facilities (Cornell LII)",
+   "url": "https://www.law.cornell.edu/uscode/text/18/930"
+  },
+  {
+   "title": "CNN (AP): National Park Service will now allow guns in visitor centers, other public building areas, Dec. 16, 2026",
+   "url": "https://www.cnn.com/2026/12/16/politics/national-park-service-allow-guns-visitor-centers"
+  },
+  {
+   "title": "CBS News: National Park Service will allow visitors to carry guns into public facilities, Dec. 16, 2026",
+   "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
+  }
+ ],
+ "corrections": []
+},
+{
+ "id": "20261217-morning-fox",
+ "slot": "Morning Check",
+ "aired_at": "2026-12-17T06:30:00-06:00",
+ "headline": "Fox News says a House report found the Biden EPA weighted 'DEI and social justice metrics more heavily than financial stability' in its $20 billion climate grants; the committee's own tally backs that for the $6 billion CCIA program, but for the $14 billion NCIF fund it scores financial management higher",
+ "video_url": "",
+ "claim": "\"A 74-page House Energy and Commerce Committee investigation reveals Biden-era EPA officials weighted DEI and social justice metrics more heavily than financial stability and operational experience before rushing roughly $20 billion in climate grants into private Citibank accounts ahead of President Donald Trump's return to office.\" \u2014 Fox News, Charles Creitz, Dec. 16, 2026",
+ "source_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+ "record_url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf",
+ "record_title": "House Energy and Commerce Committee staff report on the EPA's Greenhouse Gas Reduction Fund (74 pages), Dec. 16, 2026",
+ "verdict": "Missing context",
+ "why": "The committee report's Table 3 credits criteria tied to equity, environmental justice and diversity with 218 of 1,000 points (21.8%) for the $6 billion CCIA program, more than financial management (17%) or operational experience (14.5%), as Fox reports. But for the larger $14 billion NCIF program the same table gives those criteria 165 points (16.5%) against 200 points (20%) for financial management, so 'more heavily than financial stability' holds for only one of the two programs. The percentages are also the committee's own count of criteria it judged \"wholly or partially\" tied to those themes, not a category in EPA's scoring rules.",
+ "what_would_change": "EPA scoring records showing the NCIF criteria gave equity, justice and diversity more weight than financial management, or actual applicant scores showing those criteria decided the awards, would move this toward Matches record; evidence the committee's tally overcounted partly related criteria would strengthen the missing-context finding.",
+ "outlet": "Fox News, Dec. 16, 2026",
+ "outlet_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+ "script": "Fox News says a House report found the Biden E P A weighted diversity and social justice measures more heavily than financial stability when it handed out twenty billion dollars in climate grants. We checked the House Energy and Commerce Committee's seventy-four-page report. For the six billion dollar CCIA program, the committee counts about twenty-two percent of the points for equity, environmental justice and diversity, more than financial management at seventeen. But for the larger fourteen billion dollar NCIF fund, it counts sixteen and a half percent for those themes and twenty for financial management. And those totals are the committee's own count. Our verdict: Missing context.",
+ "read": "House Energy and Commerce staff report, Dec. 16, 2026: \"EPA evaluation criteria that were either wholly or partially tied to equity, environmental justice, and diversity made up roughly 17 percent (165 out of 1,000 points) of an NCIF applicant's total possible score and 22 percent (218 out of 1,000 points) of a CCIA applicant's total possible score. By comparison, criteria tied to financial management capabilities made up to 20 percent of an applicant's total possible score for NCIF and up to 17 percent for CCIA.\"",
+ "sources": [
+  {
+   "title": "Fox News: Biden EPA weighted DEI scores over financial warnings in $20B green-grant 'Titanic' rush, major report finds, Dec. 16, 2026",
+   "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds"
+  },
+  {
+   "title": "House Energy and Commerce Committee: GGRF staff report (PDF), Dec. 16, 2026",
+   "url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf"
+  },
+  {
+   "title": "House Energy and Commerce Committee: Chairmen Guthrie and Joyce Release Report on the $20 Billion Greenhouse Gas Reduction Fund, Dec. 16, 2026",
+   "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21323"
+  }
+ ],
+ "corrections": []
+},
+{
+ "id": "20261217-morning-cnn",
+ "slot": "Morning Check",
+ "aired_at": "2026-12-17T06:30:00-06:00",
+ "headline": "CNN, running AP's report, says a House ethics panel recommends censure and a fine of more than $600,000 for Rep. Henry Cuellar over payments to his wife from foreign entities; the Ethics Committee's statement matches, though it says any sanction now waits for the next Congress",
+ "video_url": "",
+ "claim": "\"A House subcommittee has found substantial reason to believe Democratic Rep. Henry Cuellar of Texas violated House rules and other standards of conduct by accepting more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities. The subcommittee unveiled its findings Wednesday and is recommending to the full House Ethics Committee that Cuellar be censured and fined more than $600,000.\" \u2014 CNN (Associated Press), Dec. 16, 2026",
+ "source_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
+ "record_url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+ "record_title": "House Committee on Ethics: Statement of the Chairman and Ranking Member Regarding Representative Henry Cuellar, Dec. 16, 2026",
+ "verdict": "Matches record",
+ "why": "The Ethics Committee's Dec. 16 statement says the investigative subcommittee found substantial reason to believe Cuellar accepted more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities, and that it recommended he be censured and fined more than $600,000, as CNN reports. The statement adds that the full committee must first hold an adjudicatory process it has no time to finish in the 119th Congress, so any sanction is left to the 120th Congress. These are alleged violations, which Cuellar disputes in his published response.",
+ "what_would_change": "A committee document putting the recommended fine or the gift total below $600,000, or the full committee or the House rejecting the subcommittee's findings, would move the verdict.",
+ "outlet": "CNN, Dec. 16, 2026",
+ "outlet_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
+ "script": "CNN, running an Associated Press report, says a House ethics panel found substantial reason to believe Democratic Congressman Henry Cuellar of Texas took more than six hundred thousand dollars in improper gifts, paid to his wife by foreign entities, and recommends censure and a fine of more than six hundred thousand dollars. We checked the House Ethics Committee's statement. It says exactly that. It also says the full committee can't finish the required process this Congress, so any punishment is up to the next one. Cuellar disputes the findings. Our verdict: Matches record.",
+ "read": "House Ethics Committee, Dec. 16, 2026: \"When transmitting the SAV to the Committee, the investigative subcommittee recommended that Representative Cuellar be censured by the House and fined more than $600,000. The adjudicatory process is necessary before the Committee can recommend such sanctions to the House. As such, there is insufficient time to complete this process in the 119th Congress. Therefore, further action regarding sanctions will be determined by the 120th Congress.\"",
+ "sources": [
+  {
+   "title": "CNN (AP): Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar, Dec. 16, 2026",
+   "url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel"
+  },
+  {
+   "title": "House Committee on Ethics: Statement Regarding Representative Henry Cuellar, Dec. 16, 2026",
+   "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/"
+  },
+  {
+   "title": "CBS News: Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in 'impermissible gifts', Dec. 16, 2026",
+   "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/"
+  }
+ ],
+ "corrections": []
+},
+{
  "id": "20261216-late",
  "slot": "Late Check",
  "aired_at": "2026-12-16T23:00:00-06:00",
