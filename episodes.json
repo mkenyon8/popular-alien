@@ -1,420 +1,515 @@
 [
-{
- "id": "20261217-midday",
- "slot": "Midday Check",
- "aired_at": "2026-12-17T11:30:00-06:00",
- "headline": "The White House's Rapid Response account, quoting The New York Times, says more people left the U.S. than arrived for the first time since the 1930s; the Census Bureau's new estimates do show a net loss of 28,344, but its own history puts the last such year at 1954 when deportations are counted, as this year's figure does",
- "video_url": "",
- "claim": "\"The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.\" \u2014 White House Rapid Response account (@RapidResponse47), quoting The New York Times, X, Dec. 17, 2026",
- "source_url": "https://x.com/RapidResponse47/status/2133586924916928892",
- "record_url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
- "record_title": "U.S. Census Bureau, America Counts: Latest Population Estimates Show 28,000 More People Emigrated than Immigrated to the United States From 2025 to 2026, Dec. 17, 2026",
- "verdict": "Missing context",
- "why": "The Census Bureau's Vintage 2026 estimates, released Dec. 17, show net international migration of minus 28,344 from July 2025 to June 2026 and population growth of only 0.15%, so the core of the post matches. But the bureau's own historical series says the last year more people left than arrived was 1954, 72 years ago, when deportations are counted; the 1930s date (1933) holds only in a series that leaves removals out. The bureau says its 2026 figure does include removals, so the like-for-like comparison is the 1950s, not the 1930s.",
- "what_would_change": "A Census Bureau revision putting 2026 net international migration back above zero, or a like-for-like historical series that counts removals and shows no negative year after the 1930s, would move the verdict.",
- "outlet": "X (@RapidResponse47), Dec. 17, 2026",
- "outlet_url": "https://x.com/RapidResponse47/status/2133586924916928892",
- "script": "The White House's Rapid Response account, quoting The New York Times, says that for the first time since the nineteen thirties, more people left the United States than arrived. We checked the Census Bureau's new population estimates, released Thursday. They do show net international migration turned negative, a net loss of twenty-eight thousand three hundred forty-four people between mid-2025 and mid-2026, and the population grew just fifteen hundredths of a percent. But the bureau's own historical study says the last time this happened was 1954, seventy-two years ago, when deportations are counted. The nineteen thirties date holds only if you leave deportations out, and this year's figure counts them. Our verdict: Missing context.",
- "read": "U.S. Census Bureau, Dec. 17, 2026: \"The results revealed it's been 72 years since the nation lost more people through NIM than it gained. The last time was in 1954 amid a federal deportation campaign in several Southwestern states.\" Same story: \"This means that if we don't account for removals, the last time NIM was negative was in 1933, or 93 years ago. The U.S. Census Bureau's NIM methodology has not always included deportations and removals, but we did include this component for the July 1, 2025, to June 30, 2026, period of the Vintage 2026 estimates.\" Census press release CB26-206: \"For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it.\"",
- "sources": [
   {
-   "title": "X: @RapidResponse47 post quoting The New York Times on U.S. population growth, Dec. 17, 2026",
-   "url": "https://x.com/RapidResponse47/status/2133586924916928892"
+    "id": "20261217-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-17T23:00:00-06:00",
+    "headline": "The White House says migrant deaths at the border have dropped 75% under Trump; UN figures do show a steep decline in recorded fatalities, but the agency's own report warns 2025 U.S.-Mexico border figures are 'vastly incomplete' because data from more than half of U.S. border counties and Mexican authorities was unavailable",
+    "video_url": "",
+    "claim": "\"After four years of Biden's disastrous open-border policies, migrant deaths at the border have now dropped 75% under President Trump. A safe and secure border saves lives.\" — The White House (@WhiteHouse), X, Dec. 17, 2026",
+    "source_url": "https://x.com/WhiteHouse/status/2133747865155723716",
+    "record_url": "https://missingmigrants.iom.int/sites/g/files/tmzbdl601/files/publication/file/2025-mmp-americas-annual-regional-overview.pdf",
+    "record_title": "International Organization for Migration (IOM), Missing Migrants Project: Americas Annual Regional Overview, January–December 2025 (published April 2026) and live regional database (updated Dec. 15, 2026)",
+    "verdict": "Missing context",
+    "why": "IOM's Missing Migrants Project does show a sharp drop in recorded fatalities: U.S.-Mexico border deaths fell 71% from 561 in 2024 to 160 in 2025, and across the Americas average annual deaths fell about 75% from 1,404 in 2021-2024 to 354 across 2025 and 2026 through Dec. 15. But IOM's own 2025 Americas report warns that U.S.-Mexico border fatality figures are 'vastly incomplete,' noting that limited access to official data from more than half of U.S. border counties and Mexican authorities drove part of the recorded drop. The report also notes that total CBP southwest border encounters fell 84% from 2024 to 2025 — steeper than the 71% drop in recorded deaths — and says the decline does not necessarily indicate safer crossing conditions.",
+    "what_would_change": "Complete 2025 and 2026 medical-examiner and border-county mortality records from both the U.S. and Mexico confirming a 75% drop in actual border deaths would move the verdict toward Matches record.",
+    "outlet": "X (@WhiteHouse), Dec. 17, 2026",
+    "outlet_url": "https://x.com/WhiteHouse/status/2133747865155723716",
+    "script": "The White House posted Thursday night that migrant deaths at the border have dropped seventy-five percent under President Trump. We checked the United Nations International Organization for Migration's Missing Migrants Project, the dataset behind that figure. Recorded deaths did fall sharply: along the U.S.-Mexico border, documented fatalities dropped seventy-one percent from five hundred sixty-one in twenty twenty-four to one hundred sixty in twenty twenty-five, and across the Americas the annual average dropped about seventy-five percent from twenty twenty-one through twenty twenty-four to twenty twenty-five and twenty twenty-six. But the agency's own report warns that twenty twenty-five U.S.-Mexico border figures are vastly incomplete because officials lacked access to data from more than half of U.S. border counties and Mexican authorities, and notes that border encounters fell eighty-four percent — faster than recorded deaths.",
+    "read": "IOM Missing Migrants Project, Americas Annual Regional Overview (2025): \"This is especially true on the US-Mexico border, where fatality figures for 2025 remain vastly incomplete. ... The marked reduction in fatalities reported along the US-Mexico border, declining from 561 in 2024 to 160 in 2025, does not necessarily indicate improved migration safety. ... The 71 per cent decrease in recorded fatalities can be partly attributed to the limited access to official information from more than half of the U.S. border counties and from Mexican authorities, which used to be available in previous years.\"",
+    "sources": [
+      {
+        "title": "X: @WhiteHouse post on migrant deaths at the border, Dec. 17, 2026",
+        "url": "https://x.com/WhiteHouse/status/2133747865155723716"
+      },
+      {
+        "title": "IOM Missing Migrants Project: Americas Annual Regional Overview, Jan.–Dec. 2025 (PDF)",
+        "url": "https://missingmigrants.iom.int/sites/g/files/tmzbdl601/files/publication/file/2025-mmp-americas-annual-regional-overview.pdf"
+      },
+      {
+        "title": "IOM Missing Migrants Project: Live Regional Data (updated Dec. 15, 2026)",
+        "url": "https://missingmigrants.iom.int/data"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "U.S. Census Bureau, America Counts: Latest Population Estimates Show 28,000 More People Emigrated than Immigrated to the United States From 2025 to 2026, Dec. 17, 2026",
-   "url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+    "id": "20261217-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-17T23:00:00-06:00",
+    "headline": "Fox News says the Dalilah Law blocked by Sen. Adam Schiff would bar and revoke commercial driver's licenses for people in the country illegally; the bill text does mandate revocations and English-only tests, but it also bars lawfully present work-authorized immigrants outside three narrow visa categories",
+    "video_url": "",
+    "claim": "\"The bill would prohibit states from issuing commercial driver’s licenses (CDLs) to people in the country illegally, revoke licenses already issued to them and require CDL knowledge and skills tests to be administered in English.\" — Fox News (Eric Mack), Dec. 17, 2026",
+    "source_url": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3917is/html/BILLS-119s3917is.htm",
+    "record_title": "S. 3917, The Dalilah Law (119th Congress, 2d Session, introduced Feb. 25, 2026 by Sen. Jim Banks), U.S. Government Publishing Office",
+    "verdict": "Missing context",
+    "why": "The text of S. 3917 does require states to recertify existing commercial driver's licenses within 180 days, revoke ineligible licenses, and administer all CDL knowledge and skills tests exclusively in English or lose federal transportation funding. However, the bill reaches well beyond people in the country illegally: it restricts CDLs strictly to U.S. citizens, lawful permanent residents, and holders of valid E-2, H-2A, or H-2B visas under 8 U.S.C. 1101(a)(15). That would also bar and revoke CDLs held by lawfully present noncitizens with federal work authorization, including asylum seekers, refugees, TPS holders, DACA recipients, and other visa holders.",
+    "what_would_change": "An amended Senate bill text narrowing S. 3917's prohibition and revocation language strictly to individuals unlawfully present in the United States would move the verdict to Matches record.",
+    "outlet": "Fox News, Dec. 17, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls",
+    "script": "Fox News reports that Senate Democrats blocked the Dalilah Law, saying the bill would prohibit states from issuing commercial driver's licenses to people in the country illegally, revoke licenses already issued to them, and require CDL exams in English. We checked the text of Senate Bill thirty-nine seventeen, introduced by Senator Jim Banks. It does require states to recertify all commercial licenses within one hundred eighty days, revoke ineligible licenses, and give all CDL exams in English or forfeit federal transportation funding. What Fox leaves out is that the bill goes far beyond undocumented immigrants: it limits commercial licenses solely to U.S. citizens, green-card holders, and holders of three temporary visas — E-2, H-2A, and H-2B — which would also strip licenses from lawfully present, work-authorized immigrants such as refugees, asylum seekers, and TPS holders.",
+    "read": "S. 3917, The Dalilah Law, Sec. 2(b)–(e): \"To prohibit the issuance of commercial driver's licenses to individuals who are not citizens or lawful permanent residents of the United States or holders of certain work visas ... [limited to] a nonimmigrant described in subparagraph (E)(ii), (H)(ii)(a), or (H)(ii)(b) of section 101(a)(15) of the Immigration and Nationality Act (8 U.S.C. 1101(a)(15)) in possession of a valid, unexpired nonimmigrant visa\" and requires states to revoke licenses within 180 days and administer every covered examination in English.",
+    "sources": [
+      {
+        "title": "Fox News: Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs, Dec. 17, 2026",
+        "url": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls"
+      },
+      {
+        "title": "GovInfo: S. 3917 (119th Congress), The Dalilah Law, introduced Feb. 25, 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3917is/html/BILLS-119s3917is.htm"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "U.S. Census Bureau press release CB26-206: Nation's Net International Migration Hits Historic Low, Dec. 17, 2026",
-   "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261217-midday-fox",
- "slot": "Midday Check",
- "aired_at": "2026-12-17T11:30:00-06:00",
- "headline": "Fox News says the House sent the ROTOR Act aviation safety bill to Trump 413-9, with all nine no votes from Republicans, and that it requires ADS-B In traffic receivers by the end of 2031; the House roll call and the Senate-passed bill text match",
- "video_url": "",
- "claim": "\"The House passed a reconciled aviation safety reform package Wednesday night in a 413-9 vote, sending the measure to President Donald Trump's desk nearly two years after a deadly midair collision near Washington, D.C. ... All nine votes against the aviation safety package came from Republicans.\" \u2014 Fox News (Eric Mack), Dec. 17, 2026",
- "source_url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
- "record_url": "https://clerk.house.gov/Votes/2026367",
- "record_title": "Office of the Clerk, U.S. House of Representatives: Roll Call 367, H.R. 7613, On Motion to Suspend the Rules and Concur in the Senate Amendment, Dec. 16, 2026",
- "verdict": "Matches record",
- "why": "House roll call 367, taken at 10:41 p.m. Eastern on Dec. 16, shows the motion to agree to the Senate amendment to H.R. 7613 passed 413-9, with 205 Republicans, 207 Democrats and one independent voting yes and all nine no votes cast by Republicans: Biggs, Brecheen, Crane, Downing, Harshbarger, Higgins, Obernolte, Perry and Roy, the same nine Fox names. The Senate-passed text, titled the ROTOR Act, requires aircraft that must carry ADS-B Out under FAA rules to be equipped with and operating ADS-B In by Dec. 31, 2031, and sets the same deadline for Defense Department aircraft other than special-mission aircraft. One detail: Congress's record shows the Senate passed it Dec. 10 by voice vote, which Fox describes as unanimous.",
- "what_would_change": "A corrected House tally, a different list of no votes, or an enrolled bill text that drops or moves the Dec. 31, 2031 ADS-B In deadline would move the verdict.",
- "outlet": "Fox News, Dec. 17, 2026",
- "outlet_url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
- "script": "Fox News says the House sent an aviation safety bill, the ROTOR Act, to President Trump on a four hundred thirteen to nine vote Wednesday night, with all nine no votes from Republicans, and that it requires collision-warning ADS-B In receivers by the end of 2031. We checked the House Clerk's roll call. Vote three sixty-seven passed four thirteen to nine, and the nine no votes were all Republicans: Biggs, Brecheen, Crane, Downing, Harshbarger, Higgins, Obernolte, Perry and Roy, the same names Fox lists. We also read the Senate-passed text. It requires aircraft that already must broadcast their position with ADS-B Out to carry and use ADS-B In by December thirty-first, 2031, with a matching deadline for most military aircraft. Our verdict: Matches record.",
- "read": "House Clerk, Roll Call 367 (H.R. 7613, Dec. 16, 2026, 10:41 PM): \"On Motion to Suspend the Rules and Concur in the Senate Amendment ... Passed\"; Republicans 205 yea, 9 nay; Democrats 207 yea, 0 nay; Independent 1 yea. H.R. 7613, Engrossed Amendment Senate, Sec. 101: \"The Administrator of the Federal Aviation Administration shall require all covered aircraft required to operate with ADS-B Out in accordance with section 91.225 of title 14, Code of Federal Regulations, to be equipped with and operating with onboard ADS-B In equipment ... not later than December 31, 2031.\"",
- "sources": [
-  {
-   "title": "Fox News: House overwhelmingly sends aviation safety bill to Trump's desk, with 9 lawmakers voting no, Dec. 17, 2026",
-   "url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no"
+    "id": "20261217-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-17T23:00:00-06:00",
+    "headline": "CNN says the Trump administration extended Obamacare enrollment deadlines in the 29 federal-marketplace states to Dec. 22 for Jan. 1 coverage and Jan. 31 for Feb. 1 coverage; the CMS bulletin and Plan Year 2027 state-exchange list match, though CMS did not cite ID-verification complaints in its notice",
+    "video_url": "",
+    "claim": "\"The new deadlines, which apply in the 29 states served by the federal marketplace, will allow people who enroll in a plan by Dec. 22 to have coverage effective Jan. 1. The previous deadline was Dec. 15. Also, people who enroll by Jan. 31 will have coverage that starts Feb. 1. The previous deadline for February coverage was Jan. 15.\" — CNN (Julie Appleby, KFF Health News), Dec. 17, 2026",
+    "source_url": "https://www.cnn.com/2026/12/17/health/obamacare-aca-deadline-extended",
+    "record_url": "https://content.govdelivery.com/accounts/USCMSHIM/bulletins/4367295",
+    "record_title": "Centers for Medicare & Medicaid Services (CMS), Health Insurance Marketplace Bulletin: ALERT: Extension to Enroll Consumers in 2027 Coverage, Dec. 15, 2026",
+    "verdict": "Matches record",
+    "why": "CMS's Dec. 15 Health Insurance Marketplace bulletin confirms both extensions for HealthCare.gov states: consumers enrolling by Dec. 22 (5:00 a.m. Eastern Dec. 23) get Jan. 1, 2027 coverage instead of the Dec. 15 cutoff, and those enrolling by Jan. 31 (5:00 a.m. Eastern Feb. 1) get Feb. 1 coverage instead of the Jan. 15 cutoff. CMS's Plan Year 2027 State-based Exchanges list also matches the 29-state count, showing 22 state-based exchanges including D.C. (21 states), leaving 29 states on the federal HealthCare.gov platform (27 federally facilitated and 2 state-based on the federal platform). The bulletin itself announces the extra time without stating ID-verification problems as the reason.",
+    "what_would_change": "A CMS notice revoking the Dec. 22 or Jan. 31 deadlines, or an updated Plan Year 2027 exchange roster showing a different number of states using HealthCare.gov, would move the verdict.",
+    "outlet": "CNN, Dec. 17, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/17/health/obamacare-aca-deadline-extended",
+    "script": "CNN, running a KFF Health News report, says the Trump administration extended Affordable Care Act enrollment deadlines in the twenty-nine states served by the federal marketplace, pushing the January first coverage cutoff from December fifteenth to December twenty-second and the February first cutoff from January fifteenth to January thirty-first. We checked the Centers for Medicare and Medicaid Services bulletin sent December fifteenth and the agency's Plan Year twenty twenty-seven exchange roster. Both deadlines match word for word, with online cutoffs at five a.m. Eastern the following morning. CMS's exchange list also confirms twenty-one states plus D.C. run their own exchanges, leaving twenty-nine states on HealthCare.gov, though CMS's notice itself does not name identity-verification complaints as the reason for the extension.",
+    "read": "CMS Health Insurance Marketplace Bulletin, Dec. 15, 2026: \"The Centers for Medicare & Medicaid Services (CMS) is providing additional time in Open Enrollment for all consumers in HealthCare.gov states to enroll in health coverage for 2027. People who select and enroll in a plan on or before December 22, 2026 (5:00 am eastern time on December 23, 2026) will have coverage effective January 1, 2027. People who select and enroll in a plan on or before January 31, 2027 (5:00 am eastern time on February 1, 2027) will have coverage effective February 1, 2027.\"",
+    "sources": [
+      {
+        "title": "CNN / KFF Health News: Trump administration extends Obamacare enrollment after complaints about new ID requirements, Dec. 17, 2026",
+        "url": "https://www.cnn.com/2026/12/17/health/obamacare-aca-deadline-extended"
+      },
+      {
+        "title": "CMS Health Insurance Marketplace Bulletin: Extension to Enroll Consumers in 2027 Coverage, Dec. 15, 2026",
+        "url": "https://content.govdelivery.com/accounts/USCMSHIM/bulletins/4367295"
+      },
+      {
+        "title": "CMS: State-based Exchanges for Plan Year 2027 (updated Nov. 6, 2026)",
+        "url": "https://www.cms.gov/cciio/resources/fact-sheets-and-faqs/state-marketplaces"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613, Dec. 16, 2026",
-   "url": "https://clerk.house.gov/Votes/2026367"
+    "id": "20261217-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-17T11:30:00-06:00",
+    "headline": "The White House's Rapid Response account, quoting The New York Times, says more people left the U.S. than arrived for the first time since the 1930s; the Census Bureau's new estimates do show a net loss of 28,344, but its own history puts the last such year at 1954 when deportations are counted, as this year's figure does",
+    "video_url": "",
+    "claim": "\"The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.\" — White House Rapid Response account (@RapidResponse47), quoting The New York Times, X, Dec. 17, 2026",
+    "source_url": "https://x.com/RapidResponse47/status/2133586924916928892",
+    "record_url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
+    "record_title": "U.S. Census Bureau, America Counts: Latest Population Estimates Show 28,000 More People Emigrated than Immigrated to the United States From 2025 to 2026, Dec. 17, 2026",
+    "verdict": "Missing context",
+    "why": "The Census Bureau's Vintage 2026 estimates, released Dec. 17, show net international migration of minus 28,344 from July 2025 to June 2026 and population growth of only 0.15%, so the core of the post matches. But the bureau's own historical series says the last year more people left than arrived was 1954, 72 years ago, when deportations are counted; the 1930s date (1933) holds only in a series that leaves removals out. The bureau says its 2026 figure does include removals, so the like-for-like comparison is the 1950s, not the 1930s.",
+    "what_would_change": "A Census Bureau revision putting 2026 net international migration back above zero, or a like-for-like historical series that counts removals and shows no negative year after the 1930s, would move the verdict.",
+    "outlet": "X (@RapidResponse47), Dec. 17, 2026",
+    "outlet_url": "https://x.com/RapidResponse47/status/2133586924916928892",
+    "script": "The White House's Rapid Response account, quoting The New York Times, says that for the first time since the nineteen thirties, more people left the United States than arrived. We checked the Census Bureau's new population estimates, released Thursday. They do show net international migration turned negative, a net loss of twenty-eight thousand three hundred forty-four people between mid-2025 and mid-2026, and the population grew just fifteen hundredths of a percent. But the bureau's own historical study says the last time this happened was 1954, seventy-two years ago, when deportations are counted. The nineteen thirties date holds only if you leave deportations out, and this year's figure counts them. Our verdict: Missing context.",
+    "read": "U.S. Census Bureau, Dec. 17, 2026: \"The results revealed it's been 72 years since the nation lost more people through NIM than it gained. The last time was in 1954 amid a federal deportation campaign in several Southwestern states.\" Same story: \"This means that if we don't account for removals, the last time NIM was negative was in 1933, or 93 years ago. The U.S. Census Bureau's NIM methodology has not always included deportations and removals, but we did include this component for the July 1, 2025, to June 30, 2026, period of the Vintage 2026 estimates.\" Census press release CB26-206: \"For the first time in decades, the nation's net international migration turned negative, dropping to a net loss of 28,344 migrants as more people left the country than moved into it.\"",
+    "sources": [
+      {
+        "title": "X: @RapidResponse47 post quoting The New York Times on U.S. population growth, Dec. 17, 2026",
+        "url": "https://x.com/RapidResponse47/status/2133586924916928892"
+      },
+      {
+        "title": "U.S. Census Bureau, America Counts: Latest Population Estimates Show 28,000 More People Emigrated than Immigrated to the United States From 2025 to 2026, Dec. 17, 2026",
+        "url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+      },
+      {
+        "title": "U.S. Census Bureau press release CB26-206: Nation's Net International Migration Hits Historic Low, Dec. 17, 2026",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "Office of the Clerk, U.S. House: Roll Call 367 member-by-member XML, Dec. 16, 2026",
-   "url": "https://clerk.house.gov/evs/2026/roll367.xml"
+    "id": "20261217-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-17T11:30:00-06:00",
+    "headline": "Fox News says the House sent the ROTOR Act aviation safety bill to Trump 413-9, with all nine no votes from Republicans, and that it requires ADS-B In traffic receivers by the end of 2031; the House roll call and the Senate-passed bill text match",
+    "video_url": "",
+    "claim": "\"The House passed a reconciled aviation safety reform package Wednesday night in a 413-9 vote, sending the measure to President Donald Trump's desk nearly two years after a deadly midair collision near Washington, D.C. ... All nine votes against the aviation safety package came from Republicans.\" — Fox News (Eric Mack), Dec. 17, 2026",
+    "source_url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
+    "record_url": "https://clerk.house.gov/Votes/2026367",
+    "record_title": "Office of the Clerk, U.S. House of Representatives: Roll Call 367, H.R. 7613, On Motion to Suspend the Rules and Concur in the Senate Amendment, Dec. 16, 2026",
+    "verdict": "Matches record",
+    "why": "House roll call 367, taken at 10:41 p.m. Eastern on Dec. 16, shows the motion to agree to the Senate amendment to H.R. 7613 passed 413-9, with 205 Republicans, 207 Democrats and one independent voting yes and all nine no votes cast by Republicans: Biggs, Brecheen, Crane, Downing, Harshbarger, Higgins, Obernolte, Perry and Roy, the same nine Fox names. The Senate-passed text, titled the ROTOR Act, requires aircraft that must carry ADS-B Out under FAA rules to be equipped with and operating ADS-B In by Dec. 31, 2031, and sets the same deadline for Defense Department aircraft other than special-mission aircraft. One detail: Congress's record shows the Senate passed it Dec. 10 by voice vote, which Fox describes as unanimous.",
+    "what_would_change": "A corrected House tally, a different list of no votes, or an enrolled bill text that drops or moves the Dec. 31, 2031 ADS-B In deadline would move the verdict.",
+    "outlet": "Fox News, Dec. 17, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no",
+    "script": "Fox News says the House sent an aviation safety bill, the ROTOR Act, to President Trump on a four hundred thirteen to nine vote Wednesday night, with all nine no votes from Republicans, and that it requires collision-warning ADS-B In receivers by the end of 2031. We checked the House Clerk's roll call. Vote three sixty-seven passed four thirteen to nine, and the nine no votes were all Republicans: Biggs, Brecheen, Crane, Downing, Harshbarger, Higgins, Obernolte, Perry and Roy, the same names Fox lists. We also read the Senate-passed text. It requires aircraft that already must broadcast their position with ADS-B Out to carry and use ADS-B In by December thirty-first, 2031, with a matching deadline for most military aircraft. Our verdict: Matches record.",
+    "read": "House Clerk, Roll Call 367 (H.R. 7613, Dec. 16, 2026, 10:41 PM): \"On Motion to Suspend the Rules and Concur in the Senate Amendment ... Passed\"; Republicans 205 yea, 9 nay; Democrats 207 yea, 0 nay; Independent 1 yea. H.R. 7613, Engrossed Amendment Senate, Sec. 101: \"The Administrator of the Federal Aviation Administration shall require all covered aircraft required to operate with ADS-B Out in accordance with section 91.225 of title 14, Code of Federal Regulations, to be equipped with and operating with onboard ADS-B In equipment ... not later than December 31, 2031.\"",
+    "sources": [
+      {
+        "title": "Fox News: House overwhelmingly sends aviation safety bill to Trump's desk, with 9 lawmakers voting no, Dec. 17, 2026",
+        "url": "https://www.foxnews.com/politics/house-overwhelmingly-sends-aviation-safety-bill-trumps-desk-9-lawmakers-voting-no"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613, Dec. 16, 2026",
+        "url": "https://clerk.house.gov/Votes/2026367"
+      },
+      {
+        "title": "Office of the Clerk, U.S. House: Roll Call 367 member-by-member XML, Dec. 16, 2026",
+        "url": "https://clerk.house.gov/evs/2026/roll367.xml"
+      },
+      {
+        "title": "GovInfo: H.R. 7613, Engrossed Amendment Senate (ROTOR Act), Dec. 10, 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7613eas/html/BILLS-119hr7613eas.htm"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "GovInfo: H.R. 7613, Engrossed Amendment Senate (ROTOR Act), Dec. 10, 2026",
-   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7613eas/html/BILLS-119hr7613eas.htm"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261217-midday-cnn",
- "slot": "Midday Check",
- "aired_at": "2026-12-17T11:30:00-06:00",
- "headline": "CNN says the European Commission fined TikTok \u20ac1.91 billion under the Digital Services Act over addictive design such as infinite scroll and autoplay; the Commission's release matches the fine, the findings and the usage figures CNN cites, though TikTok says it will appeal",
- "video_url": "",
- "claim": "\"The social-media company TikTok has been fined \u20ac1.91 billion, or roughly $2 billion, by the European Union for failing to adequately protect users from its addictive design.\" \u2014 CNN (Hanna Ziady), Dec. 17, 2026",
- "source_url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
- "record_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
- "record_title": "European Commission press release IP/26/2854: Commission fines TikTok \u20ac1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
- "verdict": "Matches record",
- "why": "The Commission's Dec. 17 release says it fined TikTok \u20ac1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design, uses the same 'infinite scroll, autoplay, short videos and highly personalised feeds' language CNN quotes, and gives the same figures: more than 500 videos a day, 15% of minors on the app more than four hours a day, and 189 million EU users. It also confirms the proceedings opened in February 2024 and that TikTok must change its design, including disabling infinite scroll. The release itself does not call the fine a record, and TikTok says it will appeal, so the decision can still be challenged in EU courts.",
- "what_would_change": "A Commission correction to the amount or findings, an EU court annulling or cutting the fine, or evidence of a larger past fine under the DSA or DMA would move the verdict.",
- "outlet": "CNN, Dec. 17, 2026",
- "outlet_url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
- "script": "CNN says the European Union fined TikTok one point nine one billion euros, about two billion dollars, for failing to protect users from its addictive design. We checked the European Commission's announcement. It says exactly that: TikTok broke the Digital Services Act by neglecting the harm of features like infinite scroll, autoplay and highly personalized feeds. The figures CNN cites are in the release too: users watching more than five hundred videos a day, fifteen percent of minors on the app more than four hours a day, and one hundred eighty-nine million users in the E U. TikTok must redesign the app, and it says it will appeal in court. Our verdict: Matches record.",
- "read": "European Commission, IP/26/2854, Dec. 17, 2026: \"Today, the Commission fined TikTok \u20ac1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults.\" Same release: \"Publicly available data suggests that users can easily watch more than 500 videos per day, while 15% of minors spend more than four hours a day on the platform.\" And: \"TikTok has 189 million users in the EU, a significant share of whom are minors.\"",
- "sources": [
-  {
-   "title": "CNN: TikTok fined \u20ac1.91 billion by EU over addictive design, Dec. 17, 2026",
-   "url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl"
+    "id": "20261217-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-17T11:30:00-06:00",
+    "headline": "CNN says the European Commission fined TikTok €1.91 billion under the Digital Services Act over addictive design such as infinite scroll and autoplay; the Commission's release matches the fine, the findings and the usage figures CNN cites, though TikTok says it will appeal",
+    "video_url": "",
+    "claim": "\"The social-media company TikTok has been fined €1.91 billion, or roughly $2 billion, by the European Union for failing to adequately protect users from its addictive design.\" — CNN (Hanna Ziady), Dec. 17, 2026",
+    "source_url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
+    "record_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "record_title": "European Commission press release IP/26/2854: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
+    "verdict": "Matches record",
+    "why": "The Commission's Dec. 17 release says it fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design, uses the same 'infinite scroll, autoplay, short videos and highly personalised feeds' language CNN quotes, and gives the same figures: more than 500 videos a day, 15% of minors on the app more than four hours a day, and 189 million EU users. It also confirms the proceedings opened in February 2024 and that TikTok must change its design, including disabling infinite scroll. The release itself does not call the fine a record, and TikTok says it will appeal, so the decision can still be challenged in EU courts.",
+    "what_would_change": "A Commission correction to the amount or findings, an EU court annulling or cutting the fine, or evidence of a larger past fine under the DSA or DMA would move the verdict.",
+    "outlet": "CNN, Dec. 17, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
+    "script": "CNN says the European Union fined TikTok one point nine one billion euros, about two billion dollars, for failing to protect users from its addictive design. We checked the European Commission's announcement. It says exactly that: TikTok broke the Digital Services Act by neglecting the harm of features like infinite scroll, autoplay and highly personalized feeds. The figures CNN cites are in the release too: users watching more than five hundred videos a day, fifteen percent of minors on the app more than four hours a day, and one hundred eighty-nine million users in the E U. TikTok must redesign the app, and it says it will appeal in court. Our verdict: Matches record.",
+    "read": "European Commission, IP/26/2854, Dec. 17, 2026: \"Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services Act by neglecting the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults.\" Same release: \"Publicly available data suggests that users can easily watch more than 500 videos per day, while 15% of minors spend more than four hours a day on the platform.\" And: \"TikTok has 189 million users in the EU, a significant share of whom are minors.\"",
+    "sources": [
+      {
+        "title": "CNN: TikTok fined €1.91 billion by EU over addictive design, Dec. 17, 2026",
+        "url": "https://www.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl"
+      },
+      {
+        "title": "European Commission press release IP/26/2854: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      },
+      {
+        "title": "European Commission, Shaping Europe's digital future: Commission fines TikTok €1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "European Commission press release IP/26/2854: Commission fines TikTok \u20ac1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    "id": "20261217-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-17T06:30:00-06:00",
+    "headline": "The National Park Service says letting visitors carry guns into visitor-center lobbies and exhibit halls brings its policy in line with a Justice Department legal opinion from earlier this year; the Aug. 12 opinion reads the federal-buildings gun law to allow self-defense carry and singles out the park service's old, narrower reading",
+    "video_url": "",
+    "claim": "\"The National Park Service today announced it will allow visitors to carry firearms in public areas of visitor centers and other park facilities. This change will bring NPS' policies in alignment with the opinion issued by the U.S. Department of Justice's Office of Legal Counsel earlier this year.\" — National Park Service news release, Dec. 16, 2026",
+    "source_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
+    "record_url": "https://www.justice.gov/olc/media/1457751/dl",
+    "record_title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. § 930(a) to Post Offices (slip opinion), Aug. 12, 2026",
+    "verdict": "Matches record",
+    "why": "The Office of Legal Counsel's Aug. 12, 2026 opinion concludes that the federal-facilities gun law's exception for carrying firearms for \"other lawful purposes\" (18 U.S.C. § 930(d)(3)) covers self-defense in buildings generally open to the public, and it specifically notes that the park service had used a narrow reading of that exception to keep guns out of park buildings while allowing them on parklands. The opinion's formal question was about post offices, but its reading applies to the same statute that governs park buildings, so the new policy tracks it. The release's limits also match: public areas only, with employee offices and restricted areas still off limits.",
+    "what_would_change": "A court ruling that § 930(d)(3) does not cover self-defense carry, a withdrawn or revised OLC opinion, or an Interior or Justice Department document saying the opinion was not meant to reach park facilities would move the verdict.",
+    "outlet": "National Park Service, Dec. 16, 2026",
+    "outlet_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
+    "script": "The National Park Service says visitors can now carry guns into the public areas of visitor centers and other park buildings, and that the change brings its policy in line with a Justice Department legal opinion from earlier this year. We checked that opinion. Dated August twelfth, it says the federal law banning guns in federal buildings has an exception for other lawful purposes, and that self-defense counts. The question it answered was about post offices, but it names the park service's old, narrower reading of the same law. Offices and restricted areas stay off limits. Our verdict: Matches record.",
+    "read": "OLC opinion, Aug. 12, 2026: \"Section 930(d)(3) of title 18, U.S. Code, permits the lawful carrying of constitutionally protected firearms in post offices that are generally open to the public.\" Same opinion: \"The National Park Service has interpreted the resulting statutory structure as entitling law-abiding citizens to carry firearms onto parklands (under section 104906) but not into park buildings (under a narrow view of section 930(d)(3)).\"",
+    "sources": [
+      {
+        "title": "National Park Service: National Park Service to Allow Firearms in Public Areas of Park Buildings, Dec. 16, 2026",
+        "url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm"
+      },
+      {
+        "title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. § 930(a) to Post Offices, Aug. 12, 2026",
+        "url": "https://www.justice.gov/olc/media/1457751/dl"
+      },
+      {
+        "title": "18 U.S.C. § 930, Possession of firearms and dangerous weapons in Federal facilities (Cornell LII)",
+        "url": "https://www.law.cornell.edu/uscode/text/18/930"
+      },
+      {
+        "title": "CNN (AP): National Park Service will now allow guns in visitor centers, other public building areas, Dec. 16, 2026",
+        "url": "https://www.cnn.com/2026/12/16/politics/national-park-service-allow-guns-visitor-centers"
+      },
+      {
+        "title": "CBS News: National Park Service will allow visitors to carry guns into public facilities, Dec. 16, 2026",
+        "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "European Commission, Shaping Europe's digital future: Commission fines TikTok \u20ac1.91 billion for breaching the Digital Services Act, Dec. 17, 2026",
-   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261217-morning",
- "slot": "Morning Check",
- "aired_at": "2026-12-17T06:30:00-06:00",
- "headline": "The National Park Service says letting visitors carry guns into visitor-center lobbies and exhibit halls brings its policy in line with a Justice Department legal opinion from earlier this year; the Aug. 12 opinion reads the federal-buildings gun law to allow self-defense carry and singles out the park service's old, narrower reading",
- "video_url": "",
- "claim": "\"The National Park Service today announced it will allow visitors to carry firearms in public areas of visitor centers and other park facilities. This change will bring NPS' policies in alignment with the opinion issued by the U.S. Department of Justice's Office of Legal Counsel earlier this year.\" \u2014 National Park Service news release, Dec. 16, 2026",
- "source_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
- "record_url": "https://www.justice.gov/olc/media/1457751/dl",
- "record_title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. \u00a7 930(a) to Post Offices (slip opinion), Aug. 12, 2026",
- "verdict": "Matches record",
- "why": "The Office of Legal Counsel's Aug. 12, 2026 opinion concludes that the federal-facilities gun law's exception for carrying firearms for \"other lawful purposes\" (18 U.S.C. \u00a7 930(d)(3)) covers self-defense in buildings generally open to the public, and it specifically notes that the park service had used a narrow reading of that exception to keep guns out of park buildings while allowing them on parklands. The opinion's formal question was about post offices, but its reading applies to the same statute that governs park buildings, so the new policy tracks it. The release's limits also match: public areas only, with employee offices and restricted areas still off limits.",
- "what_would_change": "A court ruling that \u00a7 930(d)(3) does not cover self-defense carry, a withdrawn or revised OLC opinion, or an Interior or Justice Department document saying the opinion was not meant to reach park facilities would move the verdict.",
- "outlet": "National Park Service, Dec. 16, 2026",
- "outlet_url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm",
- "script": "The National Park Service says visitors can now carry guns into the public areas of visitor centers and other park buildings, and that the change brings its policy in line with a Justice Department legal opinion from earlier this year. We checked that opinion. Dated August twelfth, it says the federal law banning guns in federal buildings has an exception for other lawful purposes, and that self-defense counts. The question it answered was about post offices, but it names the park service's old, narrower reading of the same law. Offices and restricted areas stay off limits. Our verdict: Matches record.",
- "read": "OLC opinion, Aug. 12, 2026: \"Section 930(d)(3) of title 18, U.S. Code, permits the lawful carrying of constitutionally protected firearms in post offices that are generally open to the public.\" Same opinion: \"The National Park Service has interpreted the resulting statutory structure as entitling law-abiding citizens to carry firearms onto parklands (under section 104906) but not into park buildings (under a narrow view of section 930(d)(3)).\"",
- "sources": [
-  {
-   "title": "National Park Service: National Park Service to Allow Firearms in Public Areas of Park Buildings, Dec. 16, 2026",
-   "url": "https://www.nps.gov/orgs/1207/npsfirearmspublicarea.htm"
+    "id": "20261217-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-17T06:30:00-06:00",
+    "headline": "Fox News says a House report found the Biden EPA weighted 'DEI and social justice metrics more heavily than financial stability' in its $20 billion climate grants; the committee's own tally backs that for the $6 billion CCIA program, but for the $14 billion NCIF fund it scores financial management higher",
+    "video_url": "",
+    "claim": "\"A 74-page House Energy and Commerce Committee investigation reveals Biden-era EPA officials weighted DEI and social justice metrics more heavily than financial stability and operational experience before rushing roughly $20 billion in climate grants into private Citibank accounts ahead of President Donald Trump's return to office.\" — Fox News, Charles Creitz, Dec. 16, 2026",
+    "source_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+    "record_url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf",
+    "record_title": "House Energy and Commerce Committee staff report on the EPA's Greenhouse Gas Reduction Fund (74 pages), Dec. 16, 2026",
+    "verdict": "Missing context",
+    "why": "The committee report's Table 3 credits criteria tied to equity, environmental justice and diversity with 218 of 1,000 points (21.8%) for the $6 billion CCIA program, more than financial management (17%) or operational experience (14.5%), as Fox reports. But for the larger $14 billion NCIF program the same table gives those criteria 165 points (16.5%) against 200 points (20%) for financial management, so 'more heavily than financial stability' holds for only one of the two programs. The percentages are also the committee's own count of criteria it judged \"wholly or partially\" tied to those themes, not a category in EPA's scoring rules.",
+    "what_would_change": "EPA scoring records showing the NCIF criteria gave equity, justice and diversity more weight than financial management, or actual applicant scores showing those criteria decided the awards, would move this toward Matches record; evidence the committee's tally overcounted partly related criteria would strengthen the missing-context finding.",
+    "outlet": "Fox News, Dec. 16, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+    "script": "Fox News says a House report found the Biden E P A weighted diversity and social justice measures more heavily than financial stability when it handed out twenty billion dollars in climate grants. We checked the House Energy and Commerce Committee's seventy-four-page report. For the six billion dollar CCIA program, the committee counts about twenty-two percent of the points for equity, environmental justice and diversity, more than financial management at seventeen. But for the larger fourteen billion dollar NCIF fund, it counts sixteen and a half percent for those themes and twenty for financial management. And those totals are the committee's own count. Our verdict: Missing context.",
+    "read": "House Energy and Commerce staff report, Dec. 16, 2026: \"EPA evaluation criteria that were either wholly or partially tied to equity, environmental justice, and diversity made up roughly 17 percent (165 out of 1,000 points) of an NCIF applicant's total possible score and 22 percent (218 out of 1,000 points) of a CCIA applicant's total possible score. By comparison, criteria tied to financial management capabilities made up to 20 percent of an applicant's total possible score for NCIF and up to 17 percent for CCIA.\"",
+    "sources": [
+      {
+        "title": "Fox News: Biden EPA weighted DEI scores over financial warnings in $20B green-grant 'Titanic' rush, major report finds, Dec. 16, 2026",
+        "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds"
+      },
+      {
+        "title": "House Energy and Commerce Committee: GGRF staff report (PDF), Dec. 16, 2026",
+        "url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf"
+      },
+      {
+        "title": "House Energy and Commerce Committee: Chairmen Guthrie and Joyce Release Report on the $20 Billion Greenhouse Gas Reduction Fund, Dec. 16, 2026",
+        "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21323"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "U.S. Department of Justice, Office of Legal Counsel: Application of 18 U.S.C. \u00a7 930(a) to Post Offices, Aug. 12, 2026",
-   "url": "https://www.justice.gov/olc/media/1457751/dl"
+    "id": "20261217-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-17T06:30:00-06:00",
+    "headline": "CNN, running AP's report, says a House ethics panel recommends censure and a fine of more than $600,000 for Rep. Henry Cuellar over payments to his wife from foreign entities; the Ethics Committee's statement matches, though it says any sanction now waits for the next Congress",
+    "video_url": "",
+    "claim": "\"A House subcommittee has found substantial reason to believe Democratic Rep. Henry Cuellar of Texas violated House rules and other standards of conduct by accepting more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities. The subcommittee unveiled its findings Wednesday and is recommending to the full House Ethics Committee that Cuellar be censured and fined more than $600,000.\" — CNN (Associated Press), Dec. 16, 2026",
+    "source_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
+    "record_url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+    "record_title": "House Committee on Ethics: Statement of the Chairman and Ranking Member Regarding Representative Henry Cuellar, Dec. 16, 2026",
+    "verdict": "Matches record",
+    "why": "The Ethics Committee's Dec. 16 statement says the investigative subcommittee found substantial reason to believe Cuellar accepted more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities, and that it recommended he be censured and fined more than $600,000, as CNN reports. The statement adds that the full committee must first hold an adjudicatory process it has no time to finish in the 119th Congress, so any sanction is left to the 120th Congress. These are alleged violations, which Cuellar disputes in his published response.",
+    "what_would_change": "A committee document putting the recommended fine or the gift total below $600,000, or the full committee or the House rejecting the subcommittee's findings, would move the verdict.",
+    "outlet": "CNN, Dec. 16, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
+    "script": "CNN, running an Associated Press report, says a House ethics panel found substantial reason to believe Democratic Congressman Henry Cuellar of Texas took more than six hundred thousand dollars in improper gifts, paid to his wife by foreign entities, and recommends censure and a fine of more than six hundred thousand dollars. We checked the House Ethics Committee's statement. It says exactly that. It also says the full committee can't finish the required process this Congress, so any punishment is up to the next one. Cuellar disputes the findings. Our verdict: Matches record.",
+    "read": "House Ethics Committee, Dec. 16, 2026: \"When transmitting the SAV to the Committee, the investigative subcommittee recommended that Representative Cuellar be censured by the House and fined more than $600,000. The adjudicatory process is necessary before the Committee can recommend such sanctions to the House. As such, there is insufficient time to complete this process in the 119th Congress. Therefore, further action regarding sanctions will be determined by the 120th Congress.\"",
+    "sources": [
+      {
+        "title": "CNN (AP): Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar, Dec. 16, 2026",
+        "url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel"
+      },
+      {
+        "title": "House Committee on Ethics: Statement Regarding Representative Henry Cuellar, Dec. 16, 2026",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/"
+      },
+      {
+        "title": "CBS News: Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in 'impermissible gifts', Dec. 16, 2026",
+        "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "18 U.S.C. \u00a7 930, Possession of firearms and dangerous weapons in Federal facilities (Cornell LII)",
-   "url": "https://www.law.cornell.edu/uscode/text/18/930"
+    "id": "20261216-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-16T23:00:00-06:00",
+    "headline": "Trump says 2,004 prisoners of war came home in the war's largest swap, with 1,400 more by year's end; Ukraine's Defense Ministry and Russia's count of 1,002 a side match, and the 1,400 matches the 700-for-700 stage Moscow's envoy announced",
+    "video_url": "",
+    "claim": "\"Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year.\" — President Donald Trump, Truth Social, Dec. 16, 2026",
+    "source_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310",
+    "record_url": "https://mod.gov.ua/en/news/pow-exchange-502-ukrainian-service-members-azovstal",
+    "record_title": "Ministry of Defence of Ukraine: Major POW exchange: 502 Ukrainian service members freed, including Azovstal defenders, Dec. 16, 2026",
+    "verdict": "Matches record",
+    "why": "Ukraine's Defense Ministry says 500 Ukrainian service members came home in the first stage on Dec. 15 and 502 in the second stage on Dec. 16, and Russia's Defense Ministry and envoy Boris Gryzlov say Russia got the same number back: 1,002 a side, 2,004 in all. That is just above the 1,000-for-1,000 swap of May 2025, so AP and others also call it the largest of the war. The 1,400 still to come matches the 700-for-700 stage Gryzlov announced and the 3,404 total Trump announced on Dec. 11.",
+    "what_would_change": "An official count from Kyiv or Moscow below 1,002 a side, an earlier swap with more than 2,004 people, or the 700-for-700 stage being cut or pushed past Dec. 31 would change the verdict.",
+    "outlet": "Truth Social, Dec. 16, 2026",
+    "outlet_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310",
+    "script": "President Trump says two thousand and four prisoners of war have come home in two days, in the largest exchange of the war, with fourteen hundred more coming before the end of the year. We checked the official counts. Ukraine's Defense Ministry says five hundred Ukrainian soldiers came home Tuesday and five hundred two on Wednesday. Russia's Defense Ministry says it got the same number back. That is one thousand two a side, two thousand four in all, a little more than the thousand-for-thousand swap of May 2025. Russia's envoy to Belarus says seven hundred more a side will be swapped by year's end. That is the fourteen hundred. Our verdict: Matches record.",
+    "read": "Ministry of Defence of Ukraine, Dec. 16, 2026: \"Today, December 16, 502 Ukrainian service members returned home as part of the second stage of the major POW exchange. ... the first stage of the 78th combined prisoner-of-war exchange took place the day before, with 500 defenders returning to Ukraine.\" AP, Dec. 16, 2026: \"Moscow and Kyiv plan to exchange another 700 soldiers before the end of the year, said Boris Gryzlov, Russia's ambassador to Belarus.\"",
+    "sources": [
+      {
+        "title": "Truth Social: President Donald J. Trump post on the prisoner exchange, Dec. 16, 2026",
+        "url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310"
+      },
+      {
+        "title": "Ministry of Defence of Ukraine: Major POW exchange: 502 Ukrainian service members freed, Dec. 16, 2026",
+        "url": "https://mod.gov.ua/en/news/pow-exchange-502-ukrainian-service-members-azovstal"
+      },
+      {
+        "title": "AP via PBS News: Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch, Dec. 16, 2026",
+        "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+      },
+      {
+        "title": "SOFX: Russia, Ukraine exchange 2,004 captives at Belarus border in largest prisoner swap (citing Russia's Defense Ministry), Dec. 16, 2026",
+        "url": "https://www.sofx.com/russia-ukraine-exchange-2004-captives-at-belarus-border-in-largest-prisoner-swap/"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "CNN (AP): National Park Service will now allow guns in visitor centers, other public building areas, Dec. 16, 2026",
-   "url": "https://www.cnn.com/2026/12/16/politics/national-park-service-allow-guns-visitor-centers"
+    "id": "20261216-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-16T23:00:00-06:00",
+    "headline": "Fox News says a watchdog found the Biden White House let millions of visas go out 'with little vetting'; the DHS inspector general's report counts 12 million no-interview visas from March 2020, under Trump, to March 2024, and records State's position that background checks still applied",
+    "video_url": "",
+    "claim": "\"A newly unveiled watchdog report found that the Biden White House, despite warnings from within the administration, relaxed a pandemic-era policy, allowing millions of nonimmigrant visas to be doled out with little vetting.\" — Fox News, Alex Miller, Dec. 16, 2026",
+    "source_url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds",
+    "record_url": "https://freebeacon.com/wp-content/uploads/2026/12/2026-11-03-Grassley-to-DHS-CBP-Nonimmigrant-Visa-Waivers.pdf",
+    "record_title": "Sen. Chuck Grassley letter to DHS Secretary Markwayne Mullin and CBP Commissioner Rodney Scott, Nov. 3, 2026, with attached DHS OIG report OIG-25-50, \"CBP Has Not Evaluated the Security Risks of Interview-Waived Nonimmigrant U.S. Visa Holders\" (Sept. 30, 2025)",
+    "verdict": "Missing context",
+    "why": "The inspector general's report does say State issued more than 12 million nonimmigrant visas without in-person interviews or fingerprints from March 2020 to March 2024, and that DHS warned in late 2023 that continuing to expand the waivers created unacceptable risks. But that window opens under Trump's first term, when the waivers began, and Fox's page title, '12 million visas issued with little vetting under Biden,' leaves that out. The report also records State's position that waived applicants still got the same background checks, including name checks and photo-based screening; its finding is that CBP never assessed the risk, not that no vetting happened.",
+    "what_would_change": "A breakdown in the report or from State showing nearly all of the 12 million were issued after January 2021, or a finding that waived applicants skipped name checks and other background screening, would move this toward Matches record.",
+    "outlet": "Fox News, Dec. 16, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds",
+    "script": "Fox News reports a watchdog found the Biden White House let millions of visas go out with little vetting. We read the inspector general's report, which Senator Chuck Grassley released. It does say more than twelve million visas were issued without in-person interviews or fingerprints, and that Biden's own Homeland Security Department warned that expanding the waivers was too risky. But the count runs from March 2020, under President Trump's first term, when the waivers began, to March 2024. The report also notes the State Department's position that these applicants still went through the same background and name checks. Its finding is that Customs and Border Protection never assessed the risk. Our verdict: Missing context.",
+    "read": "DHS OIG report OIG-25-50, Sept. 30, 2025: \"Between March 2020 and March 2024, the Department of State (DoS) issued more than 12 million nonimmigrant U.S. visas without conducting in-person interviews or collecting fingerprints.\" Same report: \"DoS officials noted that applicants eligible for interview waivers remain subject to the same background checks and all screening and vetting required for all nonimmigrants, including name checks and biometric screening, such as photographs for facial recognition.\"",
+    "sources": [
+      {
+        "title": "Fox News: More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds, Dec. 16, 2026",
+        "url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds"
+      },
+      {
+        "title": "Sen. Chuck Grassley letter to DHS and CBP with attached DHS OIG report OIG-25-50, Nov. 3, 2026",
+        "url": "https://freebeacon.com/wp-content/uploads/2026/12/2026-11-03-Grassley-to-DHS-CBP-Nonimmigrant-Visa-Waivers.pdf"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "CBS News: National Park Service will allow visitors to carry guns into public facilities, Dec. 16, 2026",
-   "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261217-morning-fox",
- "slot": "Morning Check",
- "aired_at": "2026-12-17T06:30:00-06:00",
- "headline": "Fox News says a House report found the Biden EPA weighted 'DEI and social justice metrics more heavily than financial stability' in its $20 billion climate grants; the committee's own tally backs that for the $6 billion CCIA program, but for the $14 billion NCIF fund it scores financial management higher",
- "video_url": "",
- "claim": "\"A 74-page House Energy and Commerce Committee investigation reveals Biden-era EPA officials weighted DEI and social justice metrics more heavily than financial stability and operational experience before rushing roughly $20 billion in climate grants into private Citibank accounts ahead of President Donald Trump's return to office.\" \u2014 Fox News, Charles Creitz, Dec. 16, 2026",
- "source_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
- "record_url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf",
- "record_title": "House Energy and Commerce Committee staff report on the EPA's Greenhouse Gas Reduction Fund (74 pages), Dec. 16, 2026",
- "verdict": "Missing context",
- "why": "The committee report's Table 3 credits criteria tied to equity, environmental justice and diversity with 218 of 1,000 points (21.8%) for the $6 billion CCIA program, more than financial management (17%) or operational experience (14.5%), as Fox reports. But for the larger $14 billion NCIF program the same table gives those criteria 165 points (16.5%) against 200 points (20%) for financial management, so 'more heavily than financial stability' holds for only one of the two programs. The percentages are also the committee's own count of criteria it judged \"wholly or partially\" tied to those themes, not a category in EPA's scoring rules.",
- "what_would_change": "EPA scoring records showing the NCIF criteria gave equity, justice and diversity more weight than financial management, or actual applicant scores showing those criteria decided the awards, would move this toward Matches record; evidence the committee's tally overcounted partly related criteria would strengthen the missing-context finding.",
- "outlet": "Fox News, Dec. 16, 2026",
- "outlet_url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
- "script": "Fox News says a House report found the Biden E P A weighted diversity and social justice measures more heavily than financial stability when it handed out twenty billion dollars in climate grants. We checked the House Energy and Commerce Committee's seventy-four-page report. For the six billion dollar CCIA program, the committee counts about twenty-two percent of the points for equity, environmental justice and diversity, more than financial management at seventeen. But for the larger fourteen billion dollar NCIF fund, it counts sixteen and a half percent for those themes and twenty for financial management. And those totals are the committee's own count. Our verdict: Missing context.",
- "read": "House Energy and Commerce staff report, Dec. 16, 2026: \"EPA evaluation criteria that were either wholly or partially tied to equity, environmental justice, and diversity made up roughly 17 percent (165 out of 1,000 points) of an NCIF applicant's total possible score and 22 percent (218 out of 1,000 points) of a CCIA applicant's total possible score. By comparison, criteria tied to financial management capabilities made up to 20 percent of an applicant's total possible score for NCIF and up to 17 percent for CCIA.\"",
- "sources": [
-  {
-   "title": "Fox News: Biden EPA weighted DEI scores over financial warnings in $20B green-grant 'Titanic' rush, major report finds, Dec. 16, 2026",
-   "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds"
+    "id": "20261216-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-16T23:00:00-06:00",
+    "headline": "CNN says the Sentinel ICBM's price tag 'has more than doubled' to $155 billion-$185 billion; the Air Force's new baseline confirms the range and the $281 million unit cost, though the $155 billion low end is just under double the 2020 estimate of $77.7 billion",
+    "video_url": "",
+    "claim": "\"The Air Force announced Wednesday that it will move forward with its Sentinel intercontinental ballistic missile program meant to modernize the US nuclear arsenal, but the system's price tag has more than doubled compared to original estimates. The Sentinel ICBM is now expected to cost between $155 billion and $185 billion.\" — CNN, Davis Winkie, Dec. 16, 2026",
+    "source_url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase",
+    "record_url": "https://www.af.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=850&Article=4679719",
+    "record_title": "Secretary of the Air Force Public Affairs: Sentinel restructure complete, program enters next phase of development, Dec. 16, 2026",
+    "verdict": "Matches record",
+    "why": "The Air Force's Dec. 16 release sets Sentinel's new baseline at a total acquisition cost of $155 billion to $185 billion, with a program acquisition unit cost of $281 million, just as CNN reports. Against the roughly $77.7 billion estimate from 2020 that CNN cites, the $185 billion figure the program will be funded against is about 2.4 times as much. The $155 billion low end, which the Air Force calls a target it will try to manage down to, is just under double (about 1.99 times).",
+    "what_would_change": "Evidence that the $77.7 billion and the new range use different dollar years, so the real increase is smaller, or a later Air Force or GAO estimate below about $155 billion, would move this to Missing context.",
+    "outlet": "CNN, Dec. 16, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase",
+    "script": "CNN reports the Air Force's new Sentinel nuclear missile will cost between one hundred fifty-five and one hundred eighty-five billion dollars, more than double original estimates. We checked the Air Force's own announcement. It sets the new baseline at one hundred fifty-five to one hundred eighty-five billion dollars, about two hundred eighty-one million dollars per missile. CNN compares that with about seventy-seven point seven billion dollars in 2020. The one hundred eighty-five billion the program will be funded at is about two point four times that. The one hundred fifty-five billion target is just under double. Our verdict: Matches record.",
+    "read": "Air Force release, Dec. 16, 2026: \"The decision also establishes the program's new Acquisition Program Baseline, with the total acquisition cost ranging from $155 billion to $185 billion, a program acquisition unit cost at $281 million and the average procurement unit cost at $150 million.\" Same release: \"The target achievable cost, $155 billion, is the feasible cost outcome the program will manage toward ... The baseline resourcing estimate, $185 billion, is the amount against which the program will be resourced.\"",
+    "sources": [
+      {
+        "title": "CNN: Air Force's new nuclear missile program coming at higher cost, later than planned, Dec. 16, 2026",
+        "url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase"
+      },
+      {
+        "title": "U.S. Air Force: Sentinel restructure complete, program enters next phase of development, Dec. 16, 2026",
+        "url": "https://www.af.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=850&Article=4679719"
+      },
+      {
+        "title": "Reuters: US Air Force puts Sentinel nuclear missile cost at up to $185 billion, Dec. 16, 2026",
+        "url": "https://www.reuters.com/business/aerospace-defense/us-air-force-puts-sentinel-nuclear-missile-cost-up-185-billion-2026-12-16/"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "House Energy and Commerce Committee: GGRF staff report (PDF), Dec. 16, 2026",
-   "url": "https://energycommerce.house.gov/uploadedfiles/ec_ggrf_staff_report_12.16.2026.pdf"
+    "id": "20261216-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-16T17:30:00-06:00",
+    "headline": "DNI Jay Clayton says Section 702 was signed into law by Bush and renewed by Obama in 2012, Trump in 2018 and Biden in 2024; the public laws match every step, though his 'go dark' warning is a forecast, with current court approvals running to mid-March",
+    "video_url": "",
+    "claim": "\"President George W. Bush signed it into law and President Obama renewed it in 2012. President Trump followed suit in 2018, as did President Biden in 2024.\" — Director of National Intelligence Jay Clayton, Fox News op-ed excerpted by the White House, Dec. 16, 2026",
+    "source_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+    "record_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm",
+    "record_title": "Public Law 118-49, Reforming Intelligence and Securing America Act (approved April 20, 2024), checked with Public Laws 110-261 (FISA Amendments Act of 2008, approved July 10, 2008), 112-238 (approved Dec. 30, 2012) and 115-118 (approved Jan. 19, 2018), via GovInfo",
+    "verdict": "Matches record",
+    "why": "The enacted laws line up with each step Clayton names: the FISA Amendments Act that created Section 702 was approved July 10, 2008, under Bush; Public Law 112-238 extended it five years on Dec. 30, 2012, under Obama; Public Law 115-118 reauthorized it on Jan. 19, 2018, under Trump; and Public Law 118-49 was approved April 20, 2024, under Biden. The same release's warning that 702 could 'go dark' is a forecast, not a record: by Clayton's own account, collection continues under existing court certifications until mid-March.",
+    "what_would_change": "A public-law record showing that one of those reauthorizations was enacted in a different year, or became law without that president's signature, would change the verdict.",
+    "outlet": "The White House, Dec. 16, 2026",
+    "outlet_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+    "script": "The White House is amplifying a warning from Director of National Intelligence Jay Clayton: reauthorize Section 702 of the foreign surveillance law now. To show bipartisan support, Clayton writes that President George W. Bush signed it into law, President Obama renewed it in 2012, President Trump followed suit in 2018, and President Biden did in 2024. We checked the public laws. The FISA Amendments Act creating Section 702 was approved July 10, 2008. An extension was approved December 30, 2012. A reauthorization was approved January 19, 2018. And the Reforming Intelligence and Securing America Act was approved April 20, 2024. Four presidents, four signatures, the years he gave. One note: his warning that the program could go dark is a prediction. By his own account, current court approvals carry collection to mid-March. Our verdict: Matches record.",
+    "read": "Public Law 110-261, FISA Amendments Act of 2008: \"Approved July 10, 2008.\" Public Law 112-238: \"To extend the FISA Amendments Act of 2008 for five years\" (Dec. 30, 2012). Public Law 115-118, FISA Amendments Reauthorization Act of 2017: approved Jan. 19, 2018. Public Law 118-49, Reforming Intelligence and Securing America Act: \"To reform the Foreign Intelligence Surveillance Act of 1978\" (Apr. 20, 2024). Clayton, as excerpted by the White House: \"Before collection can continue past mid-March, the surveillance court has to approve new certifications.\"",
+    "sources": [
+      {
+        "title": "The White House: \"Time Has Now Run Out\" – DNI Jay Clayton Issues Grave Warning to Congress, Dec. 16, 2026",
+        "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/"
+      },
+      {
+        "title": "GovInfo: Public Law 110-261, FISA Amendments Act of 2008",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm"
+      },
+      {
+        "title": "GovInfo: Public Law 112-238, FISA Amendments Act Reauthorization Act of 2012",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ238/html/PLAW-112publ238.htm"
+      },
+      {
+        "title": "GovInfo: Public Law 115-118, FISA Amendments Reauthorization Act of 2017",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm"
+      },
+      {
+        "title": "GovInfo: Public Law 118-49, Reforming Intelligence and Securing America Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "House Energy and Commerce Committee: Chairmen Guthrie and Joyce Release Report on the $20 Billion Greenhouse Gas Reduction Fund, Dec. 16, 2026",
-   "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=21323"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261217-morning-cnn",
- "slot": "Morning Check",
- "aired_at": "2026-12-17T06:30:00-06:00",
- "headline": "CNN, running AP's report, says a House ethics panel recommends censure and a fine of more than $600,000 for Rep. Henry Cuellar over payments to his wife from foreign entities; the Ethics Committee's statement matches, though it says any sanction now waits for the next Congress",
- "video_url": "",
- "claim": "\"A House subcommittee has found substantial reason to believe Democratic Rep. Henry Cuellar of Texas violated House rules and other standards of conduct by accepting more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities. The subcommittee unveiled its findings Wednesday and is recommending to the full House Ethics Committee that Cuellar be censured and fined more than $600,000.\" \u2014 CNN (Associated Press), Dec. 16, 2026",
- "source_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
- "record_url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
- "record_title": "House Committee on Ethics: Statement of the Chairman and Ranking Member Regarding Representative Henry Cuellar, Dec. 16, 2026",
- "verdict": "Matches record",
- "why": "The Ethics Committee's Dec. 16 statement says the investigative subcommittee found substantial reason to believe Cuellar accepted more than $600,000 in impermissible gifts in the form of compensation to his wife from foreign entities, and that it recommended he be censured and fined more than $600,000, as CNN reports. The statement adds that the full committee must first hold an adjudicatory process it has no time to finish in the 119th Congress, so any sanction is left to the 120th Congress. These are alleged violations, which Cuellar disputes in his published response.",
- "what_would_change": "A committee document putting the recommended fine or the gift total below $600,000, or the full committee or the House rejecting the subcommittee's findings, would move the verdict.",
- "outlet": "CNN, Dec. 16, 2026",
- "outlet_url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel",
- "script": "CNN, running an Associated Press report, says a House ethics panel found substantial reason to believe Democratic Congressman Henry Cuellar of Texas took more than six hundred thousand dollars in improper gifts, paid to his wife by foreign entities, and recommends censure and a fine of more than six hundred thousand dollars. We checked the House Ethics Committee's statement. It says exactly that. It also says the full committee can't finish the required process this Congress, so any punishment is up to the next one. Cuellar disputes the findings. Our verdict: Matches record.",
- "read": "House Ethics Committee, Dec. 16, 2026: \"When transmitting the SAV to the Committee, the investigative subcommittee recommended that Representative Cuellar be censured by the House and fined more than $600,000. The adjudicatory process is necessary before the Committee can recommend such sanctions to the House. As such, there is insufficient time to complete this process in the 119th Congress. Therefore, further action regarding sanctions will be determined by the 120th Congress.\"",
- "sources": [
-  {
-   "title": "CNN (AP): Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar, Dec. 16, 2026",
-   "url": "https://www.cnn.com/2026/12/16/politics/henry-cuellar-ethics-panel"
+    "id": "20261216-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-16T17:30:00-06:00",
+    "headline": "Fox News reports Trump telling Erdoğan 'Your F-35s are all set to go' and welcoming Turkey back into the program; the 2020 defense law still bars any F-35 transfer until Defense and State certify to Congress that Turkey no longer has its Russian S-400s, then wait 90 days",
+    "video_url": "",
+    "claim": "\"Your F-35s are all set to go.\" — President Donald Trump to Turkish President Recep Tayyip Erdoğan at the G20 summit in Doral, Fla., as reported by Fox News, Dec. 16, 2026",
+    "source_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
+    "record_url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm",
+    "record_title": "National Defense Authorization Act for Fiscal Year 2020 (Public Law 116-92), Sec. 1245, \"Limitation on transfer of F-35 aircraft to Turkey\"",
+    "verdict": "Missing context",
+    "why": "Section 1245 of the 2020 defense law bars the Pentagon from transferring 'any F-35 aircraft' to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey 'no longer possesses the S-400' and related equipment, and then wait 90 days. Fox's own story says the State Department would not say whether Turkey has given up the S-400 or whether a sale is final, Indonesia says it has no plans to buy the systems, and Moscow has not approved a transfer; we found no public certification. The welcome-back is a political promise, but the jets are not legally cleared to go.",
+    "what_would_change": "A joint Defense-State certification to Congress under Section 1245 that Turkey no longer possesses the S-400, followed by the 90-day wait, or a repeal of Section 1245, would move this to Matches record.",
+    "outlet": "Fox News, Dec. 16, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
+    "script": "Fox News reports that President Trump told Turkey's President Erdoğan at the G20, \"Your F-35s are all set to go,\" welcoming Turkey back into the fighter program seven years after it was removed over its Russian S-400 missile system. We checked the law. Section 1245 of the 2020 defense authorization act bars the Pentagon from transferring any F-35 to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey no longer possesses the S-400, and then wait ninety days. Fox's own reporting says the State Department would not say whether Turkey has actually given up the system. Indonesia says it has no plans to buy it, and Moscow hasn't approved a transfer. We found no certification. A promise from the president, yes. Jets cleared to go, not yet. Our verdict: Missing context.",
+    "read": "Public Law 116-92, Sec. 1245(a): \"None of the funds authorized to be appropriated or otherwise made available for the Department of Defense may be used to do the following, and the Department may not otherwise do the following: (1) Transfer, facilitate the transfer, or authorize the transfer of, any F-35 aircraft or related support equipment or parts to Turkey.\" Sec. 1245(b)(1): waiver \"only if the Secretaries submit to the appropriate committees of Congress a written certification ... that the Government of Turkey ... (A) no longer possesses the S-400 air and missile defense system.\" Sec. 1245(b)(2): no waiver \"until 90 days after the date on which the Secretaries submit the certification.\"",
+    "sources": [
+      {
+        "title": "Fox News: Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal, Dec. 16, 2026",
+        "url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal"
+      },
+      {
+        "title": "GovInfo: Public Law 116-92, National Defense Authorization Act for Fiscal Year 2020, Sec. 1245",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm"
+      },
+      {
+        "title": "Reuters: Trump says Turkey qualifies for F-35 jets after S-400 pledge, Dec. 15, 2026",
+        "url": "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"
+      }
+    ],
+    "corrections": []
   },
   {
-   "title": "House Committee on Ethics: Statement Regarding Representative Henry Cuellar, Dec. 16, 2026",
-   "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/"
+    "id": "20261216-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-16T17:30:00-06:00",
+    "headline": "CNN says the Supreme Court granted the Justice Department's appeal of E. Jean Carroll's $83 million verdict but 'notably did not take up' Trump's own immunity appeal; the Dec. 16 order list grants only United States v. Carroll and leaves Trump's petition pending, not denied",
+    "video_url": "",
+    "claim": "\"Trump appealed the verdict claiming presidential immunity, but the Supreme Court notably did not take up that case. ... The Justice Department filed a separate appeal, which the court did grant.\" — CNN, John Fritze and Kara Scannell, Dec. 16, 2026",
+    "source_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+    "record_url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf",
+    "record_title": "Supreme Court of the United States, Order List (610 U.S.), Wednesday, Dec. 16, 2026",
+    "verdict": "Missing context",
+    "why": "The Dec. 16 order list grants certiorari in No. 26-142, United States v. Carroll, the Justice Department's petition, so CNN is right that the government's appeal was granted. But the list does not deny Trump's own immunity petition either; it is simply not acted on, and SCOTUSblog reports it will likely stay on hold until the court decides United States v. Carroll. 'Did not take up' reads like a rejection, and CNN's headline calls the granted case 'Trump's appeal' though the petitioner is the United States.",
+    "what_would_change": "A Supreme Court order denying Trump's own petition would make CNN's wording a straight match; an order granting it, or holding it for United States v. Carroll and then granting or vacating, would contradict it.",
+    "outlet": "CNN, Dec. 16, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
+    "script": "CNN reports the Supreme Court will review the eighty-three million dollar defamation verdict E. Jean Carroll won against President Trump, and says Trump's own appeal on presidential immunity was not taken up, while the Justice Department's separate appeal was granted. We checked Wednesday's order list. It grants one Carroll case: number 26-142, United States versus Carroll, the government's petition asking to step in as defendant under the Westfall Act. That part matches. But the order list does not deny Trump's own petition. It is not acted on at all, and SCOTUSblog reports it will likely sit on hold until the court decides the government's case. Not taken up yet is not the same as turned down. Our verdict: Missing context.",
+    "read": "Supreme Court Order List, Dec. 16, 2026, under CERTIORARI GRANTED: \"26-142 UNITED STATES V. CARROLL, E. JEAN, ET AL. The petition for a writ of certiorari is granted.\" SCOTUSblog, Dec. 16, 2026: \"They did not act on Trump's petition for review, which likely will remain on hold until the court releases its decision in United States v. Carroll sometime next year.\"",
+    "sources": [
+      {
+        "title": "CNN: Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll, Dec. 16, 2026",
+        "url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
+      },
+      {
+        "title": "Supreme Court of the United States: Order List, Dec. 16, 2026",
+        "url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf"
+      },
+      {
+        "title": "SCOTUSblog: Court agrees to decide whether federal government may take President Trump's place in E. Jean Carroll suit, Dec. 16, 2026",
+        "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/"
+      }
+    ],
+    "corrections": []
   },
-  {
-   "title": "CBS News: Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in 'impermissible gifts', Dec. 16, 2026",
-   "url": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-late",
- "slot": "Late Check",
- "aired_at": "2026-12-16T23:00:00-06:00",
- "headline": "Trump says 2,004 prisoners of war came home in the war's largest swap, with 1,400 more by year's end; Ukraine's Defense Ministry and Russia's count of 1,002 a side match, and the 1,400 matches the 700-for-700 stage Moscow's envoy announced",
- "video_url": "",
- "claim": "\"Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year.\" \u2014 President Donald Trump, Truth Social, Dec. 16, 2026",
- "source_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310",
- "record_url": "https://mod.gov.ua/en/news/pow-exchange-502-ukrainian-service-members-azovstal",
- "record_title": "Ministry of Defence of Ukraine: Major POW exchange: 502 Ukrainian service members freed, including Azovstal defenders, Dec. 16, 2026",
- "verdict": "Matches record",
- "why": "Ukraine's Defense Ministry says 500 Ukrainian service members came home in the first stage on Dec. 15 and 502 in the second stage on Dec. 16, and Russia's Defense Ministry and envoy Boris Gryzlov say Russia got the same number back: 1,002 a side, 2,004 in all. That is just above the 1,000-for-1,000 swap of May 2025, so AP and others also call it the largest of the war. The 1,400 still to come matches the 700-for-700 stage Gryzlov announced and the 3,404 total Trump announced on Dec. 11.",
- "what_would_change": "An official count from Kyiv or Moscow below 1,002 a side, an earlier swap with more than 2,004 people, or the 700-for-700 stage being cut or pushed past Dec. 31 would change the verdict.",
- "outlet": "Truth Social, Dec. 16, 2026",
- "outlet_url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310",
- "script": "President Trump says two thousand and four prisoners of war have come home in two days, in the largest exchange of the war, with fourteen hundred more coming before the end of the year. We checked the official counts. Ukraine's Defense Ministry says five hundred Ukrainian soldiers came home Tuesday and five hundred two on Wednesday. Russia's Defense Ministry says it got the same number back. That is one thousand two a side, two thousand four in all, a little more than the thousand-for-thousand swap of May 2025. Russia's envoy to Belarus says seven hundred more a side will be swapped by year's end. That is the fourteen hundred. Our verdict: Matches record.",
- "read": "Ministry of Defence of Ukraine, Dec. 16, 2026: \"Today, December 16, 502 Ukrainian service members returned home as part of the second stage of the major POW exchange. ... the first stage of the 78th combined prisoner-of-war exchange took place the day before, with 500 defenders returning to Ukraine.\" AP, Dec. 16, 2026: \"Moscow and Kyiv plan to exchange another 700 soldiers before the end of the year, said Boris Gryzlov, Russia's ambassador to Belarus.\"",
- "sources": [
-  {
-   "title": "Truth Social: President Donald J. Trump post on the prisoner exchange, Dec. 16, 2026",
-   "url": "https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310"
-  },
-  {
-   "title": "Ministry of Defence of Ukraine: Major POW exchange: 502 Ukrainian service members freed, Dec. 16, 2026",
-   "url": "https://mod.gov.ua/en/news/pow-exchange-502-ukrainian-service-members-azovstal"
-  },
-  {
-   "title": "AP via PBS News: Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch, Dec. 16, 2026",
-   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
-  },
-  {
-   "title": "SOFX: Russia, Ukraine exchange 2,004 captives at Belarus border in largest prisoner swap (citing Russia's Defense Ministry), Dec. 16, 2026",
-   "url": "https://www.sofx.com/russia-ukraine-exchange-2004-captives-at-belarus-border-in-largest-prisoner-swap/"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-late-fox",
- "slot": "Late Check",
- "aired_at": "2026-12-16T23:00:00-06:00",
- "headline": "Fox News says a watchdog found the Biden White House let millions of visas go out 'with little vetting'; the DHS inspector general's report counts 12 million no-interview visas from March 2020, under Trump, to March 2024, and records State's position that background checks still applied",
- "video_url": "",
- "claim": "\"A newly unveiled watchdog report found that the Biden White House, despite warnings from within the administration, relaxed a pandemic-era policy, allowing millions of nonimmigrant visas to be doled out with little vetting.\" \u2014 Fox News, Alex Miller, Dec. 16, 2026",
- "source_url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds",
- "record_url": "https://freebeacon.com/wp-content/uploads/2026/12/2026-11-03-Grassley-to-DHS-CBP-Nonimmigrant-Visa-Waivers.pdf",
- "record_title": "Sen. Chuck Grassley letter to DHS Secretary Markwayne Mullin and CBP Commissioner Rodney Scott, Nov. 3, 2026, with attached DHS OIG report OIG-25-50, \"CBP Has Not Evaluated the Security Risks of Interview-Waived Nonimmigrant U.S. Visa Holders\" (Sept. 30, 2025)",
- "verdict": "Missing context",
- "why": "The inspector general's report does say State issued more than 12 million nonimmigrant visas without in-person interviews or fingerprints from March 2020 to March 2024, and that DHS warned in late 2023 that continuing to expand the waivers created unacceptable risks. But that window opens under Trump's first term, when the waivers began, and Fox's page title, '12 million visas issued with little vetting under Biden,' leaves that out. The report also records State's position that waived applicants still got the same background checks, including name checks and photo-based screening; its finding is that CBP never assessed the risk, not that no vetting happened.",
- "what_would_change": "A breakdown in the report or from State showing nearly all of the 12 million were issued after January 2021, or a finding that waived applicants skipped name checks and other background screening, would move this toward Matches record.",
- "outlet": "Fox News, Dec. 16, 2026",
- "outlet_url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds",
- "script": "Fox News reports a watchdog found the Biden White House let millions of visas go out with little vetting. We read the inspector general's report, which Senator Chuck Grassley released. It does say more than twelve million visas were issued without in-person interviews or fingerprints, and that Biden's own Homeland Security Department warned that expanding the waivers was too risky. But the count runs from March 2020, under President Trump's first term, when the waivers began, to March 2024. The report also notes the State Department's position that these applicants still went through the same background and name checks. Its finding is that Customs and Border Protection never assessed the risk. Our verdict: Missing context.",
- "read": "DHS OIG report OIG-25-50, Sept. 30, 2025: \"Between March 2020 and March 2024, the Department of State (DoS) issued more than 12 million nonimmigrant U.S. visas without conducting in-person interviews or collecting fingerprints.\" Same report: \"DoS officials noted that applicants eligible for interview waivers remain subject to the same background checks and all screening and vetting required for all nonimmigrants, including name checks and biometric screening, such as photographs for facial recognition.\"",
- "sources": [
-  {
-   "title": "Fox News: More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds, Dec. 16, 2026",
-   "url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds"
-  },
-  {
-   "title": "Sen. Chuck Grassley letter to DHS and CBP with attached DHS OIG report OIG-25-50, Nov. 3, 2026",
-   "url": "https://freebeacon.com/wp-content/uploads/2026/12/2026-11-03-Grassley-to-DHS-CBP-Nonimmigrant-Visa-Waivers.pdf"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-late-cnn",
- "slot": "Late Check",
- "aired_at": "2026-12-16T23:00:00-06:00",
- "headline": "CNN says the Sentinel ICBM's price tag 'has more than doubled' to $155 billion-$185 billion; the Air Force's new baseline confirms the range and the $281 million unit cost, though the $155 billion low end is just under double the 2020 estimate of $77.7 billion",
- "video_url": "",
- "claim": "\"The Air Force announced Wednesday that it will move forward with its Sentinel intercontinental ballistic missile program meant to modernize the US nuclear arsenal, but the system's price tag has more than doubled compared to original estimates. The Sentinel ICBM is now expected to cost between $155 billion and $185 billion.\" \u2014 CNN, Davis Winkie, Dec. 16, 2026",
- "source_url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase",
- "record_url": "https://www.af.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=850&Article=4679719",
- "record_title": "Secretary of the Air Force Public Affairs: Sentinel restructure complete, program enters next phase of development, Dec. 16, 2026",
- "verdict": "Matches record",
- "why": "The Air Force's Dec. 16 release sets Sentinel's new baseline at a total acquisition cost of $155 billion to $185 billion, with a program acquisition unit cost of $281 million, just as CNN reports. Against the roughly $77.7 billion estimate from 2020 that CNN cites, the $185 billion figure the program will be funded against is about 2.4 times as much. The $155 billion low end, which the Air Force calls a target it will try to manage down to, is just under double (about 1.99 times).",
- "what_would_change": "Evidence that the $77.7 billion and the new range use different dollar years, so the real increase is smaller, or a later Air Force or GAO estimate below about $155 billion, would move this to Missing context.",
- "outlet": "CNN, Dec. 16, 2026",
- "outlet_url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase",
- "script": "CNN reports the Air Force's new Sentinel nuclear missile will cost between one hundred fifty-five and one hundred eighty-five billion dollars, more than double original estimates. We checked the Air Force's own announcement. It sets the new baseline at one hundred fifty-five to one hundred eighty-five billion dollars, about two hundred eighty-one million dollars per missile. CNN compares that with about seventy-seven point seven billion dollars in 2020. The one hundred eighty-five billion the program will be funded at is about two point four times that. The one hundred fifty-five billion target is just under double. Our verdict: Matches record.",
- "read": "Air Force release, Dec. 16, 2026: \"The decision also establishes the program's new Acquisition Program Baseline, with the total acquisition cost ranging from $155 billion to $185 billion, a program acquisition unit cost at $281 million and the average procurement unit cost at $150 million.\" Same release: \"The target achievable cost, $155 billion, is the feasible cost outcome the program will manage toward ... The baseline resourcing estimate, $185 billion, is the amount against which the program will be resourced.\"",
- "sources": [
-  {
-   "title": "CNN: Air Force's new nuclear missile program coming at higher cost, later than planned, Dec. 16, 2026",
-   "url": "https://www.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase"
-  },
-  {
-   "title": "U.S. Air Force: Sentinel restructure complete, program enters next phase of development, Dec. 16, 2026",
-   "url": "https://www.af.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=850&Article=4679719"
-  },
-  {
-   "title": "Reuters: US Air Force puts Sentinel nuclear missile cost at up to $185 billion, Dec. 16, 2026",
-   "url": "https://www.reuters.com/business/aerospace-defense/us-air-force-puts-sentinel-nuclear-missile-cost-up-185-billion-2026-12-16/"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-evening",
- "slot": "Evening Check",
- "aired_at": "2026-12-16T17:30:00-06:00",
- "headline": "DNI Jay Clayton says Section 702 was signed into law by Bush and renewed by Obama in 2012, Trump in 2018 and Biden in 2024; the public laws match every step, though his 'go dark' warning is a forecast, with current court approvals running to mid-March",
- "video_url": "",
- "claim": "\"President George W. Bush signed it into law and President Obama renewed it in 2012. President Trump followed suit in 2018, as did President Biden in 2024.\" — Director of National Intelligence Jay Clayton, Fox News op-ed excerpted by the White House, Dec. 16, 2026",
- "source_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
- "record_url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm",
- "record_title": "Public Law 118-49, Reforming Intelligence and Securing America Act (approved April 20, 2024), checked with Public Laws 110-261 (FISA Amendments Act of 2008, approved July 10, 2008), 112-238 (approved Dec. 30, 2012) and 115-118 (approved Jan. 19, 2018), via GovInfo",
- "verdict": "Matches record",
- "why": "The enacted laws line up with each step Clayton names: the FISA Amendments Act that created Section 702 was approved July 10, 2008, under Bush; Public Law 112-238 extended it five years on Dec. 30, 2012, under Obama; Public Law 115-118 reauthorized it on Jan. 19, 2018, under Trump; and Public Law 118-49 was approved April 20, 2024, under Biden. The same release's warning that 702 could 'go dark' is a forecast, not a record: by Clayton's own account, collection continues under existing court certifications until mid-March.",
- "what_would_change": "A public-law record showing that one of those reauthorizations was enacted in a different year, or became law without that president's signature, would change the verdict.",
- "outlet": "The White House, Dec. 16, 2026",
- "outlet_url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
- "script": "The White House is amplifying a warning from Director of National Intelligence Jay Clayton: reauthorize Section 702 of the foreign surveillance law now. To show bipartisan support, Clayton writes that President George W. Bush signed it into law, President Obama renewed it in 2012, President Trump followed suit in 2018, and President Biden did in 2024. We checked the public laws. The FISA Amendments Act creating Section 702 was approved July 10, 2008. An extension was approved December 30, 2012. A reauthorization was approved January 19, 2018. And the Reforming Intelligence and Securing America Act was approved April 20, 2024. Four presidents, four signatures, the years he gave. One note: his warning that the program could go dark is a prediction. By his own account, current court approvals carry collection to mid-March. Our verdict: Matches record.",
- "read": "Public Law 110-261, FISA Amendments Act of 2008: \"Approved July 10, 2008.\" Public Law 112-238: \"To extend the FISA Amendments Act of 2008 for five years\" (Dec. 30, 2012). Public Law 115-118, FISA Amendments Reauthorization Act of 2017: approved Jan. 19, 2018. Public Law 118-49, Reforming Intelligence and Securing America Act: \"To reform the Foreign Intelligence Surveillance Act of 1978\" (Apr. 20, 2024). Clayton, as excerpted by the White House: \"Before collection can continue past mid-March, the surveillance court has to approve new certifications.\"",
- "sources": [
-  {
-   "title": "The White House: \"Time Has Now Run Out\" – DNI Jay Clayton Issues Grave Warning to Congress, Dec. 16, 2026",
-   "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/"
-  },
-  {
-   "title": "GovInfo: Public Law 110-261, FISA Amendments Act of 2008",
-   "url": "https://www.govinfo.gov/content/pkg/PLAW-110publ261/html/PLAW-110publ261.htm"
-  },
-  {
-   "title": "GovInfo: Public Law 112-238, FISA Amendments Act Reauthorization Act of 2012",
-   "url": "https://www.govinfo.gov/content/pkg/PLAW-112publ238/html/PLAW-112publ238.htm"
-  },
-  {
-   "title": "GovInfo: Public Law 115-118, FISA Amendments Reauthorization Act of 2017",
-   "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ118/html/PLAW-115publ118.htm"
-  },
-  {
-   "title": "GovInfo: Public Law 118-49, Reforming Intelligence and Securing America Act",
-   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ49/html/PLAW-118publ49.htm"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-evening-fox",
- "slot": "Evening Check",
- "aired_at": "2026-12-16T17:30:00-06:00",
- "headline": "Fox News reports Trump telling Erdoğan 'Your F-35s are all set to go' and welcoming Turkey back into the program; the 2020 defense law still bars any F-35 transfer until Defense and State certify to Congress that Turkey no longer has its Russian S-400s, then wait 90 days",
- "video_url": "",
- "claim": "\"Your F-35s are all set to go.\" — President Donald Trump to Turkish President Recep Tayyip Erdoğan at the G20 summit in Doral, Fla., as reported by Fox News, Dec. 16, 2026",
- "source_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
- "record_url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm",
- "record_title": "National Defense Authorization Act for Fiscal Year 2020 (Public Law 116-92), Sec. 1245, \"Limitation on transfer of F-35 aircraft to Turkey\"",
- "verdict": "Missing context",
- "why": "Section 1245 of the 2020 defense law bars the Pentagon from transferring 'any F-35 aircraft' to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey 'no longer possesses the S-400' and related equipment, and then wait 90 days. Fox's own story says the State Department would not say whether Turkey has given up the S-400 or whether a sale is final, Indonesia says it has no plans to buy the systems, and Moscow has not approved a transfer; we found no public certification. The welcome-back is a political promise, but the jets are not legally cleared to go.",
- "what_would_change": "A joint Defense-State certification to Congress under Section 1245 that Turkey no longer possesses the S-400, followed by the 90-day wait, or a repeal of Section 1245, would move this to Matches record.",
- "outlet": "Fox News, Dec. 16, 2026",
- "outlet_url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal",
- "script": "Fox News reports that President Trump told Turkey's President Erdoğan at the G20, \"Your F-35s are all set to go,\" welcoming Turkey back into the fighter program seven years after it was removed over its Russian S-400 missile system. We checked the law. Section 1245 of the 2020 defense authorization act bars the Pentagon from transferring any F-35 to Turkey unless the secretaries of Defense and State jointly certify to Congress that Turkey no longer possesses the S-400, and then wait ninety days. Fox's own reporting says the State Department would not say whether Turkey has actually given up the system. Indonesia says it has no plans to buy it, and Moscow hasn't approved a transfer. We found no certification. A promise from the president, yes. Jets cleared to go, not yet. Our verdict: Missing context.",
- "read": "Public Law 116-92, Sec. 1245(a): \"None of the funds authorized to be appropriated or otherwise made available for the Department of Defense may be used to do the following, and the Department may not otherwise do the following: (1) Transfer, facilitate the transfer, or authorize the transfer of, any F-35 aircraft or related support equipment or parts to Turkey.\" Sec. 1245(b)(1): waiver \"only if the Secretaries submit to the appropriate committees of Congress a written certification ... that the Government of Turkey ... (A) no longer possesses the S-400 air and missile defense system.\" Sec. 1245(b)(2): no waiver \"until 90 days after the date on which the Secretaries submit the certification.\"",
- "sources": [
-  {
-   "title": "Fox News: Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal, Dec. 16, 2026",
-   "url": "https://www.foxnews.com/politics/trump-welcomes-turkey-back-fighter-jet-program-7-years-after-expulsion-russian-arms-deal"
-  },
-  {
-   "title": "GovInfo: Public Law 116-92, National Defense Authorization Act for Fiscal Year 2020, Sec. 1245",
-   "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ92/html/PLAW-116publ92.htm"
-  },
-  {
-   "title": "Reuters: Trump says Turkey qualifies for F-35 jets after S-400 pledge, Dec. 15, 2026",
-   "url": "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"
-  }
- ],
- "corrections": []
-},
-{
- "id": "20261216-evening-cnn",
- "slot": "Evening Check",
- "aired_at": "2026-12-16T17:30:00-06:00",
- "headline": "CNN says the Supreme Court granted the Justice Department's appeal of E. Jean Carroll's $83 million verdict but 'notably did not take up' Trump's own immunity appeal; the Dec. 16 order list grants only United States v. Carroll and leaves Trump's petition pending, not denied",
- "video_url": "",
- "claim": "\"Trump appealed the verdict claiming presidential immunity, but the Supreme Court notably did not take up that case. ... The Justice Department filed a separate appeal, which the court did grant.\" — CNN, John Fritze and Kara Scannell, Dec. 16, 2026",
- "source_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
- "record_url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf",
- "record_title": "Supreme Court of the United States, Order List (610 U.S.), Wednesday, Dec. 16, 2026",
- "verdict": "Missing context",
- "why": "The Dec. 16 order list grants certiorari in No. 26-142, United States v. Carroll, the Justice Department's petition, so CNN is right that the government's appeal was granted. But the list does not deny Trump's own immunity petition either; it is simply not acted on, and SCOTUSblog reports it will likely stay on hold until the court decides United States v. Carroll. 'Did not take up' reads like a rejection, and CNN's headline calls the granted case 'Trump's appeal' though the petitioner is the United States.",
- "what_would_change": "A Supreme Court order denying Trump's own petition would make CNN's wording a straight match; an order granting it, or holding it for United States v. Carroll and then granting or vacating, would contradict it.",
- "outlet": "CNN, Dec. 16, 2026",
- "outlet_url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court",
- "script": "CNN reports the Supreme Court will review the eighty-three million dollar defamation verdict E. Jean Carroll won against President Trump, and says Trump's own appeal on presidential immunity was not taken up, while the Justice Department's separate appeal was granted. We checked Wednesday's order list. It grants one Carroll case: number 26-142, United States versus Carroll, the government's petition asking to step in as defendant under the Westfall Act. That part matches. But the order list does not deny Trump's own petition. It is not acted on at all, and SCOTUSblog reports it will likely sit on hold until the court decides the government's case. Not taken up yet is not the same as turned down. Our verdict: Missing context.",
- "read": "Supreme Court Order List, Dec. 16, 2026, under CERTIORARI GRANTED: \"26-142 UNITED STATES V. CARROLL, E. JEAN, ET AL. The petition for a writ of certiorari is granted.\" SCOTUSblog, Dec. 16, 2026: \"They did not act on Trump's petition for review, which likely will remain on hold until the court releases its decision in United States v. Carroll sometime next year.\"",
- "sources": [
-  {
-   "title": "CNN: Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll, Dec. 16, 2026",
-   "url": "https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court"
-  },
-  {
-   "title": "Supreme Court of the United States: Order List, Dec. 16, 2026",
-   "url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf"
-  },
-  {
-   "title": "SCOTUSblog: Court agrees to decide whether federal government may take President Trump's place in E. Jean Carroll suit, Dec. 16, 2026",
-   "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/"
-  }
- ],
- "corrections": []
-},
   {
     "id": "20261216-midday",
     "slot": "Midday Check",
