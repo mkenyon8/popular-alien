@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261218-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-18T06:30:00-06:00",
+    "headline": "Kamala Harris says a person making the $7.25 federal minimum wage makes $15,000 a year, which she called 'poverty wages'; full-time pay at that rate is about $15,080, just under the 2026 federal poverty guideline of $15,960 for one person, though 30 states and D.C. set higher minimums",
+    "video_url": "",
+    "claim": "\"Harris said that a person making $7.25 per hour makes $15,000 per year. 'Those are poverty wages,' she said.\" — Just the News (Kevin Killough), reporting former Vice President Kamala Harris's remarks on 'The Parnas Perspective,' Dec. 17, 2026",
+    "source_url": "https://justthenews.com/nation/economy/kamala-harris-endorses-25-federal-minimum-wage-says-it-should-be-first-orders",
+    "record_url": "https://www.dol.gov/general/topic/wages/minimumwage",
+    "record_title": "U.S. Department of Labor: Minimum Wage (federal minimum wage of $7.25 per hour) and HHS 2026 Poverty Guidelines, Federal Register notice of Jan. 15, 2026 ($15,960 for a one-person household)",
+    "verdict": "Matches record",
+    "why": "The Labor Department confirms the federal minimum wage for covered nonexempt employees is $7.25 an hour, and 40 hours a week for 52 weeks at that rate comes to $15,080 a year, which rounds to the $15,000 Harris cited. The 2026 HHS poverty guideline for a one-person household in the 48 contiguous states and D.C. is $15,960, so a full-time, year-round worker paid exactly $7.25 falls just below the poverty line for a single person, supporting her 'poverty wages' description for that case. The Labor Department's state table, though, shows 30 states and D.C. set minimum wages above $7.25, so most workers are covered by a higher state floor.",
+    "what_would_change": "A Labor Department notice raising the federal minimum wage above $7.25, or a revised 2026 poverty guideline for one person below about $15,080, would change the comparison and could move the verdict.",
+    "outlet": "Just the News, Dec. 17, 2026",
+    "outlet_url": "https://justthenews.com/nation/economy/kamala-harris-endorses-25-federal-minimum-wage-says-it-should-be-first-orders",
+    "script": "Former Vice President Kamala Harris endorsed a twenty-five dollar federal minimum wage this week, saying a person making the current federal minimum of seven twenty-five an hour makes fifteen thousand dollars a year, which she called poverty wages. We checked the Labor Department's minimum wage page and the twenty twenty-six federal poverty guidelines. The federal minimum is indeed seven dollars and twenty-five cents, and full-time, year-round work at that rate comes to about fifteen thousand eighty dollars. That is just under the fifteen thousand nine hundred sixty dollar poverty guideline for a single person, so the description holds for that case. The Labor Department's state table also shows thirty states and D.C. require minimum wages above the federal floor.",
+    "read": "U.S. Department of Labor, Minimum Wage: \"The federal minimum wage for covered nonexempt employees is $7.25 per hour. Many states also have minimum wage laws. In cases where an employee is subject to both the state and federal minimum wage laws, the employee is entitled to the higher of the two minimum wages.\" HHS 2026 Poverty Guidelines, 48 contiguous states and D.C.: \"1 ... $15,960\".",
+    "sources": [
+      {
+        "title": "Just the News: Kamala Harris endorses $25 federal minimum wage, says it should be 'first orders of business', Dec. 17, 2026",
+        "url": "https://justthenews.com/nation/economy/kamala-harris-endorses-25-federal-minimum-wage-says-it-should-be-first-orders"
+      },
+      {
+        "title": "U.S. Department of Labor: Minimum Wage",
+        "url": "https://www.dol.gov/general/topic/wages/minimumwage"
+      },
+      {
+        "title": "U.S. Department of Labor: State Minimum Wage Laws (updated Nov. 5, 2026)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
+      },
+      {
+        "title": "Federal Register, Jan. 15, 2026: Annual Update of the HHS Poverty Guidelines",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261218-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-18T06:30:00-06:00",
+    "headline": "Fox News says the farm bill moving through the Senate doesn't include a federal ban on farmland purchases by China; the House-passed text and the negotiated bill text contain no such prohibition, only stricter foreign-ownership reporting and information-sharing with CFIUS",
+    "video_url": "",
+    "claim": "\"Republicans for years have demanded that China not be allowed to purchase farmland in the U.S., but the first major farm legislation in nearly a decade doesn’t include a federal ban.\" — Fox News (Alex Miller), Dec. 18, 2026",
+    "source_url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270eh/html/BILLS-119hr11270eh.htm",
+    "record_title": "H.R. 11270, Farm, Food, and National Security Act of 2026, Engrossed in House (passed Dec. 11, 2026), Subtitle D, National Security, Secs. 12401–12404, U.S. Government Publishing Office; and the House-Senate Agriculture committees' negotiated farm bill text released Dec. 6, 2026 (updated Dec. 8)",
+    "verdict": "Matches record",
+    "why": "The National Security subtitle of the House-passed H.R. 11270 directs USDA to share foreign agricultural land reports with CFIUS, modernize the AFIDA disclosure handbook, extend reporting to farmland leases longer than five years, and report annually on land purchases by covered foreign countries, but it contains no prohibition on purchases by China or any other foreign adversary. The negotiated text released by the House and Senate Agriculture committee leaders on Dec. 6 carries the same subtitle with the same reporting and information-sharing measures and no purchase ban. The last farm bill was signed in 2018, about eight years ago, consistent with Fox's 'nearly a decade.'",
+    "what_would_change": "Final Senate text of H.R. 11270, or an adopted amendment such as Sen. Ted Cruz's proposal, adding a federal prohibition on farmland purchases by China or other foreign adversaries would move the verdict.",
+    "outlet": "Fox News, Dec. 18, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+    "script": "Fox News reports that Republicans are frustrated because the farm bill moving through the Senate does not include a federal ban on farmland purchases by China. We checked the text the House passed on December eleventh and the negotiated farm bill text released by House and Senate Agriculture Committee leaders on December sixth. Both include a national security subtitle that requires the Agriculture Department to share foreign land ownership reports with the Committee on Foreign Investment in the United States, tightens disclosure rules to cover leases longer than five years, and requires annual reports on land purchases by countries of concern. Neither text prohibits China or any other foreign adversary from buying farmland, so Fox's description matches the record.",
+    "read": "H.R. 11270 (EH), Sec. 12401(a): \"Not later than 1 year after the date of enactment of this Act, the Secretary shall enter into 1 or more memoranda of understanding with the Committee on Foreign Investment in the United States under which the Secretary shall provide the Committee with all relevant information relating to reports on foreign ownership of United States agricultural land submitted to the Secretary under section 2 of AFIDA.\" Sec. 12402 extends reporting to a foreign person that \"enters into a leasing agreement the period of which is longer than 5 years with respect to agricultural land.\"",
+    "sources": [
+      {
+        "title": "Fox News: Republicans erupt after farm bill leaves out ban on Chinese farmland purchases, Dec. 18, 2026",
+        "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases"
+      },
+      {
+        "title": "GovInfo: H.R. 11270 Engrossed in House, Farm, Food, and National Security Act of 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270eh/html/BILLS-119hr11270eh.htm"
+      },
+      {
+        "title": "Senate Agriculture Committee: negotiated farm bill text (released Dec. 6, 2026, updated Dec. 8)",
+        "url": "https://www.agriculture.senate.gov/imo/media/doc/farm_bill_final_128.pdf"
+      },
+      {
+        "title": "Congress.gov: H.R. 11270 actions",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270/all-actions"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261218-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-18T06:30:00-06:00",
+    "headline": "CNN says D.C. sued to stop a New Year's Eve commission vote on Trump projects including a championship golf course, painting a historic White House office building white and a Lincoln Memorial promenade; the lawsuit and the commission's Dec. 31 agenda match, though the suit itself challenges three projects, not the office-building paint plan",
+    "video_url": "",
+    "claim": "\"The panel set a meeting for December 31 to vote on final approval for several projects, including the president’s proposed championship golf course, plans to paint a historic White House office building white and build a promenade around the Lincoln Memorial.\" — CNN, Dec. 17, 2026",
+    "source_url": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects",
+    "record_url": "https://oag.dc.gov/sites/default/files/2026-12/Complaint_NCPC.pdf",
+    "record_title": "District of Columbia and Phil Mendelson v. National Capital Planning Commission et al., Complaint (D.D.C., filed Dec. 17, 2026), D.C. Office of the Attorney General; and NCPC Tentative Agenda for the Dec. 31, 2026 Special Meeting (updated Dec. 14, 2026)",
+    "verdict": "Matches record",
+    "why": "The National Capital Planning Commission's updated tentative agenda for its Dec. 31 special meeting lists the East Potomac Park Golf Links, the Eisenhower Executive Office Building Exterior Beautification Project and The Promenade at the Lincoln Memorial, and the commission's project summary describes painting the entire EEOB exterior facade white. D.C.'s complaint, filed Dec. 17, quotes the 'special meeting' scheduled 'on New Year's Eve in order to ram through final approval' language CNN attributes to the filing. The lawsuit itself seeks to block votes on the East Potomac, Tidal Basin and Promenade plans and does not name the EEOB project, though CNN describes the meeting's projects rather than the suit's list.",
+    "what_would_change": "A final Dec. 31 agenda posted Dec. 24 that drops the golf course, EEOB painting or promenade items, or a court filing showing the meeting date or project list differs from the tentative agenda, would move the verdict.",
+    "outlet": "CNN, Dec. 17, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects",
+    "script": "CNN reports that the District of Columbia sued the Trump administration to stop a New Year's Eve vote by the National Capital Planning Commission on several projects, including the president's proposed championship golf course, plans to paint a historic White House office building white, and a promenade around the Lincoln Memorial. We checked D.C.'s complaint, filed December seventeenth, and the commission's updated tentative agenda for its December thirty-first special meeting. The agenda lists the East Potomac Park golf links, the Eisenhower Executive Office Building exterior project, which the commission's summary describes as painting the entire facade white, and the Lincoln Memorial promenade. The lawsuit itself asks the court to block votes on the East Potomac, Tidal Basin and promenade plans, and does not name the office building project.",
+    "read": "Complaint, District of Columbia v. NCPC, para. 3: \"In brazen defiance of those requirements, Defendants have scheduled a 'special meeting' on New Year's Eve in order to ram through final approval of three projects that have not undergone the process of review and deliberation the Commission's governing statutes and regulations require.\" NCPC project synopsis, File 8777: proposal includes \"painting (white) the entire EEOB exterior façade.\"",
+    "sources": [
+      {
+        "title": "CNN: DC sues Trump admin to halt eleventh-hour push to approve president's pet projects, Dec. 17, 2026",
+        "url": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects"
+      },
+      {
+        "title": "D.C. Office of the Attorney General: Complaint, D.C. v. NCPC, Dec. 17, 2026 (PDF)",
+        "url": "https://oag.dc.gov/sites/default/files/2026-12/Complaint_NCPC.pdf"
+      },
+      {
+        "title": "NCPC: Tentative Agenda, Dec. 31, 2026 Special Meeting (updated Dec. 14, 2026) (PDF)",
+        "url": "https://www.ncpc.gov/docs/Tentative_Agendas/TentativeAgenda_December312026.pdf"
+      },
+      {
+        "title": "NCPC: EEOB Exterior Beautification Project Synopsis, Dec. 2026 (PDF)",
+        "url": "https://www.ncpc.gov/files/projects/2026/8777_Eisenhower_Executive_Office_Building_Exterior_Beautification_Project_Project_Synopsis_Dec2026.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261217-late",
     "slot": "Late Check",
     "aired_at": "2026-12-17T23:00:00-06:00",
