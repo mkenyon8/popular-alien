@@ -1,5 +1,96 @@
 [
   {
+    "id": "20261218-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-18T17:30:00-06:00",
+    "headline": "House China committee chair John Moolenaar says Congress passed 'legislation banning Chinese vehicles from the United States'; H.R. 8730 does bar China-designed or -made motor vehicles starting Jan. 1, 2027, but includes Commerce Department security waivers, pre-2030 repair hardware carve-outs and a 15-year sunset",
+    "video_url": "",
+    "claim": "\"Today, the House again passed Select Committee on China Chairman John Moolenaar's legislation banning Chinese vehicles from the United States.\" — House Select Committee on the CCP press release for Rep. John Moolenaar (R-MI), Dec. 17, 2026",
+    "source_url": "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/html/BILLS-119hr8730eh.htm",
+    "record_title": "GovInfo: H.R. 8730 (Engrossed in House, with Dec. 16 Senate Amendments), Connected Vehicle Security Act of 2026",
+    "verdict": "Missing context",
+    "why": "Section 4(a)(1) of the Connected Vehicle Security Act of 2026 does prohibit, starting January 1, 2027, importing, manufacturing, selling, or reselling any motor vehicle primarily designed or manufactured in China (as well as Russia, Iran, or North Korea) or by a foreign entity of concern, alongside phased bans on covered connected-vehicle software (model year 2027) and connectivity hardware (January 1, 2030). However, calling it a blanket ban leaves out built-in exceptions and limits: Section 4(b) lets the Commerce Secretary issue general or specific authorizations when a vehicle, software, or hardware poses no undue national-security risk, Section 4(a)(3)(B) exempts pre-model-year-2030 repair and warranty connectivity hardware, and Section 12 terminates the prohibitions 15 years after enactment unless renewed.",
+    "what_would_change": "Enrolled statutory text signed into law without the Commerce Department authorization waiver or the 15-year sunset would support describing it as a blanket ban, while a presidential veto would keep the restrictions from taking effect.",
+    "outlet": "House Select Committee on the CCP (Rep. John Moolenaar), Dec. 17, 2026",
+    "outlet_url": "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos",
+    "script": "House Select Committee on China Chairman John Moolenaar celebrated final passage of the Connected Vehicle Security Act of 2026 by calling it legislation banning Chinese vehicles from the United States. We checked the text of H.R. 8730 on GovInfo, along with the two Senate amendments the House approved on December 17. Section 4(a)(1) really does sweep broadly: starting January 1, 2027, it bars importing, manufacturing, selling, or reselling any motor vehicle primarily designed or manufactured in China, Russia, Iran, or North Korea, or by a foreign entity of concern, and it phases in bans on covered connected-vehicle software for model year 2027 and connectivity hardware in 2030. What the headline leaves out are the escape hatches written into the same bill. Section 4(b) allows the Commerce Secretary to grant general or specific authorizations if a vehicle or component poses no undue national-security risk, Section 4(a)(3)(B) carves out repair and warranty hardware for pre-2030 vehicles, and Section 12 sunsets the entire ban after 15 years unless renewed. Verdict: Missing context.",
+    "read": "H.R. 8730, Sec. 4(a)(1)(B): \"On and after January 1, 2027... no person may sell, offer for sale, resell, introduce or deliver for introduction into interstate commerce, or import into the United States... any motor vehicle that is primarily designed or manufactured in a covered country or by a foreign entity of concern.\" Sec. 4(b)(1)(A) authorizes the Commerce Secretary to issue general or specific authorizations upon finding no undue national-security risk, and Sec. 12(a) terminates the Sec. 4(a) prohibitions 15 years after enactment unless renewed.",
+    "sources": [
+      {
+        "title": "House Select Committee on the CCP: House and Senate Pass Moolenaar's Ban on Chinese Autos (Dec. 17, 2026)",
+        "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos"
+      },
+      {
+        "title": "GovInfo: H.R. 8730 Engrossed in House (BILLS-119hr8730eh), Connected Vehicle Security Act of 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/html/BILLS-119hr8730eh.htm"
+      },
+      {
+        "title": "GovInfo: H.R. 8730 Engrossed Amendment Senate (BILLS-119hr8730eas, Dec. 16, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eas/html/BILLS-119hr8730eas.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261218-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-18T17:30:00-06:00",
+    "headline": "Fox News says DHS failed to review 740+ flagged Afghans from Biden's parole program and missed a parolee with a terrorism record; every figure matches DHS OIG report OIG-27-07, though the audit window ran through May 2026 and the 740+ ICE referrals sat unreviewed until August 2025, seven months into the Trump administration",
+    "video_url": "",
+    "claim": "\"DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG — Nearly 94,000 derogatory information indicators were flagged but just 2,950 cases referred for enforcement\" — Fox News, Dec. 18, 2026",
+    "source_url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
+    "record_url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-07-Dec26.pdf",
+    "record_title": "DHS Office of Inspector General Report OIG-27-07: DHS Did Not Consistently Vet Afghan Parolees, Took Limited Enforcement Action on Derogatory Information (Dec. 11, 2026)",
+    "verdict": "Missing context",
+    "why": "Every core number in Fox News's report matches DHS OIG report OIG-27-07: CBP's automated system flagged nearly 94,000 derogatory indicators on Afghan parolees from October 2021 through May 2026 and referred 2,950 cases to ICE and USCIS, more than 740 referrals to ICE Enforcement and Removal Operations dating back to July 2023 went unreviewed until OIG requested a meeting in August 2025, one parolee with a terrorism record sat on the Hotlist from February 2022 to September 2023 without further DHS action, and ICE removed 11 parolees between FY2021 and FY2025. However, framing the oversight breakdown strictly around a \"Biden program\" leaves out that the review period extended through May 2026 and those 740+ ICE referrals remained unreviewed until after August 21, 2025 — seven months into the Trump administration — and that OIG's report notes a single individual can generate multiple automated indicators.",
+    "what_would_change": "A supplemental DHS OIG breakdown showing unique individuals per administration or documenting that ICE reviewed the 740+ referrals before January 2025 would change the missing-context assessment.",
+    "outlet": "Fox News, Dec. 18, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
+    "script": "Fox News reported that DHS failed to review more than 740 flagged Afghans from the Biden-era parole program, that one parolee had a terrorism record, and that nearly 94,000 derogatory indicators yielded just 2,950 referrals for enforcement. We read the Inspector General's December 11 report, OIG-27-07, in full. Every headline number checks out: CBP flagged nearly 94,000 indicators, referred 2,950 cases to ICE and USCIS, ICE removed 11 parolees across fiscal years 2021 through 2025, one parolee with a terrorism record sat on the Hotlist from February 2022 to September 2023 without follow-up, and more than 740 referrals to ICE Enforcement and Removal Operations went unreviewed. What the framing leaves out is the timeline. The audit ran from October 2021 through May 2026, and OIG confirmed ICE did not review those 740-plus referrals until after August 21, 2025—seven months into the Trump administration—after auditors asked for a meeting. The report also notes that one person can trigger multiple automated indicators. Verdict: Missing context.",
+    "read": "DHS OIG-27-07 (Dec. 11, 2026), Highlights & Results: \"CBP identified nearly 94,000 derogatory information indicators on Afghan parolees from October 2021 through May 2026 and referred 2,950 cases to ICE and U.S. Citizenship and Immigration Services.\" \"An ICE ERO group... provided us with a spreadsheet showing more than 740 referrals dating back 2 years to July 2023. We confirmed that ERO did not review these referrals until after August 21, 2025, following our request to meet.\" \"We found an OAR/OAW parolee with a terrorism record who had been on the Hotlist from February 2022 to September 2023 without further DHS review or action.\"",
+    "sources": [
+      {
+        "title": "Fox News: DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG (Dec. 18, 2026)",
+        "url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig"
+      },
+      {
+        "title": "DHS OIG Report OIG-27-07: DHS Did Not Consistently Vet Afghan Parolees, Took Limited Enforcement Action on Derogatory Information (Dec. 11, 2026)",
+        "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-07-Dec26.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261218-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-18T17:30:00-06:00",
+    "headline": "CNN says a federal judge struck down the Trump policy holding ICE detainees at Guantanamo Bay, finding Congress's detention authority 'stops at the U.S. border' and DHS violated the Administrative Procedure Act after holding at least 227 detainees an average of a month; Judge Sparkle Sooknanan's 80-page opinion matches every holding, quote and figure",
+    "video_url": "",
+    "claim": "\"Judge Sparkle Sooknanan ruled that federal law did not give the Department of Homeland Security the power to use foreign locations for its immigration detention facilities... The judge also determined that DHS did not follow the proper regulatory steps, as dictated by the Administrative Procedure Act, in implementing the policy... According to Sooknana's opinion, at least 227 noncitizens in removal proceedings have been held there — spending, on average, a month in its detention facilities.\" — CNN Politics, Dec. 18, 2026",
+    "source_url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal",
+    "record_url": "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv1766-142",
+    "record_title": "U.S. District Court for the District of Columbia: Memorandum Opinion, Luna Gutierrez v. Mullin, No. 1:25-cv-01766 (Dec. 18, 2026)",
+    "verdict": "Matches record",
+    "why": "Judge Sparkle L. Sooknanan's 80-page Dec. 18, 2026 memorandum opinion in Luna Gutierrez v. Mullin matches every legal holding, quote, and statistic CNN reports: she held that for general-purpose immigration detention \"Congress conferred authority that stops at the U.S. border,\" ruled the policy arbitrary and capricious under the Administrative Procedure Act, and wrote that the record's deficiencies \"beg the question whether the Defendants treated detention at Guantanamo as an end in itself—because of, and not in spite of, its controversial reputation.\" Undisputed statistics cited in the opinion show 227 noncitizens were held at Guantanamo for a mean of about 31 days (median 23 days), and page 1 attributes \"accusations of torture and other human rights violations\" to critics calling for Guantanamo to be shuttered rather than stating a judicial finding.",
+    "what_would_change": "An appellate stay or reversal by the D.C. Circuit would alter the policy's legal fate, though it would not change the accuracy of CNN's reporting on the Dec. 18 district court opinion.",
+    "outlet": "CNN Politics, Dec. 18, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal",
+    "script": "CNN reported that U.S. District Judge Sparkle Sooknanan struck down the Trump administration's policy of holding ICE detainees at Guantanamo Bay, ruling that Congress's detention authority stops at the U.S. border, that DHS violated the Administrative Procedure Act, and that at least 227 noncitizens were held there for an average of about a month. We downloaded and read the full 80-page opinion in Luna Gutierrez v. Mullin from the District of Columbia federal docket. Every holding, direct quote, and statistic matches the court's text: the opinion cites undisputed government figures showing 227 noncitizens held for a mean of 31 days and a median of 23 days, finds the policy both exceeds statutory authority and is arbitrary and capricious, and includes the exact passage questioning whether officials treated Guantanamo detention as an end in itself. On page one, where DHS criticized her language, the opinion specifically notes that critics have called to shutter Guantanamo over accusations of torture and other human rights violations. Verdict: Matches record.",
+    "read": "Luna Gutierrez v. Mullin, No. 25-1766 (D.D.C. Dec. 18, 2026), Memo. Op.: \"When it comes to arranging for general-purpose places of detention, Congress conferred authority that stops at the U.S. border. Because the Guantanamo Detention Policy exceeds that authority, it is unlawful.\" \"Government does not contest that the mean length of detention for these noncitizens was about 31 days, and the median was 23 days\" across 227 noncitizens, and the record's deficiencies \"beg the question whether the Defendants treated detention at Guantanamo as an end in itself—because of, and not in spite of, its controversial reputation.\"",
+    "sources": [
+      {
+        "title": "CNN Politics: Judge strikes down Trump policy to hold ICE detainees in Guantanamo (Dec. 18, 2026)",
+        "url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal"
+      },
+      {
+        "title": "U.S. District Court for the District of Columbia: Memorandum Opinion, Luna Gutierrez v. Mullin, No. 1:25-cv-01766 (Dec. 18, 2026)",
+        "url": "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv1766-142"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261218-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-18T11:30:00-06:00",
