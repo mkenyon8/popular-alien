@@ -1,5 +1,100 @@
 [
   {
+    "id": "20261220-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-20T06:30:00-06:00",
+    "headline": "Politico says the Senate wrapped up votes for the year early Sunday leaving the annual defense bill behind after it failed to win 60 votes, threatening a 65-year streak; Senate Roll Call Vote 340 (56–42) and the Senate Daily Press adjournment log match every detail",
+    "video_url": "",
+    "claim": "\"Left behind after senators left town is the annual defense reauthorization bill, which remains caught in a stalemate between Democrats and the White House over the Iran war — threatening the 65-year streak for what is usually bipartisan must-pass legislation.\" — Politico, Dec. 20, 2026",
+    "source_url": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122",
+    "record_url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=119&session=2&vote=00340",
+    "record_title": "U.S. Senate Roll Call Vote No. 340, 119th Congress, 2nd Session (Cloture on the Motion to Proceed to S. 4784, FY2027 NDAA), Dec. 20, 2026",
+    "verdict": "Matches record",
+    "why": "U.S. Senate Roll Call Vote No. 340 shows that at 3:17 a.m. ET on Sunday, Dec. 20, 2026, the Senate rejected cloture on the motion to proceed to S. 4784, the FY2027 National Defense Authorization Act, by a 56–42 vote (with two senators not voting), four votes short of the required 60-vote three-fifths threshold. The Senate Daily Press floor log confirms the chamber adjourned at 4:24 a.m. with only pro forma sessions scheduled through Jan. 3, 2027, when the 119th Congress adjourns sine die. Congress has enacted an annual defense authorization bill every year since FY1962 (1961), making the uninterrupted run 65 years.",
+    "what_would_change": "If the Senate had invoked cloture on S. 4784 or scheduled further substantive legislative votes before the 119th Congress adjourns sine die on Jan. 3, 2027, the verdict would move to Contradicted.",
+    "outlet": "Politico, Dec. 20, 2026",
+    "outlet_url": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122",
+    "script": "Politico reported early Sunday that the Senate wrapped up its votes for the year and left the annual defense authorization bill behind after it failed to reach sixty votes, threatening a sixty-five-year streak. We checked the Senate's official roll call record and floor log. At three-seventeen a.m. Eastern on December twentieth, Roll Call Vote three-forty rejected cloture on the motion to proceed to S. 4784, the fiscal twenty twenty-seven NDAA, fifty-six to forty-two with two not voting, four short of the sixty votes required. Just over an hour later, at four-twenty-four a.m., the Senate adjourned with only pro forma sessions scheduled until the 119th Congress ends on January third. Congress has passed an annual defense authorization bill every year since nineteen sixty-one. Verdict: Matches record.",
+    "read": "U.S. Senate Roll Call Vote No. 340, 119th Congress, 2nd Session (Dec. 20, 2026, 03:17 AM): \"Question: On Cloture on the Motion to Proceed (Upon Reconsideration, Motion to Invoke Cloture on the Motion to Proceed to S. 4784) ... Required For Majority: 3/5 ... Vote Result: Cloture on the Motion to Proceed Rejected ... Vote Counts: YEAs 56 NAYs 42 Not Voting 2.\" U.S. Senate Daily Press, Dec. 20, 2026: \"4:24 a.m. The Senate adjourned. ... Following the pro forma on Sunday January 3rd, the Senate will stand adjourned Sine Die.\"",
+    "sources": [
+      {
+        "title": "Politico: Senate wraps up votes for the year, leaving defense bill behind, Dec. 20, 2026",
+        "url": "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122"
+      },
+      {
+        "title": "U.S. Senate Roll Call Vote No. 340 (119th Congress, 2nd Session): Cloture on S. 4784 (FY2027 NDAA), Dec. 20, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=119&session=2&vote=00340"
+      },
+      {
+        "title": "U.S. Senate Daily Press: Floor Log for Saturday, Dec. 19 – Sunday, Dec. 20, 2026",
+        "url": "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261220-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-20T06:30:00-06:00",
+    "headline": "Fox News says Executive Order 13848 gives the attorney general and DHS secretary 45 days after ODNI's election-interference assessment 'to advise the president on sanctions or other countermeasures'; Section 1(b) of the order explicitly excludes sanctions from their report and assigns sanctions recommendations to State and Treasury",
+    "video_url": "",
+    "claim": "\"After receiving the assessment, the attorney general and the Homeland Security secretary have another 45 days to determine whether foreign actors targeted election or campaign infrastructure and to advise the president on sanctions or other countermeasures.\" — Fox News, Dec. 19, 2026",
+    "source_url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
+    "record_url": "https://www.federalregister.gov/documents/2018/09/14/2018-20203/imposing-certain-sanctions-in-the-event-of-foreign-interference-in-a-united-states-election",
+    "record_title": "Executive Order 13848, Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election (83 FR 46843, signed Sept. 12, 2018; continued by Notice of Aug. 31, 2026, 91 FR 56547)",
+    "verdict": "Contradicted",
+    "why": "Section 1(b) of Executive Order 13848 does give the Attorney General and the Secretary of Homeland Security 45 days after receiving the DNI's assessment to evaluate foreign interference targeting election or campaign infrastructure and recommend remedial actions. However, Section 1(b) explicitly carves sanctions out of that report, stating it covers remedial actions 'other than the sanctions described in sections 2 and 3 of this order.' Under Sections 3(a) and 3(b), imposing sanctions and jointly preparing sanctions recommendations for the President are assigned to the Secretary of the Treasury and the Secretary of State after both the DNI assessment and the AG/DHS report are transmitted.",
+    "what_would_change": "If an amended version of Executive Order 13848 reassigned sanctions recommendations to the Attorney General and Homeland Security Secretary's 45-day Section 1(b) report, the verdict would move to Matches record.",
+    "outlet": "Fox News, Dec. 19, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
+    "script": "Reporting on the intelligence community's classified 2026 midterm interference assessment, Fox News wrote that Executive Order 13848 gives the attorney general and the Homeland Security secretary forty-five days to determine whether foreign actors targeted election or campaign infrastructure and to advise the president on sanctions or other countermeasures. We read Executive Order 13848 in the Federal Register. Section 1(b) does give Justice and Homeland Security forty-five days to evaluate infrastructure targeting and recommend remedial actions, but it explicitly excludes sanctions, specifying remedial actions other than the sanctions described in sections two and three. Under Section 3(b), advising the president on additional sanctions is the joint job of the secretaries of State and Treasury, not the forty-five-day Justice and DHS report. Verdict: Contradicted.",
+    "read": "Executive Order 13848, 83 FR 46843 (Sept. 12, 2018), Sec. 1(b) & Sec. 3(b): \"Within 45 days of receiving the assessment and information described in section 1(a) of this order, the Attorney General and the Secretary of Homeland Security ... shall deliver to the President ... a report evaluating ... the extent to which any foreign interference that targeted election infrastructure materially affected the security or integrity of that infrastructure ... The report shall also include updates and recommendations, when appropriate, regarding remedial actions to be taken by the United States Government, other than the sanctions described in sections 2 and 3 of this order. ... Sec. 3(b) the Secretary of State and the Secretary of the Treasury, in consultation with the heads of other appropriate agencies, shall jointly prepare a recommendation for the President as to whether additional sanctions against foreign persons may be appropriate.\"",
+    "sources": [
+      {
+        "title": "Fox News: US intelligence completes 2026 midterm assessment, sends classified report to Trump, Dec. 19, 2026",
+        "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
+      },
+      {
+        "title": "Federal Register: Executive Order 13848 — Imposing Certain Sanctions in the Event of Foreign Interference in a United States Election (83 FR 46843), Sept. 14, 2018",
+        "url": "https://www.federalregister.gov/documents/2018/09/14/2018-20203/imposing-certain-sanctions-in-the-event-of-foreign-interference-in-a-united-states-election"
+      },
+      {
+        "title": "Federal Register: Continuation of the National Emergency With Respect to Foreign Interference in or Undermining Public Confidence in United States Elections (91 FR 56547), Sept. 2, 2026",
+        "url": "https://www.federalregister.gov/documents/2026/09/02/2026-18046/continuation-of-the-national-emergency-with-respect-to-foreign-interference-in-or-undermining-public"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261220-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-20T06:30:00-06:00",
+    "headline": "CNN says Democrats' 2026 gains produced 'the largest House majority for either side since 1992'; the U.S. House Historian's party-division record lists 260 Democrats to 175 Republicans for the incoming 120th Congress, surpassing every majority since the 267-seat 102nd Congress that sat through 1992",
+    "video_url": "",
+    "claim": "\"Those dramatic advances helped the party forge the largest House majority for either side since 1992.\" — Ronald Brownstein, CNN Politics, Dec. 20, 2026",
+    "source_url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
+    "record_url": "https://history.house.gov/Institution/Party-Divisions/Party-Divisions/",
+    "record_title": "Office of the Historian, U.S. House of Representatives, Party Divisions of the House of Representatives, 1789 to Present",
+    "verdict": "Matches record",
+    "why": "The U.S. House Historian's official Party Divisions table records 260 Democrats and 175 Republicans for the incoming 120th Congress (2027–2029). That exceeds every House majority elected since 1992 — including the 258-seat Democratic majority of the 103rd Congress (elected in 1992), the 257-seat Democratic majority of the 111th Congress (2009–2011), and the 247-seat Republican majority of the 114th Congress (2015–2017). The last larger House majority was the 267-seat Democratic majority of the 102nd Congress (1991–1993), which sat through 1992.",
+    "what_would_change": "If recounts, vacancies, or revised official House Clerk tallies reduced Democrats' incoming 120th Congress seat count below 258 (the 103rd Congress majority elected in 1992), the verdict would move to Contradicted.",
+    "outlet": "CNN Politics, Dec. 20, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
+    "script": "In a December twentieth analysis, CNN Politics wrote that Democrats' midterm gains produced the largest House majority for either side since nineteen ninety-two. We checked the official Party Divisions table maintained by the Office of the Historian of the U.S. House of Representatives. For the incoming 120th Congress, the record lists two hundred sixty Democrats and one hundred seventy-five Republicans. That tops every House majority in the past three decades — including the two hundred fifty-eight seats Democrats won in nineteen ninety-two, their two hundred fifty-seven seats in two thousand eight, and Republicans' two hundred forty-seven seats in two thousand fourteen — making it the largest since the two hundred sixty-seven-seat Democratic majority of the 102nd Congress that sat through nineteen ninety-two. Verdict: Matches record.",
+    "read": "Office of the Historian, U.S. House of Representatives, Party Divisions of the House of Representatives, 1789 to Present: \"102nd (1991–1993): 267 Democrats, 167 Republicans, 1 Independent | 103rd (1993–1995): 258 Democrats, 176 Republicans, 1 Independent | 111th (2009–2011): 257 Democrats, 178 Republicans | 114th (2015–2017): 188 Democrats, 247 Republicans | 120th (2027–2029): 260 Democrats, 175 Republicans.\"",
+    "sources": [
+      {
+        "title": "CNN Politics: Trump Country Democrats will change the House — and the party, Dec. 20, 2026",
+        "url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election"
+      },
+      {
+        "title": "Office of the Historian, U.S. House of Representatives: Party Divisions of the House of Representatives, 1789 to Present",
+        "url": "https://history.house.gov/Institution/Party-Divisions/Party-Divisions/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261219-late",
     "slot": "Late Check",
     "aired_at": "2026-12-19T23:00:00-06:00",
