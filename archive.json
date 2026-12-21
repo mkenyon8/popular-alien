@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261221-evening",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-21T17:30:00-06:00",
+    "headline": "CBS News says HHS's proposed rule would give some families with a married stay-at-home parent child care subsidies, with states given 'the option' to offer them; the Federal Register text confirms the eligibility terms and state option, though the citizenship requirement applies to all families, not only married ones",
+    "video_url": "",
+    "claim": "\"The Health and Human Services Department's proposed rule change would make some families eligible for Child Care and Development Fund Program, which states receive in block grants to subsidize childcare for working parents, with no new funding provided. It would require married parents to be U.S. citizens or 'qualified aliens,' and one parent must work at least 35 hours a week. The program provides, on average, over $8,000 in benefits per child annually. The family income cannot exceed 85% of the state median income and assets cannot exceed $1 million. Parents with children under 13 would be eligible. ... States would be given the option to accept the block grants and offer the stay-at-home parent subsidies.\" — CBS News, Dec. 21, 2026",
+    "source_url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
+    "record_url": "https://www.federalregister.gov/public-inspection/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund",
+    "record_title": "Federal Register Public Inspection: HHS/ACF Notice of Proposed Rulemaking, 'Reducing Bureaucracy and Burden in the Child Care and Development Fund' (RIN 0970-AD29, scheduled for publication Dec. 22, 2026)",
+    "verdict": "Missing context",
+    "why": "The proposed rule posted for Federal Register public inspection confirms most of CBS's account: it creates a new 'parent-based child care' category letting one married parent receive CCDF assistance to care for their own child while a spouse works at least 35 hours a week; the proposed definition of categories of care lists parent-based child care 'at Lead Agency option,' and HHS says the rule 'does not require any state to adopt' it. The rule also restates the statutory limits CBS cites — child under 13, family income not exceeding 85 percent of state median income, assets not exceeding $1,000,000 — and puts the annual average CCDF subsidy at $8,280, with no new appropriation proposed. However, CBS says the rule 'would require married parents to be U.S. citizens or \"qualified aliens\"'; proposed § 98.5(a)(2) applies that status requirement to the child and each parent in any family receiving CCDF, not only to married parents, and separately imposes a five-year waiting period on qualified aliens.",
+    "what_would_change": "If CBS's wording had made clear that the citizenship or qualified-alien requirement for parents applies to all CCDF families rather than only married parents, the verdict would move to Matches record. If the final rule text required every state to offer parent-based child care, or set different work-hour, income, asset, or age limits, the verdict would move to Contradicted.",
+    "outlet": "CBS News, Dec. 21, 2026",
+    "outlet_url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
+    "script": "CBS News reported Monday that a Health and Human Services proposed rule would make some families with a married stay-at-home parent eligible for Child Care and Development Fund subsidies, with no new funding, that one parent must work at least thirty-five hours a week, that the program pays on average over eight thousand dollars per child a year, and that states would have the option to offer the stay-at-home subsidies. We checked the proposed rule posted for Federal Register public inspection. It creates a parent-based child care category for a married parent whose spouse works at least thirty-five hours a week, lists that category at the option of the state agency, restates the income, asset, and under-thirteen limits CBS cited, and puts the average annual subsidy at eight thousand two hundred eighty dollars. Missing context, however: CBS says the rule would require married parents to be citizens or qualified aliens, but that proposed requirement applies to the child and each parent in any family receiving the subsidy, not only married parents.",
+    "read": "NPRM 'Reducing Bureaucracy and Burden in the Child Care and Development Fund' (public inspection, scheduled for FR publication 12/22/2026), preamble: 'The NPRM creates the option for a new category of care, parent-based child care, that will allow one married parent to receive CCDF assistance to care for their own child, while a spouse works at least 35 hours per week.' Proposed § 98.1: 'Categories of care means center-based child care, family child care, in-home care, and at Lead Agency option, parent-based child care.' § 98.5 discussion: child must 'Be under 13 years of age; Reside with a family whose income does not exceed 85 percent of the State median income ... and whose family assets do not exceed $1,000,000.' 'HHS is proposing to add a new eligibility requirement at § 98.5(a)(2) that requires both the child and parent(s) be a U.S. Citizen, a United States National, or a qualified alien to receive CCDF benefits.' '... the annual average subsidy amount of $8,280.' HHS press release, Dec. 21, 2026: 'The proposed rule does not require any state to adopt the PBCC category.'",
+    "sources": [
+      {
+        "title": "CBS News: Trump administration would give childcare subsidies to some married stay-at-home parents, Dec. 21, 2026",
+        "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/"
+      },
+      {
+        "title": "Federal Register Public Inspection: Reducing Bureaucracy and Burden in the Child Care and Development Fund (Proposed Rule, RIN 0970-AD29)",
+        "url": "https://www.federalregister.gov/public-inspection/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund"
+      },
+      {
+        "title": "Federal Register Public Inspection PDF: Reducing Bureaucracy and Burden in the Child Care and Development Fund (2026-26074)",
+        "url": "https://public-inspection.federalregister.gov/2026-26074.pdf"
+      },
+      {
+        "title": "HHS Press Release: HHS Announces Proposed Reforms to Empower Parents, Strengthen Program Integrity, and Reduce Burden in the Child Care and Development Fund, Dec. 21, 2026",
+        "url": "https://www.hhs.gov/press-room/hhs-announces-proposed-reforms-empower-parents-strengthen-program-integrity-reduce-burden-child-care-development-fund.html"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-evening-fox",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-21T17:30:00-06:00",
+    "headline": "Fox News says Treasury finalized a FinCEN rule paying whistleblowers 10% to 30% of collected penalties, with cash rewards expected to begin in June 2027; Treasury's release and FinCEN's final rule text match the reward range, timeline, and rule details",
+    "video_url": "",
+    "claim": "\"The Treasury Department is preparing to start paying cash rewards in June 2027 to whistleblowers who help expose fraud, sanctions evasion and other illicit finance ... Under the final rule being issued Monday, eligible tipsters can receive 10% to 30% of collected monetary penalties when their information leads to a successful enforcement action.\" — Fox News, Dec. 21, 2026",
+    "source_url": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june",
+    "record_url": "https://home.treasury.gov/news/press-releases/sb0719",
+    "record_title": "U.S. Department of the Treasury: 'Treasury Takes Final Step to Begin Whistleblower Awards' (Dec. 21, 2026), with FinCEN Final Rule 'Whistleblower Incentives and Protections' (RIN 1506-AB57) and Treasury Fact Sheet",
+    "verdict": "Matches record",
+    "why": "Treasury's Dec. 21, 2026 release confirms FinCEN issued a final rule to operationalize whistleblower payouts for tips related to fraud, sanctions violations, and other illicit finance, says 'FinCEN expects to begin issuing payouts in June 2027,' and lists 'Awards of 10 to 30 percent of collected monetary penalties for individuals whose tip leads to a successful enforcement action by Treasury or the Department of Justice.' FinCEN's final rule text, linked from the release, sets the same 10-to-30 percent range and makes the rule effective 30 days after Federal Register publication. The other details Fox reported from a draft of the rule also appear in the final text: a presumption of the 30 percent maximum when 30 percent of collected sanctions is $15 million or less, FinCEN's decision not to exclude money collected by the U.S. Victims of State Sponsored Terrorism Fund, no amnesty or immunity, a 120-day waiting period for certain officers and compliance staff, appeals to a U.S. Court of Appeals within 30 days, and estimated operating costs of about $1.8 million in the first year and $1.6 million annually thereafter.",
+    "what_would_change": "If Treasury's release or FinCEN's final rule set a different award range, a different expected payout start date, or dropped the provisions Fox described, the verdict would move to Contradicted. If the final rule as published in the Federal Register differed materially from the text Treasury posted, the verdict would be revisited.",
+    "outlet": "Fox News, Dec. 21, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june",
+    "script": "Fox News reported Monday that the Treasury Department is preparing to start paying cash rewards in June twenty twenty-seven to whistleblowers who help expose fraud, sanctions evasion, and other illicit finance, and that under the final rule issued that day, eligible tipsters can receive ten to thirty percent of collected monetary penalties when their information leads to a successful enforcement action. We checked Treasury's December twenty-first release, its fact sheet, and FinCEN's final rule text. Treasury says FinCEN issued the final rule and expects to begin issuing payouts in June twenty twenty-seven, and it lists awards of ten to thirty percent of collected monetary penalties for individuals whose tip leads to a successful enforcement action by Treasury or the Justice Department. The final rule also includes the details Fox described, including a presumption of the thirty percent maximum for smaller cases, no amnesty for tipsters, and a one-hundred-twenty-day waiting period for certain compliance staff. The report matches the record.",
+    "read": "Treasury press release sb0719 (Dec. 21, 2026): 'Today, the U.S. Department of the Treasury's Financial Crimes Enforcement Network (FinCEN) issued a final rule that will operationalize payouts for eligible whistleblower tips related to fraud, sanctions violations, and other illicit finance.' 'FinCEN expects to begin issuing payouts in June 2027.' 'Awards of 10 to 30 percent of collected monetary penalties for individuals whose tip leads to a successful enforcement action by Treasury or the Department of Justice.' FinCEN Final Rule, DATES: 'The rule is effective [INSERT DATE 30 DAYS AFTER DATE OF PUBLICATION IN THE FEDERAL REGISTER].' '... when 30 percent of the monetary sanctions collected in any covered action or related action(s), in aggregate, is $15 million or less, there is a presumption the award payment to the whistleblower ... will be the maximum allowed: 30 percent.' 'FinCEN will not exclude monies collected by the VSSTF from the definition of monetary sanctions.' 'the Whistleblower Program does not provide amnesty or immunity.' '... approximately $1.8 million in the first year and approximately $1.6 million each year thereafter.'",
+    "sources": [
+      {
+        "title": "Fox News: Treasury whistleblower payouts for busting fraudsters expected to begin this June, Dec. 21, 2026",
+        "url": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june"
+      },
+      {
+        "title": "U.S. Department of the Treasury: Treasury Takes Final Step to Begin Whistleblower Awards, Dec. 21, 2026",
+        "url": "https://home.treasury.gov/news/press-releases/sb0719"
+      },
+      {
+        "title": "FinCEN: Final Rule, Whistleblower Incentives and Protections (RIN 1506-AB57)",
+        "url": "https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf"
+      },
+      {
+        "title": "U.S. Department of the Treasury: Treasury Whistleblower Awards Fact Sheet",
+        "url": "https://home.treasury.gov/system/files/136/TreasuryWhistleblowerAwardsFactSheet.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-evening-cnn",
+    "slot": "Evening Check",
+    "aired_at": "2026-12-21T17:30:00-06:00",
+    "headline": "CNN says senators left Washington without voting on Trump's national cyber director pick Kirsten Davies after the Homeland Security Committee advanced her earlier this month; the Senate Executive Calendar still lists her nomination as reported by that committee on Dec. 15 and awaiting a floor vote",
+    "video_url": "",
+    "claim": "\"Senators have left Washington without voting on several of President Donald Trump's nominees, including Kirsten Davies — the president's pick for the top White House cybersecurity job — whose confirmation now hinges on a Democratic-controlled Congress. The Senate Homeland Security Committee advanced Davies' nomination earlier this month.\" — CNN Politics, Dec. 21, 2026",
+    "source_url": "https://www.cnn.com/2026/12/21/politics/kirsten-davies-cyber-director-senate-nomination",
+    "record_url": "https://www.senate.gov/legislative/LIS/executive_calendar/xcalv.pdf",
+    "record_title": "U.S. Senate Executive Calendar (prepared for Thursday, Dec. 24, 2026): Calendar No. 1132, PN1516-1, Kirsten Davies to be National Cyber Director",
+    "verdict": "Matches record",
+    "why": "The Senate Executive Calendar prepared for Dec. 24, 2026 lists Calendar No. 1132, nomination PN1516-1, 'Kirsten Davies, of Tennessee, to be National Cyber Director, vice Sean Cairncross,' marked 'Dec 15, 2026 Reported by Mr. Paul, Committee on Homeland Security and Governmental Affairs, without printed report.' Her continued placement on the Executive Calendar shows the full Senate had not confirmed her when senators left town, matching CNN's report that the Homeland Security Committee advanced her earlier this month and that no floor vote followed. The calendar also still lists Matthew Zandi's EEOC nomination, which CNN noted was among the nominees left unconfirmed.",
+    "what_would_change": "If the Senate Executive Calendar or the Senate's nomination records showed Davies had been confirmed, withdrawn, or returned to the president before the recess, or that a committee other than Homeland Security and Governmental Affairs had reported her on a different date, the verdict would move to Contradicted.",
+    "outlet": "CNN Politics, Dec. 21, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/21/politics/kirsten-davies-cyber-director-senate-nomination",
+    "script": "CNN Politics reported Monday that senators left Washington without voting on several of President Trump's nominees, including Kirsten Davies, his pick for national cyber director, the top White House cybersecurity job, and that the Senate Homeland Security Committee advanced her nomination earlier this month. We checked the Senate Executive Calendar prepared for December twenty-fourth. It lists calendar number eleven thirty-two, Kirsten Davies of Tennessee, to be National Cyber Director, vice Sean Cairncross, reported on December fifteenth by Senator Paul for the Committee on Homeland Security and Governmental Affairs, without a printed report. Because she remains on the Executive Calendar, the full Senate had not confirmed her before the recess. The calendar also still lists Matthew Zandi's nomination to the Equal Employment Opportunity Commission, another nominee CNN said was left unconfirmed. The report matches the record.",
+    "read": "Senate Executive Calendar (for Thursday, December 24, 2026), Executive Office of the President: '1132 | 1516-1 | Kirsten Davies, of Tennessee, to be National Cyber Director, vice Sean Cairncross. | Dec 15, 2026 Reported by Mr. Paul, Committee on Homeland Security and Governmental Affairs, without printed report.' Equal Employment Opportunity Commission: '1111 | 1430-10 | Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission ... Dec 10, 2026 Reported by Mr. Cassidy.'",
+    "sources": [
+      {
+        "title": "CNN Politics: Senators left town without confirming Trump's pick for top cybersecurity job. Her fate now hinges on Democrats, Dec. 21, 2026",
+        "url": "https://www.cnn.com/2026/12/21/politics/kirsten-davies-cyber-director-senate-nomination"
+      },
+      {
+        "title": "U.S. Senate: Executive Calendar (PDF), prepared for Dec. 24, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/executive_calendar/xcalv.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261221-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-21T11:30:00-06:00",
