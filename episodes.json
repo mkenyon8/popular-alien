@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261220-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-20T23:00:00-06:00",
+    "headline": "The White House says the 119th Congress's 80 Article III confirmations meant the Senate filled 'more judicial vacancies than at any point since at least 1977'; U.S. Courts archives show the 118th Congress confirmed 141 judges, the 117th confirmed at least 87, and Trump's own 115th confirmed at least 84",
+    "video_url": "",
+    "claim": "\"This includes 80 Article III judges, including 14 Circuit Court judges. Judicial nominations were processed and confirmed at the fastest pace since President Reagan, with the Senate filling more judicial vacancies than at any point since at least 1977 and bringing the number of outstanding judicial vacancies to its lowest level in nearly half a century.\" — The White House, Dec. 20, 2026",
+    "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+    "record_url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2024/12/confirmations",
+    "record_title": "Administrative Office of the U.S. Courts, Judicial Confirmations Archive (December 2024, December 2022, and December 2018) and Vacancy Summary for December 2026",
+    "verdict": "Contradicted",
+    "why": "Official Administrative Office of the U.S. Courts archives contradict the claim that 80 Article III confirmations in the 119th Congress meant the Senate filled more judicial vacancies than at any point since 1977. The immediately preceding 118th Congress confirmed 141 federal judges through Dec. 31, 2024 (including 17 appellate judges), the 117th Congress had already confirmed 87 by Dec. 1, 2022 (including 25 appellate judges), and Trump's own 115th Congress had confirmed 84 by Dec. 1, 2018 (including 29 appellate judges). U.S. Courts' Dec. 20, 2026 Vacancy Summary does show a very low remaining vacancy count of 17 out of 890 authorized judgeships with zero appellate vacancies, reflecting fewer open seats at the start of Trump's second term rather than a record volume of confirmations.",
+    "what_would_change": "If the Administrative Office of the U.S. Courts' confirmation archives showed fewer than 80 judicial confirmations in every Congress since 1977, or if the White House had claimed a record low remaining vacancy rate rather than filling more vacancies than at any point since 1977, the verdict would move to Missing context or Matches record.",
+    "outlet": "The White House, Dec. 20, 2026",
+    "outlet_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+    "script": "In a December twentieth press release celebrating the close of the one hundred nineteenth Congress, the White House touted eighty Article Three judicial confirmations, claiming the Senate filled more judicial vacancies than at any point since at least nineteen seventy-seven. We checked the official confirmation archives kept by the Administrative Office of the U.S. Courts. Those records show the immediately preceding one hundred eighteenth Congress confirmed one hundred forty-one federal judges through December thirty-first, twenty twenty-four, the one hundred seventeenth Congress had already confirmed eighty-seven by December first, twenty twenty-two, and Trump's own one hundred fifteenth Congress had confirmed eighty-four by December first, twenty eighteen. U.S. Courts data as of December twentieth, twenty twenty-six does show remaining vacancies are very low at seventeen out of eight hundred ninety judgeships with zero appeals court openings, but that reflects fewer inherited vacancies, not a record number of seats filled. Verdict: Contradicted.",
+    "read": "Administrative Office of the U.S. Courts, Judicial Confirmations Archive & Vacancy Summary: Dec. 31, 2024 (118th Congress): \"Total Confirmations: 141\" (17 U.S. Court of Appeals); Dec. 1, 2022 (117th Congress): 87 confirmations (25 U.S. Court of Appeals); Dec. 1, 2018 (115th Congress): 84 confirmations (29 U.S. Court of Appeals). Vacancy Summary for December 2026 (Updated Dec. 20, 2026): \"Total: 890 Authorized Judgeships, 17 Vacancies (0 US Court of Appeals, 17 US District Courts), 2 Nominees Pending.\"",
+    "sources": [
+      {
+        "title": "The White House: President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories, Dec. 20, 2026",
+        "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/"
+      },
+      {
+        "title": "Administrative Office of the U.S. Courts: Judicial Confirmations for December 2024 (118th Congress, 141 confirmations)",
+        "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2024/12/confirmations"
+      },
+      {
+        "title": "Administrative Office of the U.S. Courts: Vacancy Summary for December 2026 (Updated Dec. 20, 2026)",
+        "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/12/summary"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261220-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-20T23:00:00-06:00",
+    "headline": "Fox News says the Senate confirmed Nicole Saphier as U.S. surgeon general overnight in a 50–47 vote as part of a 103-nominee en bloc slate; Senate Roll Call Vote 331 and the Dec. 19–20 floor log match every detail",
+    "video_url": "",
+    "claim": "\"The Senate confirmed Nicole Saphier as U.S. surgeon general overnight, advancing President Donald Trump’s pick in a 50-47 vote as Republicans raced to clear nominees before the current Congress expires. Saphier, a radiologist and former Fox News contributor, was swept through as part of a massive slate of 103 Trump nominees confirmed all at once.\" — Fox News, Dec. 20, 2026",
+    "source_url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
+    "record_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm",
+    "record_title": "U.S. Senate Roll Call Vote 331 (119th Congress, 2nd Session), Confirmation: En Bloc Nominations Provided for Under the Provisions of S. Res. 979, Dec. 20, 2026",
+    "verdict": "Matches record",
+    "why": "Official U.S. Senate Roll Call Vote 331, taken at 12:46 a.m. ET on Sunday, Dec. 20, 2026, confirms the en bloc nominations package under S. Res. 979 by a 50–47 vote with 3 senators not voting. The roll call record lists exactly 103 Presidential Nomination numbers, including PN963, which the Senate's Dec. 19–20 floor activity log identifies as Nicole Saphier of New Jersey to be Medical Director in the Regular Corps of the Public Health Service and Surgeon General of the Public Health Service for a four-year term.",
+    "what_would_change": "If Senate Roll Call Vote 331 had recorded a different vote margin, a different number of nominees in the S. Res. 979 package, or omitted PN963 from the en bloc vote, the verdict would move to Contradicted or Missing context.",
+    "outlet": "Fox News, Dec. 20, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
+    "script": "Fox News reported Sunday that the Senate confirmed Dr. Nicole Saphier as U.S. surgeon general overnight in a fifty to forty-seven vote as part of a one hundred three nominee slate confirmed all at once. We checked U.S. Senate Roll Call Vote three thirty-one and the Senate floor activity log. At twelve forty-six a.m. Eastern on December twentieth, twenty twenty-six, the Senate voted fifty yeas to forty-seven nays with three not voting to confirm the en bloc nominations package under Senate Resolution nine seventy-nine. The official roll call lists exactly one hundred three nomination numbers, including P N nine sixty-three for Nicole Saphier of New Jersey to serve a four-year term as Surgeon General of the Public Health Service. Verdict: Matches record.",
+    "read": "U.S. Senate Roll Call Vote 331 (119th Congress, 2nd Session, Dec. 20, 2026, 12:46 AM): \"Question: On the Nomination (Confirmation: En Bloc Nominations Provided for Under the Provisions of S. Res. 979) ... Vote Result: Nomination Confirmed ... YEAs 50, NAYs 47, Not Voting 3\" (103 unique PN entries including PN963). Senate Floor Activity (Dec. 19–20, 2026): \"PN963: Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service ... and to be Surgeon General of the Public Health Service for a term of four years -- Confirmed by the Senate by Yea-Nay Vote. 50 - 47. Record Vote Number: 331.\"",
+    "sources": [
+      {
+        "title": "Fox News: Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks, Dec. 20, 2026",
+        "url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks"
+      },
+      {
+        "title": "U.S. Senate: Roll Call Vote 331 (119th Congress, 2nd Session), Dec. 20, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm"
+      },
+      {
+        "title": "U.S. Senate: Senate Floor Activity, Dec. 19–20, 2026",
+        "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261220-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-20T23:00:00-06:00",
+    "headline": "CNN quotes incoming Senate Armed Services Chair Jack Reed saying Trump 'must come to the Congress to get authorization' before military action in Cuba; the War Powers Resolution requires prior consultation 'in every possible instance' but also sets a 48-hour notice and 60-day clock for unauthorized deployments",
+    "video_url": "",
+    "claim": "\"The president of the United States, if he is contemplating military action, must come to the Congress to get authorization ... There is no imminent threat from Cuba. There is no need to put troops in there in a moment’s notice, Congress must be consulted. If he fails to do that, he’s violating my view of the Constitution.\" — Sen. Jack Reed, quoted by CNN Politics, Dec. 20, 2026",
+    "source_url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
+    "record_url": "https://uscode.house.gov/us/usc/t50/s1541/",
+    "record_title": "War Powers Resolution, 50 U.S.C. §§ 1541–1544 (Pub. L. 93-148)",
+    "verdict": "Missing context",
+    "why": "Under 50 U.S.C. § 1541(c) and § 1542 of the War Powers Resolution, the president is directed to consult with Congress 'in every possible instance' before introducing U.S. forces into hostilities, and Congress declares that Commander-in-Chief powers to do so are exercised only pursuant to a declaration of war, specific statutory authorization, or an attack on the United States or its armed forces. However, the same statute in 50 U.S.C. §§ 1543–1544 separately establishes a 48-hour post-deployment reporting requirement and a 60-day window (extendable by 30 days) before unauthorized forces must be withdrawn, and administrations of both parties have long asserted Article II authority for limited operations without prior congressional approval. Neither Reed's quote nor CNN's report explains that statutory 60-day framework or the longstanding executive-legislative dispute over unilateral uses of force.",
+    "what_would_change": "If Reed or CNN had noted both the War Powers Resolution's prior-consultation mandate and its 48-hour reporting and 60-day unauthorized-deployment framework alongside the longstanding Article I versus Article II dispute, the verdict would move to Matches record.",
+    "outlet": "CNN Politics, Dec. 20, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
+    "script": "CNN Politics reported Sunday on incoming Senate Armed Services Chairman Jack Reed's warning that President Trump must come to Congress to get authorization and consult lawmakers before any military action in Cuba, saying failure to do so violates Reed's view of the Constitution. We checked the War Powers Resolution in Title Fifty of the U.S. Code. Section fifteen forty-two does direct the president in every possible instance to consult Congress before introducing forces into hostilities, and section fifteen forty-one says presidential power to do so rests on a war declaration, statutory authorization, or an attack on the United States. What is left out of both Reed's quote and CNN's report is that sections fifteen forty-three and fifteen forty-four separately set a forty-eight-hour post-deployment notice rule and a sixty-day clock for unauthorized operations, and presidents of both parties have long claimed Article Two authority for limited strikes without prior congressional approval. Verdict: Missing context.",
+    "read": "50 U.S.C. § 1541(c): \"The constitutional powers of the President as Commander-in-Chief to introduce United States Armed Forces into hostilities ... are exercised only pursuant to (1) a declaration of war, (2) specific statutory authorization, or (3) a national emergency created by attack upon the United States, its territories or possessions, or its armed forces.\" 50 U.S.C. § 1542: \"The President in every possible instance shall consult with Congress before introducing United States Armed Forces into hostilities...\" 50 U.S.C. § 1544(b): \"Within sixty calendar days after a report is submitted or is required to be submitted pursuant to section 1543(a)(1) of this title, whichever is earlier, the President shall terminate any use of United States Armed Forces with respect to which such report was submitted...\"",
+    "sources": [
+      {
+        "title": "CNN Politics: Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba, Dec. 20, 2026",
+        "url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba"
+      },
+      {
+        "title": "U.S. Code: 50 U.S.C. § 1541 — War Powers Resolution, Purpose and policy",
+        "url": "https://uscode.house.gov/us/usc/t50/s1541/"
+      },
+      {
+        "title": "U.S. Code: 50 U.S.C. § 1542 & § 1544 — Consultation and Congressional action",
+        "url": "https://uscode.house.gov/us/usc/t50/s1542/"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261220-midday",
     "slot": "Midday Check",
     "aired_at": "2026-12-20T11:30:00-06:00",
