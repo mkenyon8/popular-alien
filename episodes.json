@@ -1,5 +1,108 @@
 [
   {
+    "id": "20261221-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-21T11:30:00-06:00",
+    "headline": "AgriNews says Congress sent President Trump a new five-year farm bill after the Senate passed it 88–9 on Dec. 18 and the House cleared it 376–43 a week earlier, including year-round E15 fuel sales; Congress.gov's record for H.R. 11270 matches every vote, date, and provision",
+    "video_url": "",
+    "claim": "\"The Senate passed the legislation 88-9 on Dec. 18, a week after the House approved it 376-43. It marks the first time since 2018 that both chambers have cleared a new farm bill. ... Provisions in the legislation include: Year-round E15 fuel sales.\" — AgriNews, Dec. 20, 2026",
+    "source_url": "https://www.agrinews-pubs.com/business/2026/12/21/new-farm-bill-reaches-finish-line/",
+    "record_url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+    "record_title": "Congress.gov, H.R. 11270 — Farm, Food, and National Security Act of 2026 (119th Congress, House Roll Call 355 & Senate Record Vote 317)",
+    "verdict": "Matches record",
+    "why": "Congress.gov's official legislative record for H.R. 11270 (the Farm, Food, and National Security Act of 2026) confirms that the House passed the bill 376–43 on Dec. 11, 2026 (Roll Call Vote 355), the Senate passed it without amendment 88–9 on Dec. 18, 2026 (Record Vote 317), and it was presented to President Trump that same day. The Congressional Research Service summary confirms the bill reauthorizes USDA farm, nutrition, conservation, and trade programs through fiscal year 2031 — the first full five-year farm bill cleared since the 2018 farm bill — and explicitly allows year-round sales of E15 ethanol-blended fuel.",
+    "what_would_change": "If Congress.gov's official action log showed different House or Senate vote totals or dates for H.R. 11270, if the bill had not been presented to the president, or if the CRS bill summary showed year-round E15 sales or the five-year FY2031 reauthorization had been removed before passage, the verdict would move to Missing context or Contradicted.",
+    "outlet": "AgriNews, Dec. 20, 2026",
+    "outlet_url": "https://www.agrinews-pubs.com/business/2026/12/21/new-farm-bill-reaches-finish-line/",
+    "script": "AgriNews reported that Congress sent President Trump the first new five-year farm bill since twenty eighteen, with the Senate passing the measure eighty-eight to nine on December eighteenth, a week after the House approved it three seventy-six to forty-three, and that the package includes year-round E-fifteen fuel sales. We checked the official legislative record for House Resolution eleven thousand two seventy, the Farm, Food, and National Security Act of twenty twenty-six, on Congress dot gov. The House passed the bill three seventy-six to forty-three on December eleventh under Roll Call Vote three fifty-five, the Senate passed it without amendment eighty-eight to nine on December eighteenth under Record Vote three seventeen, and it was presented to the president that same day. The Congressional Research Service summary confirms it reauthorizes USDA programs through fiscal year twenty thirty-one and allows year-round E-fifteen sales. The report matches the record.",
+    "read": "Congress.gov, H.R. 11270 (119th Congress): Passed House 12/11/2026, 'On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355)'; Passed Senate 12/18/2026, 'Passed Senate without amendment by Yea-Nay Vote. 88 - 9. Record Vote Number: 317'; Latest Action: '12/18/2026 Presented to President.' CRS Summary: 'This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs ... allows for the year-round sale of E15 (an ethanol and gasoline fuel blend).'",
+    "sources": [
+      {
+        "title": "AgriNews: New farm bill reaches finish line, Dec. 20, 2026",
+        "url": "https://www.agrinews-pubs.com/business/2026/12/21/new-farm-bill-reaches-finish-line/"
+      },
+      {
+        "title": "Congress.gov: H.R. 11270 — Farm, Food, and National Security Act of 2026 (119th Congress)",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+      },
+      {
+        "title": "Congress.gov: House Roll Call Vote 355 (119th Congress, 2nd Session), Dec. 11, 2026",
+        "url": "https://www.congress.gov/votes/house/119-2/355"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-21T11:30:00-06:00",
+    "headline": "Fox News says the Senate halted EEOC nominee Matt Zandi early Sunday by withdrawing his cloture motion by unanimous consent, leaving two seats vacant on the five-member panel; Congress.gov's PN1430-10 log and the EEOC's commission roster match every detail",
+    "video_url": "",
+    "claim": "\"By unanimous consent, lawmakers withdrew the cloture motion on Zandi, who serves as chief of staff at the DOJ’s Civil Rights Division. ... Trump tapped Zandi last month for one of two vacancies created after the president ousted two Democratic commissioners from the five-member panel. Zandi was left out of a broader package of 103 lower-level, nonjudicial nominees that the Senate cleared early Sunday under streamlined confirmation rules. The outcome keeps two seats empty and leaves the agency with just two Republicans and a lone Democrat.\" — Fox News, Dec. 21, 2026",
+    "source_url": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
+    "record_url": "https://www.congress.gov/nomination/119th-congress/1430/10",
+    "record_title": "Congress.gov, PN1430-10 — Nomination of Matthew Zandi for Equal Employment Opportunity Commission (119th Congress) & EEOC Commission Roster",
+    "verdict": "Matches record",
+    "why": "Congress.gov's official nomination log for PN1430-10 confirms that President Trump submitted Matthew Zandi's nomination to the EEOC on Nov. 9, 2026 for the seat formerly held by Jocelyn Samuels, that the HELP Committee held his hearing on Dec. 2 and reported him favorably on Dec. 10, and that after cloture was presented on Dec. 17, the Senate withdrew the cloture motion by unanimous consent on Dec. 20, 2026 without holding a confirmation vote. Unlike the 103 en bloc nominees confirmed early Sunday under Senate Roll Call Vote 331, Zandi was left unconfirmed. The EEOC's official Commission page confirms the five-member panel has three seated commissioners — Chair Andrea R. Lucas, Brittany Bull Panuccio, and Kalpana Kotagal — and two vacant seats.",
+    "what_would_change": "If Congress.gov showed the Senate had voted on cloture or confirmed PN1430-10, if Zandi had been included in the Dec. 20 en bloc confirmation slate, or if the EEOC's official roster listed more than three seated commissioners, the verdict would move to Contradicted.",
+    "outlet": "Fox News, Dec. 21, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
+    "script": "Fox News reported Monday that the Senate halted President Trump's nomination of Matt Zandi to the Equal Employment Opportunity Commission early Sunday by withdrawing his cloture motion by unanimous consent, leaving him out of the one hundred three nominee en bloc package and keeping two seats vacant on the five-member panel. We checked Congress dot gov's official nomination record for P-N fourteen thirty dash ten and the EEOC's commission roster. The Senate received Zandi's nomination on November ninth, held his committee hearing on December second, presented a cloture motion on December seventeenth, and withdrew that cloture motion by unanimous consent on December twentieth without a confirmation vote. The EEOC's official roster confirms three seated commissioners — Chair Andrea Lucas, Brittany Bull Panuccio, and Kalpana Kotagal — alongside two vacancies. The report matches the record.",
+    "read": "Congress.gov, PN1430-10 (119th Congress): 'Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission for a term expiring July 1, 2031, vice Jocelyn Samuels, term expired.' Date Received: 11/09/2026. Actions: '12/17/2026 Cloture motion presented in Senate'; '12/20/2026 Cloture motion withdrawn by unanimous consent in Senate.' EEOC Commission Roster (eeoc.gov/commission): 'Andrea R. Lucas, Chair; Kalpana Kotagal, Commissioner; Brittany Bull Panuccio, Commissioner; (vacant); (vacant).'",
+    "sources": [
+      {
+        "title": "Fox News: Senate blocks Trump EEOC pick Matt Zandi after pregnancy rights uproar, Dec. 21, 2026",
+        "url": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi"
+      },
+      {
+        "title": "Congress.gov: PN1430-10 — Nomination of Matthew Zandi for Equal Employment Opportunity Commission (119th Congress)",
+        "url": "https://www.congress.gov/nomination/119th-congress/1430/10"
+      },
+      {
+        "title": "U.S. Equal Employment Opportunity Commission: The Commission and the General Counsel",
+        "url": "https://www.eeoc.gov/commission"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-21T11:30:00-06:00",
+    "headline": "CNN says Trump's 2017 ethics order blocked appointees from lobbying their agencies 'during his administration' and that he revoked Biden's rules in 2025 without adopting new ones; Federal Register records confirm the 2021 and 2025 revocations, though Trump's 2017 order imposed a five-year agency ban and federal post-employment statutes still apply",
+    "video_url": "",
+    "claim": "\"After his inauguration in 2017, Trump issued an executive order aimed at fulfilling his pledge to clean up Washington. It effectively blocked his appointees from lobbying their agencies or the White House during his administration; he also banned them from ever lobbying for foreign governments. On his way out of office four years later, Trump revoked those rules; President Joe Biden – like some other presidents before him – soon issued his own restrictions on revolving-door behavior. As he began his second term, though, Trump dismissed the Biden rules – and this time, declined to adopt new lobbying restrictions of his own.\" — CNN Politics, Dec. 21, 2026",
+    "source_url": "https://www.cnn.com/2026/12/21/politics/trump-staffers-lobbyists-revolving-door-invs",
+    "record_url": "https://www.federalregister.gov/documents/2017/02/03/2017-02450/ethics-commitments-by-executive-branch-appointees",
+    "record_title": "Federal Register: Executive Orders 13770 (Jan. 28, 2017), 13983 (Jan. 19, 2021), and 14148 (Jan. 20, 2025)",
+    "verdict": "Missing context",
+    "why": "Federal Register records confirm CNN's core timeline: Executive Order 13770 (Jan. 28, 2017) imposed a lifetime foreign-government lobbying ban and barred appointees from lobbying covered executive branch officials for the remainder of the administration; Executive Order 13983 (Jan. 19, 2021) revoked EO 13770 at the end of Trump's first term; and Executive Order 14148 (Jan. 20, 2025) revoked President Biden's Executive Order 13989 without issuing a replacement ethics pledge. However, CNN's summary understates the duration of Trump's 2017 agency restriction: Paragraph 1 of EO 13770 actually barred appointees from lobbying their former agency for five years after departure — extending past his administration rather than only 'during his administration' — and Paragraph 2 incorporated statutory cooling-off rules under 18 U.S.C. § 207 that remain legally binding on former senior officials even without an executive-order pledge.",
+    "what_would_change": "If EO 13770 had limited its former-agency lobbying ban strictly to the duration of Trump's term rather than five years post-departure, or if CNN's legal summary had directly cited the continuing statutory bars in 18 U.S.C. § 207 alongside the revoked executive orders, the verdict would move to Matches record.",
+    "outlet": "CNN Politics, Dec. 21, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/21/politics/trump-staffers-lobbyists-revolving-door-invs",
+    "script": "CNN Politics reported Monday that President Trump's twenty seventeen ethics executive order blocked appointees from lobbying their agencies or the White House during his administration and banned foreign-government lobbying, that he revoked those rules on his way out in twenty twenty-one, and that he rescinded Joe Biden's ethics order in twenty twenty-five without adopting new restrictions. We checked the Federal Register. Executive Order thirteen seven seventy from January twenty-eighth, twenty seventeen did include the lifetime foreign-government ban and a remainder-of-administration bar on lobbying covered executive branch officials, Executive Order thirteen nine eighty-three revoked it on January nineteenth, twenty twenty-one, and Executive Order fourteen one forty-eight revoked Biden's Executive Order thirteen nine eighty-nine on January twentieth, twenty twenty-five with no replacement pledge. Missing context, however: Paragraph one of Trump's twenty seventeen order actually barred appointees from lobbying their former agency for five full years after leaving — beyond his administration — and federal post-employment statutes under Title Eighteen, Section two oh seven remain in force even without an executive order.",
+    "read": "EO 13770 (82 FR 9333, Jan. 28, 2017), Sec. 1: '1. I will not, within 5 years after the termination of my employment as an appointee in any executive agency in which I am appointed to serve, engage in lobbying activities with respect to that agency. ... 3. ... not to engage in lobbying activities with respect to any covered executive branch official or non-career Senior Executive Service appointee for the remainder of the Administration. 4. I will not, at any time ... engage in any activity on behalf of any foreign government or foreign political party which ... would require me to register under [FARA].' EO 13983 (86 FR 6835, Jan. 19, 2021): 'Executive Order 13770 of January 28, 2017 ... is hereby revoked.' EO 14148 (90 FR 8237, Jan. 20, 2025), Sec. 2(e): revokes 'Executive Order 13989 of January 20, 2021 (Ethics Commitments by Executive Branch Personnel).'",
+    "sources": [
+      {
+        "title": "CNN Politics: Trump vowed to drain the swamp. But dozens of his ex-staffers are cashing in as lobbyists, Dec. 21, 2026",
+        "url": "https://www.cnn.com/2026/12/21/politics/trump-staffers-lobbyists-revolving-door-invs"
+      },
+      {
+        "title": "Federal Register: Executive Order 13770 — Ethics Commitments by Executive Branch Appointees (82 FR 9333, Jan. 28, 2017)",
+        "url": "https://www.federalregister.gov/documents/2017/02/03/2017-02450/ethics-commitments-by-executive-branch-appointees"
+      },
+      {
+        "title": "Federal Register: Executive Order 13983 — Revocation of Executive Order 13770 (86 FR 6835, Jan. 19, 2021)",
+        "url": "https://www.federalregister.gov/documents/2021/01/25/2021-01713/revocation-of-executive-order-13770"
+      },
+      {
+        "title": "Federal Register: Executive Order 14148 — Initial Rescissions of Harmful Executive Orders and Actions (90 FR 8237, Jan. 20, 2025)",
+        "url": "https://www.federalregister.gov/documents/2025/01/28/2025-01901/initial-rescissions-of-harmful-executive-orders-and-actions"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261220-late",
     "slot": "Late Check",
     "aired_at": "2026-12-20T23:00:00-06:00",
