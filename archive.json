@@ -1,5 +1,104 @@
 [
   {
+    "id": "20261222-morning",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-22T06:30:00-06:00",
+    "headline": "AP says a federal appeals court dismissed the Trump administration's lawsuit over Mary Peltola's Alaska Senate win, 'granting the government's request'; the 9th Circuit's order dismisses the appeal as moot but denies the government's request to erase the lower court's ruling against it",
+    "video_url": "",
+    "claim": "\"A federal appeals court has dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola's win in Alaska's U.S. Senate race, granting the government's request after it said the legal action had become moot.\" — Associated Press, via The Seattle Times, Dec. 21, 2026",
+    "source_url": "https://www.seattletimes.com/nation-world/nation/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/",
+    "record_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf",
+    "record_title": "U.S. Court of Appeals for the Ninth Circuit, Order, United States v. State of Alaska, No. 26-7304 (Dkt. 44.1), Dec. 21, 2026",
+    "verdict": "Missing context",
+    "why": "The Ninth Circuit's two-page order says 'This appeal is dismissed as moot,' so the court did end the case on the ground the government raised. But what it dismissed was the government's appeal: the lawsuit itself had already been dismissed by the district court on Nov. 1, 2026. The order also denies the government's request to vacate that Nov. 1 ruling, so the request was granted only in part, a point AP's story reports further down.",
+    "what_would_change": "If a later Ninth Circuit order vacated the district court's Nov. 1 ruling, or if the record showed the lawsuit was still pending in the district court when the appeal was dismissed, the verdict would move to Matches record.",
+    "outlet": "Associated Press, via The Seattle Times, Dec. 21, 2026",
+    "outlet_url": "https://www.seattletimes.com/nation-world/nation/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/",
+    "script": "The Associated Press reported Monday that a federal appeals court dismissed a Trump administration lawsuit that sought to halt certification of Democrat Mary Peltola's win in Alaska's U.S. Senate race, granting the government's request after it said the case had become moot. We read the Ninth Circuit's two-page order. It says, quote, this appeal is dismissed as moot. But the lawsuit itself had already been thrown out by a district court on November first. What ended Monday was the government's appeal. And the government had also asked the judges to erase that earlier ruling. The order denies that request, so the lower court's decision stands. The A.P. story does report that denial further down. Verdict: Missing context.",
+    "read": "Ninth Circuit order, No. 26-7304, Dec. 21, 2026: \"This appeal is dismissed as moot. ... Appellant's request that this court vacate the district court's November 1, 2026 order is denied. ... Appellees' request that this court issue an order to show cause regarding sanctions, set forth in the motion for summary affirmance, is denied. All pending motions are denied as moot. DISMISSED.\"",
+    "sources": [
+      {
+        "title": "AP via The Seattle Times: Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race, Dec. 21, 2026",
+        "url": "https://www.seattletimes.com/nation-world/nation/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/"
+      },
+      {
+        "title": "Ninth Circuit order, United States v. State of Alaska, No. 26-7304, Dec. 21, 2026",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf"
+      },
+      {
+        "title": "UPI: Court refuses to vacate ruling against DOJ in Alaska election case, Dec. 22, 2026",
+        "url": "https://www.upi.com/Top_News/US/2026/12/22/appeals-court-Trump-ruling-Alaska-lawsuit/5331797928930/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261222-morning-fox",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-22T06:30:00-06:00",
+    "headline": "Fox News says the State Department revoked the visas of nine people from Belize, Jamaica, Panama and Trinidad and Tobago under Section 212(a)(3)(C) over alleged Chinese Communist Party ties; the department's Dec. 21 statement matches the names, countries and legal authority, but publishes no evidence for its accusations",
+    "video_url": "",
+    "claim": "\"The State Department announced on Monday it has revoked the visas of nine former Latin American officials and current business executives who allegedly helped the Chinese Communist Party undermine U.S. national security interests in the Western Hemisphere. ... The revocations were issued under Section 212(a)(3)(C) of the Immigration and Nationality Act\" — Fox News, Dec. 22, 2026",
+    "source_url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+    "record_url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere",
+    "record_title": "U.S. Department of State, Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere, Statement by Secretary Marco Rubio, Dec. 21, 2026",
+    "verdict": "Matches record",
+    "why": "The State Department's Dec. 21 statement names nine people whose visas were revoked: one from Belize, one from Jamaica, five from Panama and two from Trinidad and Tobago, and it cites Section 212(a)(3)(C), as Fox reports. One small difference is that the statement describes Brian Dabideen as an acting, not former, magistrate official, which Fox also notes lower in its story. The match covers the announcement only: the statement offers no evidence for its accusations, and Fox reports that former Trinidad and Tobago minister Fitzgerald Hinds denies the bribery allegation.",
+    "what_would_change": "If the State Department amended its list, withdrew a revocation or cited a different legal authority, the verdict would move to Missing context or Contradicted. Published evidence or court findings would be needed to judge the underlying accusations.",
+    "outlet": "Fox News, Dec. 22, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+    "script": "Fox News reported that the State Department revoked the visas of nine former Latin American officials and current business executives who allegedly helped the Chinese Communist Party undermine U.S. national security interests. We checked the department's own statement, dated December twenty-first. It names nine people: one from Belize, one from Jamaica, five from Panama, and two from Trinidad and Tobago. It cites the same section of immigration law Fox does. So the announcement matches. But the statement does not publish evidence for its accusations, and Fox reports that one of those named, former Trinidad and Tobago national security minister Fitzgerald Hinds, denies the bribery allegation. We checked what was announced, not whether the accusations are true. Verdict: Matches record.",
+    "read": "State Department, Dec. 21, 2026: \"The Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party (CCP) to undermine America's national security interests in our hemisphere. ... These actions are taken under Section 212(a)(3)(C) of the INA, which generally bars entry to those whose entry or proposed activities have potentially serious adverse U.S. foreign policy consequences.\"",
+    "sources": [
+      {
+        "title": "Fox News: State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security, Dec. 22, 2026",
+        "url": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china"
+      },
+      {
+        "title": "U.S. Department of State: Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere, Dec. 21, 2026",
+        "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/12/additional-visa-restrictions-to-protect-u-s-interests-from-ccp-coercion-and-corruption-in-our-hemisphere"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261222-morning-cnn",
+    "slot": "Morning Check",
+    "aired_at": "2026-12-22T06:30:00-06:00",
+    "headline": "CNN says the House's 331-0 chip export bill targets 'specifically China, Cuba, Iran, Russia and North Korea'; Roll Call 382 confirms the vote, but S. 6088's text covers every country on the U.S. arms-embargo list, including Belarus and Venezuela, plus Hong Kong and Macau",
+    "video_url": "",
+    "claim": "\"The measure passed 331-0. ... The legislation intends to make it far tougher for US companies to export the most advanced AI chips to foreign adversaries, specifically China, Cuba, Iran, Russia and North Korea.\" — CNN Politics, Dec. 21, 2026",
+    "source_url": "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed",
+    "record_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "record_title": "S. 6088, Export Controls Modernization Act of 2026, enrolled bill (GovInfo), and House Roll Call Vote 382, Dec. 21, 2026",
+    "verdict": "Missing context",
+    "why": "House Roll Call 382 records S. 6088 passing 331-0 on Dec. 21, with 101 members not voting, so the vote count matches. The country list is incomplete: Section 2 of the enrolled bill defines 'country of concern' as any country in Country Group D:5 of the export regulations or otherwise under a comprehensive arms embargo, including Hong Kong and Macau. Group D:5 includes the five countries CNN names, but also others such as Belarus, Burma, Venezuela, Iraq and Nicaragua.",
+    "what_would_change": "If the enrolled text limited its chip license requirement to China, Cuba, Iran, Russia and North Korea, the verdict would move to Matches record. If the official roll call were corrected to show a different tally, it would move toward Contradicted.",
+    "outlet": "CNN Politics, Dec. 21, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed",
+    "script": "CNN reported Monday that the House passed a chip export bill three hundred thirty-one to zero, and said it aims to make it far tougher to export the most advanced A.I. chips to foreign adversaries, specifically China, Cuba, Iran, Russia and North Korea. We checked the House roll call and the final text of the bill, S. sixty eighty-eight. The vote matches: three hundred thirty-one to zero, with one hundred one members not voting. But the country list is longer than CNN's. The bill covers every country on the export regulations' arms-embargo list, and it adds Hong Kong and Macau. That list includes all five countries CNN named, plus others such as Belarus, Burma, Venezuela, Iraq and Nicaragua. Verdict: Missing context.",
+    "read": "S. 6088 (enrolled), Sec. 2: \"The term 'country of concern' means any foreign country listed in Country Group D:5 under Supplement No. 1 to part 740 of the Export Administration Regulations on the date of the enactment of this section or otherwise subject to a comprehensive arms embargo, including the Hong Kong and Macau Special Administrative Regions.\" House Roll Call 382, S 6088, Dec. 21, 2026: Passed, yeas 331, nays 0, not voting 101.",
+    "sources": [
+      {
+        "title": "CNN Politics: House approves bill to crack down on chip smuggling amid Nvidia probe, Dec. 21, 2026",
+        "url": "https://www.cnn.com/2026/12/21/politics/chip-smuggling-bill-passed"
+      },
+      {
+        "title": "S. 6088, Export Controls Modernization Act of 2026, enrolled bill",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+      },
+      {
+        "title": "House Roll Call Vote 382, Dec. 21, 2026",
+        "url": "https://clerk.house.gov/evs/2026/roll382.xml"
+      },
+      {
+        "title": "Export Administration Regulations, Supplement No. 1 to Part 740, Country Groups",
+        "url": "https://www.law.cornell.edu/cfr/text/15/appendix-Supplement_No_1_to_part_740"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261221-late",
     "slot": "Late Check",
     "aired_at": "2026-12-21T23:00:00-06:00",
