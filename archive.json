@@ -1,5 +1,96 @@
 [
   {
+    "id": "20261221-late",
+    "slot": "Late Check",
+    "aired_at": "2026-12-21T23:00:00-06:00",
+    "headline": "AFP, citing the Washington Post, says GSA agreed to sell the Red Cross headquarters complex to Trump's library foundation for $25 million, 'less than a quarter' of its assessed value; D.C.'s assessment roll values the federally owned block at $111.8 million, and federal law says the government 'shall retain ownership' of the Red Cross's permanent headquarters",
+    "video_url": "",
+    "claim": "\"The Post said the General Services Administration (GSA), which manages federal real estate, agreed to sell the three-building complex to Trump's library foundation for $25 million, in a deal expected to close within 90 days. The report added that the sale price represents less than a quarter of the property's assessed value, and that no other bidders or offers were considered publicly for the lot, which takes up an entire city block near the White House.\" — AFP, via Yahoo News, Dec. 21, 2026",
+    "source_url": "https://www.yahoo.com/news/politics/articles/us-govt-deal-sell-red-032401448.html",
+    "record_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/MapServer/53/query?where=SSL+LIKE+%270172%25%27&outFields=SSL,PREMISEADD,OWNERNAME,NEWLAND,NEWIMPR,NEWTOTAL&returnGeometry=false&f=json",
+    "record_title": "DC Office of Tax and Revenue assessment roll via DC GIS (Square 0172, Lot 0800, 1730 E St NW, owner United States of America) and 36 U.S.C. § 300108, Buildings (American National Red Cross)",
+    "verdict": "Matches record",
+    "why": "The District of Columbia's official assessment roll lists Square 0172, Lot 0800 at 1730 E St NW, owned by the United States of America, with a total assessed value of $111,808,380, so a $25 million price is about 22% of the assessment, matching 'less than a quarter.' Federal law, 36 U.S.C. § 300108(a), also states that 'The United States Government shall retain ownership of the corporation's permanent headquarters' on square 172, which is the basis of the Red Cross's statement, quoted in the same report, that it sees 'no legal basis' for a GSA sale. The purchase agreement itself has not been made public, so the reported terms beyond price and assessment cannot be checked against the contract.",
+    "what_would_change": "If D.C.'s assessment records showed a total value for the Red Cross block of $100 million or less, or if the published sale agreement showed a price other than $25 million, the verdict would move to Missing context or Contradicted.",
+    "outlet": "AFP, via Yahoo News, Dec. 21, 2026",
+    "outlet_url": "https://www.yahoo.com/news/politics/articles/us-govt-deal-sell-red-032401448.html",
+    "script": "Agence France-Presse reported Monday, citing the Washington Post, that the General Services Administration agreed to sell the American Red Cross headquarters complex, a full city block near the White House, to President Trump's library foundation for twenty-five million dollars, a price less than a quarter of the property's assessed value. We checked the District of Columbia's official property assessment records. They list the block at seventeen thirty E Street Northwest, owned by the United States of America, with a total assessed value of about one hundred eleven point eight million dollars. Twenty-five million dollars is about twenty-two percent of that, so less than a quarter matches. Federal law also says the United States government shall retain ownership of the Red Cross's permanent headquarters on that square, which is why the Red Cross says it sees no legal basis for a sale. The sale agreement itself has not been released. Verdict: Matches record.",
+    "read": "DC Office of Tax and Revenue assessment data (DC GIS): \"SSL: 0172 0800 ... PREMISEADD: 1730 E ST NW WASHINGTON DC 20006, OWNERNAME: UNITED STATES OF AMERICA, NEWLAND: 78,509,920, NEWIMPR: 33,298,460, NEWTOTAL: 111,808,380.\" 36 U.S.C. § 300108(a): \"The United States Government shall retain ownership of the corporation's permanent headquarters, comprised of buildings erected on square 172 in the District of Columbia.\"",
+    "sources": [
+      {
+        "title": "AFP via Yahoo News: US govt deal would sell Red Cross HQ to Trump foundation: Washington Post, Dec. 21, 2026",
+        "url": "https://www.yahoo.com/news/politics/articles/us-govt-deal-sell-red-032401448.html"
+      },
+      {
+        "title": "DC Office of Tax and Revenue assessment roll (DC GIS), Square 0172 Lot 0800",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/MapServer/53/query?where=SSL+LIKE+%270172%25%27&outFields=SSL,PREMISEADD,OWNERNAME,NEWLAND,NEWIMPR,NEWTOTAL&returnGeometry=false&f=json"
+      },
+      {
+        "title": "36 U.S.C. § 300108, Buildings (American National Red Cross)",
+        "url": "https://www.law.cornell.edu/uscode/text/36/300108"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-late-fox",
+    "slot": "Late Check",
+    "aired_at": "2026-12-21T23:00:00-06:00",
+    "headline": "Fox News quotes Lauren Boebert saying the House Ethics Committee probe of her is 'closed' and has 'been closed since December 10th'; the committee's Dec. 10 statement says it 'did not find any evidence supporting the allegations' and 'considers this matter closed'",
+    "video_url": "",
+    "claim": "\"Boebert also dismissed questions Monday about whether her resignation was intended to shut down a House Ethics Committee investigation into her. 'No. It's done. It's closed. It's been closed since December 10th,' she said.\" — Fox News, Dec. 21, 2026",
+    "source_url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+    "record_url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lauren-boebert/",
+    "record_title": "House Committee on Ethics, Statement of the Chairman and Ranking Member Regarding Representative Lauren Boebert, Dec. 10, 2026",
+    "verdict": "Matches record",
+    "why": "The House Ethics Committee's official statement dated Dec. 10, 2026, says it opened an investigation into allegations about Representative Boebert, 'engaged in preliminary fact finding,' and 'did not find any evidence supporting the allegations of misconduct.' It concludes: 'The Committee considers this matter closed.' That matches Boebert's statement, as quoted by Fox News, that the matter was closed and had been closed since December 10th.",
+    "what_would_change": "If the Ethics Committee released a later statement or report reopening the Boebert matter after Dec. 10, 2026, or if its Dec. 10 statement did not declare the matter closed, the verdict would move to Contradicted or Missing context.",
+    "outlet": "Fox News, Dec. 21, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+    "script": "Fox News reported Monday that Representative Lauren Boebert of Colorado resigned from Congress effective immediately, and quoted her dismissing questions about whether she left to shut down a House Ethics Committee investigation. She said, quote, No. It's done. It's closed. It's been closed since December tenth. We checked the Ethics Committee's own statement, dated December tenth, twenty twenty-six. The committee said it opened an investigation into the allegations, engaged in preliminary fact finding, and did not find any evidence supporting the allegations of misconduct. It concluded, quote, The Committee considers this matter closed. Verdict: Matches record.",
+    "read": "House Committee on Ethics, Dec. 10, 2026: \"The Committee, pursuant to Committee Rule 18(a), determined to open an investigation into these allegations. The Committee engaged in preliminary fact finding in this matter and did not find any evidence supporting the allegations of misconduct. ... The Committee considers this matter closed.\"",
+    "sources": [
+      {
+        "title": "Fox News: Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts, Dec. 21, 2026",
+        "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts"
+      },
+      {
+        "title": "House Committee on Ethics: Statement Regarding Representative Lauren Boebert, Dec. 10, 2026",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lauren-boebert/"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261221-late-cnn",
+    "slot": "Late Check",
+    "aired_at": "2026-12-21T23:00:00-06:00",
+    "headline": "CNN says Rep. Kelly Morrison, named by Gov.-elect Amy Klobuchar to fill her Senate seat, will hold the office 'until a special election is held in November 2027'; Minnesota law sets a Senate-vacancy special election at the next November election, which in 2027 falls on Nov. 2",
+    "video_url": "",
+    "claim": "\"Morrison, the 3rd District congresswoman who was first elected in 2024 and won a second term in November, will hold the office until a special election is held in November 2027.\" — CNN, Dec. 21, 2026",
+    "source_url": "https://www.cnn.com/2026/12/21/politics/klobuchar-names-kelly-morrison-to-replace-her-in-us-senate",
+    "record_url": "https://www.revisor.mn.gov/statutes/cite/204D.28",
+    "record_title": "Minnesota Statutes 2026, Section 204D.28, United States Senate Vacancy; Manner of Filling",
+    "verdict": "Matches record",
+    "why": "Minnesota Statutes section 204D.28 requires that a U.S. Senate vacancy be filled for the remainder of the term by a special election at 'the next November election,' defined to include 'the first Tuesday after the first Monday in November of odd-numbered years,' unless the vacancy occurs less than 11 weeks before the preceding regular state primary. A vacancy created when Klobuchar resigns to become governor in January 2027 falls well before that cutoff, so the special election would be Nov. 2, 2027. Subdivision 11 allows the governor to make a temporary appointment, with the appointee holding office 'until a successor is elected and qualified,' matching CNN's description of Morrison's tenure.",
+    "what_would_change": "If Minnesota law scheduled the Senate special election at a different time, such as with the 2028 general election, or if the vacancy occurred too late to qualify for the November 2027 election, the verdict would move to Contradicted or Missing context.",
+    "outlet": "CNN, Dec. 21, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/21/politics/klobuchar-names-kelly-morrison-to-replace-her-in-us-senate",
+    "script": "CNN reported Monday that Minnesota Governor-elect Amy Klobuchar will appoint Representative Kelly Morrison to fill her U.S. Senate seat, and that Morrison will hold the office until a special election is held in November twenty twenty-seven. We checked Minnesota law on filling U.S. Senate vacancies, section two hundred four D point twenty-eight of the Minnesota Statutes. It requires a special election at the next November election, which includes the first Tuesday after the first Monday in November of odd-numbered years, unless the vacancy comes less than eleven weeks before the preceding state primary. A vacancy created when Klobuchar resigns in January twenty twenty-seven falls well before that cutoff, so the special election would be November second, twenty twenty-seven. The same law lets the governor make a temporary appointment, with the appointee serving until a successor is elected and qualified. Verdict: Matches record.",
+    "read": "Minn. Stat. § 204D.28: Subd. 4: \"'November election' means: (a) the state general election in even-numbered years; or (b) the first Tuesday after the first Monday in November of odd-numbered years.\" Subd. 6: \"The special election shall be held at the next November election if the vacancy occurs at least 11 weeks before the regular state primary preceding that election.\" Subd. 11: \"The governor may make a temporary appointment to fill any vacancy. An appointee shall hold office until a successor is elected and qualified at a special election...\"",
+    "sources": [
+      {
+        "title": "CNN Politics: Klobuchar names Kelly Morrison to replace her in US Senate, Dec. 21, 2026",
+        "url": "https://www.cnn.com/2026/12/21/politics/klobuchar-names-kelly-morrison-to-replace-her-in-us-senate"
+      },
+      {
+        "title": "Minnesota Statutes 2026, Section 204D.28, United States Senate Vacancy; Manner of Filling",
+        "url": "https://www.revisor.mn.gov/statutes/cite/204D.28"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261221-evening",
     "slot": "Evening Check",
     "aired_at": "2026-12-21T17:30:00-06:00",
