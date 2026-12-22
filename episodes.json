@@ -1,5 +1,116 @@
 [
   {
+    "id": "20261222-midday",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-22T11:30:00-06:00",
+    "headline": "Yahoo Finance says consumer confidence took its 'largest monthly drop since 2020'; the Conference Board confirms a 10.2-point fall to 92.2 in December, but its August 2021 report first showed a bigger 11.3-point drop, later revised to 9.9",
+    "video_url": "",
+    "claim": "\"the largest decline since the pandemic shutdown in April 2020\" — Kevin Gordon, head of macro research at the Schwab Center for Financial Research, quoted by Yahoo Finance under the headline \"Consumer confidence plunges in largest monthly drop since 2020,\" Dec. 22, 2026",
+    "source_url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
+    "record_url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+    "record_title": "The Conference Board, US Consumer Confidence Retreated in December, Dec. 22, 2026",
+    "verdict": "Missing context",
+    "why": "The Conference Board's Dec. 22 release confirms the index fell 10.2 points, from 102.4 to 92.2, but it does not rank the drop. In August 2021 the board first reported a larger fall, from 125.1 to 113.8, or 11.3 points; its next release put August 2021 at 115.2, which shrinks that drop to 9.9. So the 'since 2020' ranking depends on using revised 2021 figures, and December's number is itself labeled preliminary.",
+    "what_would_change": "A Conference Board statement or its full revised data series ranking December's decline as the largest since 2020 would move this to Matches record. A revision shrinking December's drop below 9.9 points would move it toward Contradicted.",
+    "outlet": "Yahoo Finance, Dec. 22, 2026",
+    "outlet_url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
+    "script": "Yahoo Finance reported Tuesday that consumer confidence took its largest monthly drop since 2020, quoting Kevin Gordon of the Schwab Center for Financial Research. We checked the Conference Board, which publishes the index. The drop is real. The index fell ten point two points in December, to ninety-two point two. But the board's release does not rank it. And in August 2021, the board first reported a bigger fall, eleven point three points. A month later it revised that August figure up, which cuts the 2021 drop to nine point nine. So the headline works with revised numbers, but not with the numbers first reported. December's figure is also preliminary, and could be revised too. Verdict: Missing context.",
+    "read": "The Conference Board, Dec. 22, 2026: \"The Conference Board Consumer Confidence Index declined by 10.2 points to 92.2 (1985=100) in December, down from 102.4 in November. ... The survey period for this month's preliminary results was December 1-16.\"",
+    "sources": [
+      {
+        "title": "Yahoo Finance: Consumer confidence plunges in largest monthly drop since 2020, Dec. 22, 2026",
+        "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html"
+      },
+      {
+        "title": "The Conference Board: US Consumer Confidence Retreated in December, Dec. 22, 2026",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+      },
+      {
+        "title": "The Conference Board: Consumer Confidence Fell Further in September (August 2021 revised to 115.2), Sept. 28, 2021",
+        "url": "https://www.prnewswire.com/news-releases/consumer-confidence-fell-further-in-september-301386751.html"
+      },
+      {
+        "title": "Associated Press: US consumer confidence falls in August to 6-month low (113.8, down from a revised 125.1), Aug. 31, 2021",
+        "url": "https://apnews.com/article/business-health-coronavirus-pandemic-consumer-confidence-4e12e60b27fe5acaa2d7f963e6506e31"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261222-midday-fox",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-22T11:30:00-06:00",
+    "headline": "Fox News says Philadelphia schools' Policy 252 lets children 'from the ages of 3 to 5' determine their gender identity and says staff 'need not take steps to proactively inform parents'; the policy text has no age range, and the staff line comes from separate procedures that also bar concealing requests from parents",
+    "video_url": "",
+    "claim": "\"The School District of Philadelphia's Policy 252 allows children from the ages of 3 to 5 to determine their gender identity and stipulates that staff 'need not take steps to proactively inform parents' about students transitioning.\" — Fox News, Dec. 22, 2026",
+    "source_url": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat",
+    "record_url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2026/12/252-Transgender-and-Gender-Non-Conforming-Students-Administrative-Procedure.pdf",
+    "record_title": "School District of Philadelphia, Administrative Procedures for Transgender and Gender Non-Conforming Students (Attachment for Policy No. 252), posted December 2026",
+    "verdict": "Missing context",
+    "why": "The 'need not take steps to proactively inform parents' line is real, but it is in the district's administrative procedures, right after a sentence saying employees 'shall not conceal' a student's name, pronoun or gender identity request from a parent; Fox reports that further down. Policy 252 itself says individuals 'determine their own gender identity' and gives no ages. America First Legal's complaint attributes the 'ages 3 to 5' wording to a separate district reference guide, quoted as saying gender identity 'typically develops' then. The policy also still says staff 'should not disclose' a student's transgender identity to parents without the student's authorization.",
+    "what_would_change": "District text setting ages 3 to 5 as when students may determine their gender identity would move this toward Matches record. We could not open the reference guide on the district's site and relied on the complaint's quotation, so the guide's full text could also change the finding.",
+    "outlet": "Fox News, Dec. 22, 2026",
+    "outlet_url": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat",
+    "script": "Fox News reported Tuesday that Philadelphia schools' Policy 252 allows children from the ages of three to five to determine their gender identity, and says staff need not take steps to proactively inform parents. We read the district's documents. The line about parents is real. But it sits in separate administrative procedures, right after a sentence saying employees shall not conceal a student's request from a parent. Fox reports that further down. As for the ages, Policy 252 says individuals determine their own gender identity, and lists no age range. A complaint from America First Legal traces the three to five wording to a district reference guide, about when gender identity typically develops. We could not open that guide ourselves. The policy also still tells staff not to disclose a student's transgender identity to parents without the student's authorization. Verdict: Missing context.",
+    "read": "School District of Philadelphia, Policy 252 Administrative Procedures: \"District employees shall not conceal from a parent or legal guardian a student's request to use a name, pronouns, or gender identity different from those reflected in the student's official records. However, District staff need not take steps to proactively inform parents of such requests, unless requested by the student.\"",
+    "sources": [
+      {
+        "title": "Fox News: Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat, Dec. 22, 2026",
+        "url": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat"
+      },
+      {
+        "title": "School District of Philadelphia: Policy 252 Administrative Procedures, posted December 2026",
+        "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2026/12/252-Transgender-and-Gender-Non-Conforming-Students-Administrative-Procedure.pdf"
+      },
+      {
+        "title": "School District of Philadelphia: Policy 252, Transgender and Gender Non-Conforming Students",
+        "url": "https://www.philasd.org/schoolboard/wp-content/uploads/sites/892/2017/06/252.pdf"
+      },
+      {
+        "title": "America First Legal: complaint letter on the School District of Philadelphia, December 2026 (via Fox News)",
+        "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/AFL-Philadelphia-Letter-Revised.pdf"
+      }
+    ],
+    "corrections": []
+  },
+  {
+    "id": "20261222-midday-cnn",
+    "slot": "Midday Check",
+    "aired_at": "2026-12-22T11:30:00-06:00",
+    "headline": "CNN says the US has recorded 'more than 9,200 measles cases so far in 2026, and 22 deaths' after losing elimination status in November; CDC's count of 9,210 cases and 22 deaths matches, though the three-to-seven-year recovery estimate in CNN's headline is not in the web version of CDC's plan",
+    "video_url": "",
+    "claim": "\"The US lost its status in November after maintaining it since the year 2000, through high vaccination rates. ... The US has recorded more than 9,200 measles cases so far in 2026, and 22 deaths.\" — CNN, Dec. 22, 2026",
+    "source_url": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan",
+    "record_url": "https://www.cdc.gov/measles/data-research/index.html",
+    "record_title": "Centers for Disease Control and Prevention, Measles Cases and Outbreaks, data as of Dec. 17, 2026",
+    "verdict": "Matches record",
+    "why": "CDC's measles page lists 9,210 confirmed cases as of Dec. 17, 2026, and 22 total deaths, matching CNN's figures. A Nov. 17 CDC joint statement is titled 'Loss of U.S. Measles Elimination Status,' which supports the November timing. CNN's headline estimate of three to seven years comes from CDC Director Erica Schwartz's press briefing; the web version of the plan CDC published gives no such timeline.",
+    "what_would_change": "A CDC revision lowering the case or death count below CNN's figures would move this to Missing context or Contradicted. A briefing transcript or CDC document would be needed to confirm the three-to-seven-year estimate independently.",
+    "outlet": "CNN, Dec. 22, 2026",
+    "outlet_url": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan",
+    "script": "CNN reported Tuesday that the United States has recorded more than ninety-two hundred measles cases this year, and twenty-two deaths, after losing its measles elimination status in November. We checked the C.D.C. Its measles page lists nine thousand, two hundred ten confirmed cases as of December seventeenth, and twenty-two deaths. And a C.D.C. joint statement on the loss of elimination status is dated November seventeenth. So those facts match. One note on CNN's headline, which says it will take three to seven years to win that status back. CNN attributes that to C.D.C. Director Erica Schwartz at a press briefing. The web version of the agency's plan does not include that timeline. Verdict: Matches record.",
+    "read": "CDC, Measles Cases and Outbreaks: \"As of December 17, 2026, 9,210 confirmed measles cases were reported in the United States in 2026.\" The page's deaths table lists 22 total deaths.",
+    "sources": [
+      {
+        "title": "CNN: CDC estimates it will take three to seven years for US to regain measles elimination status, Dec. 22, 2026",
+        "url": "https://www.cnn.com/2026/12/22/health/measles-elimination-plan"
+      },
+      {
+        "title": "CDC: Measles Cases and Outbreaks",
+        "url": "https://www.cdc.gov/measles/data-research/index.html"
+      },
+      {
+        "title": "CDC: U.S. Measles Elimination Plan, Dec. 22, 2026",
+        "url": "https://www.cdc.gov/measles-elimination/index.html"
+      },
+      {
+        "title": "CDC: Joint Statement: Loss of U.S. Measles Elimination Status, Nov. 17, 2026",
+        "url": "https://www.cdc.gov/media/releases/2026/loss-of-usmeasles-elimination-status.html"
+      }
+    ],
+    "corrections": []
+  },
+  {
     "id": "20261222-morning",
     "slot": "Morning Check",
     "aired_at": "2026-12-22T06:30:00-06:00",
